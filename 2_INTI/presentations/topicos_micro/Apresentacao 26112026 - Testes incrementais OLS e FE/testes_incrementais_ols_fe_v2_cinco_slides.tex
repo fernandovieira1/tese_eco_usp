@@ -1,0 +1,177 @@
+% !TeX program = pdflatex
+% Tópicos em Microeconomia Aplicada. 26 de novembro de 2026.
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{Madrid}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs,array,tabularx}
+\usepackage{amsmath,amsfonts,amssymb}
+
+% Paleta de cores oficial
+\definecolor{verde}{HTML}{24574D}
+\definecolor{azul}{HTML}{1769A5}
+\definecolor{grafite}{HTML}{253A40}
+\definecolor{cinza}{HTML}{7F8C8D}
+\definecolor{alerta}{HTML}{C0392B}
+
+\setbeamercolor{structure}{fg=verde}
+\setbeamercolor{title}{bg=verde,fg=white}
+\setbeamercolor{frametitle}{bg=verde,fg=white}
+\setbeamercolor{normal text}{fg=grafite}
+\setbeamertemplate{navigation symbols}{}
+
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1em]{author in head/foot}%
+      Retornos, instituições e conversão da vegetação nativa em Mato Grosso%
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,center]{date in head/foot}%
+      \insertframenumber\,/\,\inserttotalframenumber%
+    \end{beamercolorbox}%
+  }%
+}
+
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamertemplate{itemize items}[circle]
+
+\usepackage{tikz}
+\setbeamercolor{equacao}{bg=verde!6,fg=grafite}
+\setbeamercolor{leitura}{bg=verde!8,fg=grafite}
+\newcommand{\equacao}[2]{%
+  \begin{beamercolorbox}[wd=\textwidth,sep=1.5mm]{equacao}
+  {\small #1\par}\vspace{.3mm}{\footnotesize #2\par}
+  \end{beamercolorbox}}
+\newcommand{\etiqueta}[1]{{\small\bfseries\color{verde}#1\par}}
+\newcommand{\rodape}[1]{{\footnotesize\color{grafite}#1\par}}
+\newcommand{\mensagem}[1]{\begin{beamercolorbox}[wd=\textwidth,sep=2.1mm]{leitura}\strut #1\end{beamercolorbox}}
+% Linha horizontal, limites do IC municipal de 95% e estimativa em hectares.
+\newcommand{\ponto}[7]{%
+  \node[anchor=east,font=\small] at (-.20,#1) {#6};
+  \draw[#5,line width=1.2pt] (#3,#1)--(#4,#1);
+  \draw[#5] (#3,#1-.11)--(#3,#1+.11) (#4,#1-.11)--(#4,#1+.11);
+  \fill[#5] (#2,#1) circle (2.4pt);
+  \node[above,inner sep=2.0pt,font=\small\bfseries,text=#5] at (#2,#1) {#7};}
+
+\title{Quando os grãos encarecem,\\onde se abre mais terra?}
+\subtitle{Preços da soja e do milho, aptidão agrícola e fiscalização\\Mato Grosso, 2001--2024}
+\author{Fernando Vieira}
+\institute{Tópicos em Microeconomia Aplicada\\Faculdade de Economia, Administração e Contabilidade de Ribeirão Preto\\Universidade de São Paulo}
+\date{26 de novembro de 2026}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{O mesmo preço chega a terras com potenciais diferentes}
+\equacao{OLS para lavoura \quad $Y=a+b_m P_m+u$ \quad e \quad $Y=a+b_m P_m+b_s P_s+b_b P_b+u$.}
+ {$Y$ é a parcela do estoque nativo inicial convertida em lavoura (\%). $P_m$, $P_s$ e $P_b$ são os preços reais de milho, soja e boi no ano anterior, em desvios-padrão (DP). Em cada equação, $a$ é o intercepto, cada $b$ é o coeficiente do respectivo preço e $u$ é o erro.}
+
+\vfill
+\begin{columns}[T,onlytextwidth]
+  \begin{column}{.45\textwidth}
+    \etiqueta{1. O que aparece no OLS?}\smallskip
+    Com o milho sozinho, 1 DP a mais no preço está associado a \textbf{0,044 ponto percentual a menos} de conversão. Ao incluir soja e boi, são \textbf{0,049 ponto a mais}.
+  \end{column}
+  \begin{column}{.49\textwidth}
+    \etiqueta{2. O que os efeitos fixos comparam?}\smallskip
+    Dois municípios do mesmo bioma veem a mesma alta de \textbf{10\% no preço}. Um tem aptidão média para o grão. O outro tem aptidão \textbf{1 DP acima}.
+  \end{column}
+\end{columns}
+\vfill
+\mensagem{Quanto muda a abertura associada à mesma alta de preço quando a terra é mais apta para produzir aquele grão?}
+\end{frame}
+
+\begin{frame}{A diferença também aparece na abertura para pasto}
+\equacao{Efeitos fixos, por grão e destino \quad $Y_{it}=\alpha_i+\lambda_{b(i),t}+\beta L_{t-1}Z_i+\gamma Z_iT_t+\rho R_{it}+\varepsilon_{it}$.}
+ {$\alpha_i$ = efeito fixo do município $i$. $\lambda_{b(i),t}$ = efeito fixo do bioma $b(i)$ no ano $t$. $Z_i$ = aptidão do grão (DP).\par
+  $Y_{it}$ = \% do estoque nativo inicial convertido. $L_{t-1}$ = log centrado do preço real anterior. $\varepsilon_{it}$ = erro.\par
+  $T_t$ = décadas desde 2001. $R_{it}$ = desvio da chuva anual ante a média local de 1981--2000 (em 100~mm).\par
+  $\beta$ = coeficiente de preço $\times$ aptidão. $\gamma$ = tendência por aptidão. $\rho$ = coeficiente da chuva.}
+\vfill
+\etiqueta{Diferença estimada em hectares por 10 mil hectares de vegetação nativa inicial}
+\vspace{1mm}
+\begin{columns}[c,onlytextwidth]
+  \begin{column}{.63\textwidth}
+    \centering
+    \begin{tikzpicture}[x=.84cm,y=.56cm]
+      \foreach \tick in {0,2,4,6} {
+        \draw[cinza!32] (\tick,.12)--(\tick,4.9);
+        \node[below,font=\footnotesize] at (\tick,.12) {\tick};
+      }
+      \draw[cinza] (0,.12)--(7.3,.12);
+      \ponto{4.15}{.8086}{.1341}{1.4831}{verde}{Soja \enspace lavoura}{0,8}
+      \ponto{3.1}{3.0553}{1.1397}{4.9709}{azul}{pasto}{3,1}
+      \draw[cinza!32,dashed] (-1.6,2.57)--(7.3,2.57);
+      \ponto{1.9}{.4945}{.1576}{.8313}{verde}{Milho \enspace lavoura}{0,5}
+      \ponto{.85}{4.3838}{1.7500}{7.0176}{azul}{pasto}{4,4}
+    \end{tikzpicture}
+  \end{column}
+  \begin{column}{.34\textwidth}
+    Nos dois grãos, a maior estimativa é para \textbf{pasto}.\\[1mm]
+    O MapBiomas identifica o primeiro uso. A aptidão do GAEZ é para \textbf{soja ou milho}.
+  \end{column}
+\end{columns}
+\vfill
+\rodape{Alta de 10\% no preço e 1 DP a mais de aptidão. 2.767 pares município--ano. Barras de IC de 95\% por município. Com agrupamento por município e ano, a diferença pasto--lavoura admite zero nos dois grãos.}
+\end{frame}
+
+\begin{frame}{A fiscalização reduz a resposta aos preços?}
+\equacao{Diferencial preço $\times$ aptidão para lavoura \quad $D(F)=\beta_0+\delta F$, \quad $F=\ln(1+N_{i,t-1})$.}
+ {$N_{i,t-1}$ conta autos de flora ou novos embargos no município $i$ no ano anterior, em modelos separados. Com zero registros, $F=0$ e, com um registro, $F=\ln 2$. $D(F)$ é a diferença na inclinação do log do preço por 1 DP a mais de aptidão. $\beta_0$ é esse diferencial com zero registros. $\delta$ é sua mudança por unidade de $F$. H1b prevê $\delta<0$.}
+\vfill
+\etiqueta{De zero para um registro do Ibama no ano anterior}
+\vspace{2mm}
+\begin{columns}[T,onlytextwidth]
+  \begin{column}{.46\textwidth}
+    \textbf{Autos de flora}\\[1mm]
+    Para os dois grãos, o diferencial por aptidão diminui um pouco. Os intervalos também admitem aumento.
+  \end{column}
+  \begin{column}{.48\textwidth}
+    \textbf{Novos embargos}\\[1mm]
+    Na soja, o diferencial muda em \textbf{$-0{,}21$~ha} no painel amplo e \textbf{$+0{,}07$~ha} na amostra com dados de autos.
+  \end{column}
+\end{columns}
+\vfill
+\mensagem{Os dados deixam em aberto se a fiscalização atenua a resposta da abertura para lavoura aos preços.}
+\vspace{1mm}
+\rodape{Hectares por 10 mil hectares nativos, para a mesma alta de 10\% no preço e 1 DP a mais de aptidão. Os dois intervalos de 95\% dos embargos incluem zero.}
+\end{frame}
+
+\begin{frame}{Até onde os dados respondem a H1a e H1b?}
+\begin{block}{H1a \enspace A aptidão ajuda a localizar a abertura?}
+Em 2001--2024, a associação entre preço e abertura é maior nos municípios mais aptos ao cultivo do grão. Para lavoura, essa diferença fica perto de zero em 2006--2024. \textbf{Apoio parcial.}
+\end{block}
+\vspace{2mm}
+\begin{block}{H1b \enspace A fiscalização atenua essa diferença?}
+Autos e embargos admitem tanto redução quanto aumento do diferencial. A fiscalização pode se concentrar justamente onde a pressão para abrir terra já é maior. \textbf{Resultado inconclusivo.}
+\end{block}
+\end{frame}
+\begin{frame}{O que o passo a passo revelou sobre a abertura para lavoura?}
+\equacao{O paper adapta a relação preço $\times$ aptidão de Berman et al.\ (2023) e distingue lavoura e pasto.}
+ {$D=100\,\widehat\beta\ln(1{,}10)$ expressa o diferencial de lavoura em ha por 10 mil ha nativos iniciais, para uma alta de 10\% no preço anterior e 1 DP a mais de aptidão. $\widehat\beta$ é o coeficiente da interação entre log do preço real e aptidão.}
+\vfill
+\begin{columns}[T,onlytextwidth]
+  \begin{column}{.48\textwidth}
+    \etiqueta{Milho \enspace O que muda ao incluir a soja?}
+    \smallskip
+    {\Large\bfseries\color{verde} 0,89 $\longrightarrow$ 0,19 ha\par}
+    \smallskip
+    Nos mesmos 2.767 pares, com efeitos fixos de município e ano, acrescentamos apenas a interação preço $\times$ aptidão da soja.
+  \end{column}
+  \begin{column}{.48\textwidth}
+    \etiqueta{Soja \enspace O que muda ao restringir a amostra?}
+    \smallskip
+    {\Large\bfseries\color{verde} 0,81 $\longrightarrow$ 0,22 ha\par}
+    \smallskip
+    Repetimos a equação do slide 3, passando de 2.767 para 1.125 pares com dados válidos de autos. Só a amostra mudou.
+  \end{column}
+\end{columns}
+\vfill
+\mensagem{É difícil separar a abertura associada ao milho daquela que acompanha a soja. E a queda na amostra fiscal aparece antes de os autos entrarem na regressão.}
+\end{frame}
+\end{document}

@@ -1,0 +1,60 @@
+% !TEX program = pdflatex
+\documentclass[a5paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern,microtype,xcolor}
+\usepackage[top=15mm,bottom=17mm,left=15mm,right=15mm,footskip=9mm]{geometry}
+\usepackage{fancyhdr}
+\definecolor{mata}{HTML}{23564B}
+\definecolor{cinza}{HTML}{4A5754}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{cinza}Fernando Souza de Vieira}
+\fancyfoot[R]{\footnotesize\color{cinza}26 de novembro de 2026}
+\newcommand{\slide}[2]{\ifnum#1>1\clearpage\fi{\small\bfseries\color{mata}Slide #1 de 6}\par\vspace{2mm}{\LARGE\bfseries #2\par}\vspace{2mm}{\color{mata}\hrule height 0.7pt}\vspace{1mm}}
+\newcommand{\nota}[2]{\par\vspace{3.8mm}{\small\bfseries\color{mata}#1\par}\vspace{0.6mm}#2\par}
+\begin{document}
+\raggedright
+
+\slide{1}{Quando os grãos encarecem, onde se abre mais terra?}
+\nota{Mensagem principal}{O estudo pergunta se a abertura de vegetação nativa acompanha os preços dos grãos de forma diferente conforme a aptidão da terra e a atuação ambiental registrada.}
+\nota{Para falar}{Eu acompanho municípios de Mato Grosso entre 2001 e 2024 para verificar se a abertura aumenta mais nas terras aptas quando os grãos encarecem e se a fiscalização modifica essa relação.}
+\nota{Para consultar se perguntarem sobre a comparação}{O MapBiomas indica quanto do estoque nativo do município no ano anterior passou diretamente a lavoura ou a pastagem. Cada par município--ano tem o mesmo peso. O preço é a cotação internacional média do ano anterior, em dólares de 2024.}
+\nota{Se perguntarem por que usar a aptidão}{A mesma alta de preço pode representar um ganho potencial maior por hectare onde a terra permite produzir mais. O GAEZ mede o rendimento potencial de cada grão em sequeiro e com alto uso de insumos.}
+
+\slide{2}{O mesmo preço chega a terras com potenciais diferentes}
+\nota{Mensagem principal}{A pergunta sobre aptidão exige comparar como a associação com o preço varia entre municípios expostos à mesma cotação.}
+\nota{Para falar}{Quando incluo soja e boi, o milho muda de sinal. Como os preços dos grãos costumam andar juntos, passo a comparar dois municípios que veem o mesmo preço, mas têm aptidões diferentes.}
+\nota{Para consultar se perguntarem sobre a comparação}{Nas duas equações, $Y$ é a conversão para lavoura, $a$ é o intercepto e $u$ é o erro. Cada $b$ mede a diferença em pontos percentuais associada a 1 DP a mais no respectivo preço. Nos mesmos 2.767 pares município--ano, $b_m$ passa de $-0{,}044$ com o milho sozinho para $+0{,}049$ quando mantemos fixos os preços de soja e boi. A correlação anual entre soja e milho é 0,948.}
+\nota{Se perguntarem o que muda com os efeitos fixos}{Começo só com o preço em log e um intercepto por município. Acrescento preço $\times$ aptidão para medir a diferença de resposta. Com interceptos também por ano, a cotação comum é absorvida e essa diferença continua estimável.}
+
+\slide{3}{A diferença também aparece na abertura para pasto}
+\nota{Mensagem principal}{Para a mesma alta de preço, o diferencial estimado entre municípios de aptidões distintas é maior em hectares de abertura para pasto.}
+\nota{Para falar}{Com a soja 10\% mais cara, a diferença estimada entre os dois municípios equivale a 0,8 hectare de lavoura e 3,1 de pasto por 10 mil hectares nativos. Para o milho, o pasto também aparece à frente.}
+\nota{Para consultar se perguntarem sobre a equação e o gráfico}{$\alpha_i$ dá a cada município seu próprio intercepto. $\lambda_{b(i),t}$ dá a cada bioma um efeito próprio em cada ano. $R_{it}=1$ significa que, naquele município e ano, choveu 100~mm acima da média municipal de 1981--2000. $\rho$ é a diferença estimada na taxa de conversão, em pontos percentuais, associada a esses 100~mm adicionais, mantidos os demais termos.}\par\smallskip
+No gráfico, $\beta$ compara as inclinações do preço entre municípios separados por 1 DP de aptidão. Para a mesma alta de 10\%, a diferença equivale a \textbf{0,8 ha de lavoura e 3,1 ha de pasto} na soja e a \textbf{0,5 e 4,4 ha} no milho, por 10 mil hectares nativos. As barras são intervalos de 95\% com agrupamento por município.
+\nota{Se perguntarem se a diferença entre os destinos é precisa}{O teste pareado usa as mesmas observações nos dois destinos. Com agrupamento por município e ano, os intervalos da diferença incluem zero: $p=0{,}123$ na soja e $p=0{,}051$ no milho. O mapa identifica o primeiro destino da abertura.}
+
+\slide{4}{A fiscalização reduz a resposta aos preços?}
+\nota{Mensagem principal}{As estimativas com autos e novos embargos deixam em aberto se a atuação ambiental reduz a sensibilidade da conversão aos preços.}
+\nota{Para falar}{Com os autos, a diferença estimada cai um pouco. Nos embargos da soja, ela cai no painel amplo e sobe na amostra fiscal. Ainda é difícil dizer se a fiscalização enfraquece essa relação.}
+\nota{Para consultar se perguntarem sobre a equação e os registros}{$D(F)$ é o diferencial por aptidão na relação entre preço e abertura para lavoura. $\beta_0$ é o diferencial com zero registros, estimado no modelo que inclui a fiscalização. Ao passar de zero para um registro, $F=\ln(1+N)$ passa de zero a $\ln(2)$ e o diferencial muda em $\delta\ln(2)$. Dos 1.125 pares com contagens elegíveis de autos, 237 têm zero e 226 têm um.}
+\nota{Se perguntarem se o embargo trouxe evidência mais clara}{Na soja, passar de zero para um novo termo corresponde a $-0{,}21$ ha por 10 mil hectares nativos no painel amplo e a $+0{,}07$ ha nos pares elegíveis para autos. Ambos os intervalos incluem zero. A fiscalização também pode se concentrar onde o risco prévio de abertura é maior.}
+
+\slide{5}{Até onde os dados respondem a H1a e H1b?}
+\nota{Mensagem principal}{H1a recebe apoio parcial como associação diferencial ao longo do período, e H1b permanece inconclusiva.}
+\nota{Para falar}{No período completo, os preços acompanham mais a abertura nos municípios mais aptos. Para lavoura, essa diferença quase desaparece a partir de 2006. Por isso, H1a tem apoio parcial. H1b continua em aberto.}
+\nota{Para consultar se perguntarem sobre a comparação no tempo}{No modelo agrícola de referência, os diferenciais de soja e milho são positivos em 2001--2024. Ao repetir a mesma equação em 2006--2024, ambos ficam próximos de zero. O preço futuro também se associa à abertura mesmo quando a equação inclui o preço passado.}
+\nota{Se perguntarem quantos hectares uma política evitaria}{Podemos descrever a diferença de abertura associada aos ciclos de preços nas terras mais aptas. Atribuir hectares evitados à fiscalização exigiria comparar municípios sujeitos a mudanças de fiscalização independentes do risco de abertura.}
+
+\slide{6}{O que o passo a passo revelou sobre a abertura para lavoura?}
+\nota{Mensagem principal}{O paper aplica a relação entre preço e aptidão, usada por Berman et al.\ (2023), à abertura para lavoura e para pasto. Ao construir os modelos em sequência, conseguimos localizar em que passo enfraquece a associação com o milho e quanto muda só de selecionar a amostra fiscal.}
+\nota{Para falar}{Quando incluo a soja, o diferencial estimado para o milho passa de 0,89 para 0,19 hectare por 10 mil hectares nativos. Na fiscalização, mantive a equação da soja e mudei só a amostra. A diferença já caiu de 0,81 para 0,22 hectare antes de eu incluir os autos.}
+\nota{Para consultar se perguntarem pelo milho}{Comparei os mesmos 2.767 pares com efeitos fixos de município e de ano. As duas estimativas se referem a uma alta de 10\% no preço do milho e a 1 DP a mais de aptidão para milho. Acrescentei a interação entre preço e aptidão da soja. O intervalo de 95\% do milho então vai de $-0{,}57$ a $+0{,}94$ ha, com agrupamento por município e ano. A queda aparece antes de incluir tendência e chuva. Na comparação inversa, o diferencial da soja passa de 1,34 para 1,23 ha.}
+\nota{Se perguntarem se a queda de 0,81 para 0,22 ha mede fiscalização}{Nos dois casos, usei o modelo de referência da soja, com efeitos de município e bioma--ano, tendência por aptidão e chuva. Passei das 2.767 observações do painel amplo para as 1.125 com contagem válida de autos. A comparação reproduz a sensibilidade à composição da amostra já registrada no paper. Para testar H1b, incluí os autos na etapa seguinte. Nesse teste, o intervalo admite tanto atenuação quanto ampliação do diferencial.}
+\end{document}

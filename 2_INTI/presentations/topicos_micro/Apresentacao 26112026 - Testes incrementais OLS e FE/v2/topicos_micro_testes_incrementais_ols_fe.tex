@@ -1,0 +1,601 @@
+% !TEX program = pdflatex
+% Apresentação (v2 - Estilo 16/11/2026): Testes Incrementais OLS e Efeitos Fixos (v6)
+% Disciplina: Tópicos em Microeconomia Aplicada — FEARP/USP
+% Autor: Fernando Souza de Vieira
+% Data: 26 de novembro de 2026
+\documentclass[aspectratio=169,10.5pt]{beamer}
+\usetheme{Madrid}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs,array,tabularx}
+\usepackage{amsmath,amsfonts,amssymb}
+
+% Paleta de cores oficial (estilo 16/11/2026)
+\definecolor{verde}{HTML}{24574D}
+\definecolor{azul}{HTML}{1769A5}
+\definecolor{grafite}{HTML}{253A40}
+\definecolor{cinza}{HTML}{7F8C8D}
+\definecolor{alerta}{HTML}{C0392B}
+
+\setbeamercolor{structure}{fg=verde}
+\setbeamercolor{title}{bg=verde,fg=white}
+\setbeamercolor{frametitle}{bg=verde,fg=white}
+\setbeamercolor{normal text}{fg=grafite}
+\setbeamertemplate{navigation symbols}{}
+
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1em]{author in head/foot}%
+      Retornos, instituições e conversão da vegetação nativa em Mato Grosso: testes incrementais (v6)%
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,center]{date in head/foot}%
+      \insertframenumber\,/\,\inserttotalframenumber%
+    \end{beamercolorbox}%
+  }%
+}
+
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamertemplate{itemize items}[circle]
+\newcommand{\fonte}[1]{\par\vspace{1mm}{\fontsize{6.5}{7.5}\selectfont\color{gray}Fonte: #1\par}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcommand{\est}[2]{\ensuremath{#1}\;{\color{gray}\fontsize{7}{8}\selectfont(#2)}}
+\renewcommand{\arraystretch}{1.08}
+
+\title[Testes Incrementais OLS e FE (H1)]{Retornos Econômicos, Instituições e Conversão da Vegetação Nativa em Mato Grosso}
+\subtitle{Testes incrementais (OLS e Efeitos Fixos): conseguimos responder H1a e H1b?}
+\author{Fernando Souza de Vieira}
+\institute{Tópicos em Microeconomia Aplicada --- FEARP/USP}
+\date{26 de novembro de 2026}
+
+\begin{document}
+
+% ================================================
+% SLIDE 1: CAPA
+% ================================================
+\begin{frame}
+\titlepage
+\end{frame}
+%% COMENTÁRIO:
+% (1) Bom dia a todos. Hoje apresento os resultados da bateria incremental construída no notebook v6 após as reuniões com os Professores Nicolella e Sakurai, em 17 e 18 de novembro de 2026.
+% (2) Ao todo, estimamos 92 equações — 35 regressões por OLS e 57 modelos com efeitos fixos — adicionando ingrediente por ingrediente, desde os preços isolados até as interações triplas de fiscalização.
+% (3) A meta máxima desta apresentação é responder com clareza econométrica e transparência até onde os dados observados de Mato Grosso entre 2001 e 2024 sustentam as hipóteses H1a e H1b do artigo.
+
+% ================================================
+% SLIDE 2: DO QUE SE TRATA A APRESENTAÇÃO
+% ================================================
+\begin{frame}{Do que se trata a apresentação? Hipóteses e desenho incremental}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{O Problema e as Hipóteses do Artigo (H1a e H1b)}
+\fontsize{7.8}{9.4}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{1mm}
+    \item \textbf{Dilema na fronteira (MT, 2001--2024):} conservar a mata nativa ou converter para lavoura e pasto responde ao retorno esperado de mercado ($\uparrow$) contra a restrição institucional ($\downarrow$).
+    \item \textbf{H1a (Mercado $\times$ Aptidão):} altas nos preços reais das commodities ($\ln P_{j,t-1}$) aceleram \textbf{mais} a conversão bruta onde o solo tem maior produtividade potencial predeterminada ($Z_{jm}$, GAEZ v4 alto insumo/sequeiro) $\Rightarrow \mathbf{\beta > 0}$.
+    \item \textbf{H1b (Freio Institucional):} maior fiscalização local em $t-1$ ($F_{m,t-1}$: autos de flora ou novos embargos do IBAMA) atenua esse diferencial preço--aptidão $\Rightarrow \mathbf{\delta < 0}$.
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.49\textwidth}
+\begin{block}{O Desenho Passo a Passo da v6 (92 Equações)}
+\fontsize{7.8}{9.4}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.95mm}
+    \item \textbf{Desfecho bruto ($Y_{mt}^d$, MapBiomas 10.1):} \% do estoque nativo de $t-1$ convertido em $t$ para \textbf{agricultura} (média \textbf{0,1124\%}/ano) ou \textbf{pastagem} (\textbf{1,1921\%}/ano), peso igual por par município--ano.
+    \item \textbf{Saneamento amostral:} exclusão das 612 linhas imputadas ($18{,}1\%$) da base bruta ($3.384$) $\rightarrow$ \textbf{2.772 pares observados} ($137$ mun.) nos OLS e \textbf{2.767 pares efetivos} ($134$ mun.) nos FE; recorte fiscal elegível com \textbf{1.140 pares} (OLS) e \textbf{1.125 pares} ($123$ mun., FE).
+    \item \textbf{Roteiro (3 OLS + 7 FE):} diagnosticamos primeiro o paradoxo do OLS, depois construímos o painel passo a passo ($F0 \to F4$) e testamos limites para fechar o veredito sobre H1a e H1b.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook \texttt{modelos\_fixos\_h1\_prec\_v6.ipynb} (92 equações); MapBiomas 10.1, GAEZ v4, Banco Mundial e IBAMA.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Antes dos números, vale situar o objetivo desta apresentação. No artigo, testamos duas hipóteses centrais sobre a conversão da vegetação nativa em Mato Grosso entre 2001 e 2024.
+% (2) H1a prevê que altas nos preços reais das commodities aceleram mais a conversão bruta justamente nos municípios de maior aptidão agronômica potencial para grãos. H1b prevê que a atuação fiscalizatória do IBAMA no ano anterior — medida por autos de flora ou novos embargos — reduz esse impulso diferencial sobre solos aptos.
+% (3) A variável dependente mede o percentual da vegetação nativa existente em t-1 convertido diretamente para agricultura (média de 0,1124% ao ano) ou pastagem (1,1921% ao ano), sem compensação por regeneração. Eliminamos todas as 612 linhas imputadas da base antiga, mantendo 2.772 pares observados nos modelos OLS e 2.767 pares efetivos nos modelos de efeitos fixos.
+% (4) Nos próximos três slides analisamos o que o OLS consegue mostrar e onde ele falha; nos sete slides finais, avançamos pelos efeitos fixos para decidir se conseguimos responder H1a e H1b.
+
+% ================================================
+% SLIDE 3: OLS (1/3) — PREÇOS ISOLADOS, CONJUNTOS E M01
+% ================================================
+\begin{frame}{OLS (1/3): preços isolados vs. conjuntos e o paradoxo do sinal negativo}
+\begin{columns}[T]
+\begin{column}{0.54\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Agricultura ($Y_{\text{agr}}$)} & \textbf{(1) Isolado} & \textbf{(2) 3 Preços} & \textbf{(3) M01 (+Apt/Bio)}\\
+\midrule
+Preço soja ($z_{s,t-1}$) & \est{-0{,}0512^{*}}{0{,}0251} & \est{-0{,}0678}{0{,}0667} & \est{-0{,}0674}{0{,}0667}\\
+Preço milho ($z_{m,t-1}$) & \est{-0{,}0440^{*}}{0{,}0222} & \textcolor{azul}{\textbf{\est{+0{,}0485}{0{,}0603}}} & \est{+0{,}0481}{0{,}0602}\\
+Preço boi ($z_{b,t-1}$) & \est{-0{,}0633^{**}}{0{,}0289} & \est{-0{,}0510^{*}}{0{,}0266} & \est{-0{,}0510^{*}}{0{,}0265}\\
+Aptidão soja ($Z_s$) & -- & -- & \est{-0{,}0367}{0{,}0222}\\
+Aptidão milho ($Z_m$) & -- & -- & \est{-0{,}0241}{0{,}0170}\\
+\midrule
+\textbf{Pastagem ($Y_{\text{pas}}$)} & \textbf{(1) Isolado} & \textbf{(2) 3 Preços} & \textbf{(3) M01 (+Apt/Bio)}\\
+\midrule
+Preço soja / milho & $-0{,}206^{*} / -0{,}155$ & $-0{,}475 / +0{,}426$ & $-0{,}481 / +0{,}431$\\
+Preço boi ($z_{b,t-1}$) & \est{-0{,}2726^{**}}{0{,}1066} & \est{-0{,}2331^{**}}{0{,}1043} & \est{-0{,}2345^{**}}{0{,}1040}\\
+Aptidão soja ($Z_s$) & -- & -- & \textcolor{verde}{\textbf{\est{+0{,}1773^{**}}{0{,}0722}}}\\
+\midrule
+Wald 3 preços ($p$-valor) & -- & Agr.\ $0{,}164$ / Pas.\ $0{,}033$ & $R^2$: $0{,}056$ / $0{,}127$\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+{\fontsize{6.3}{7.4}\selectfont $N=2.772$ pares ($137$ mun., $24$ anos). Preços e aptidões em DP ($1\text{ DP}$ soja $=\text{US\$ }132{,}44/\text{t}$ e $379{,}6\text{ kg/ha}$). Erros clusterizados por município e ano ($gl=23$). * $p<0{,}10$; ** $p<0{,}05$; *** $p<0{,}01$.\par}
+\end{column}
+
+\begin{column}{0.44\textwidth}
+\begin{block}{O que Foi Testado e Por que o OLS Engana?}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.9mm}
+    \item \textbf{1.\ Preços isolados sempre negativos:} como a cotação anual é única para todo o estado, o OLS simples equivale à regressão das 24 médias anuais: confunde a alta pós-2005 dos preços com a queda agregada do desmatamento (PPCDAm e Moratória).
+    \item \textbf{2.\ Troca de sinal do milho ($-0{,}044 \to +0{,}049$):} soja e milho têm correlação anual de \textbf{0,948} (moveram-se em sentidos opostos em apenas 5 de 23 variações anuais).
+    \item \textbf{3.\ Viés espacial em M01:} sem efeito fixo de cidade, $Z_s$ parece negativo na lavoura ($-0{,}037$) porque áreas férteis antigas já tinham pouca mata restante em 2001. Na pastagem, $Z_s$ é positivo ($+0{,}177^{**}$) e Cerrado converte menos ($-0{,}942^{***}$).
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seções 1.1.1 e 1.1.2; \texttt{modelos.csv} e \texttt{coeficientes.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Começamos pela etapa 1.1 do notebook, com os modelos OLS na amostra de 2.772 pares observados. Quando regredimos a conversão em cada preço real defasado isoladamente, os seis coeficientes — três na agricultura e três na pastagem — aparecem negativos: por exemplo, -0,0512 ponto percentual por desvio-padrão na soja agrícola e -0,2726 no boi para pastagem.
+% (2) Isso acontece porque todos os municípios enfrentam a mesma cotação em cada ano; na prática, o OLS simples compara médias anuais ao longo de 24 anos e mistura a disparada de preços pós-2005 com o endurecimento simultâneo do PPCDAm e da Moratória da Soja.
+% (3) Quando colocamos os três preços juntos na mesma equação, o milho troca de sinal na agricultura (-0,0440 para +0,0485) e na pastagem (-0,1546 para +0,4259), mas com alta incerteza devido à correlação anual de 0,948 entre soja e milho. O teste conjunto de Wald é não significante na agricultura (F = 1,87; p = 0,164) e significante a 5% na pastagem (F = 3,45; p = 0,033).
+% (4) Ao acrescentar aptidões e bioma em M01, os preços quase não mudam; na agricultura, a aptidão da soja aparece negativa (-0,0367) porque regiões férteis consolidadas já tinham menos estoque florestal em 2001. O modelo aditivo ainda não testa H1a.
+
+% ================================================
+% SLIDE 4: OLS (2/3) — DA FORMA ADITIVA À INTERAÇÃO P x Z
+% ================================================
+\begin{frame}{OLS (2/3): a interação preço $\times$ aptidão muda a inclinação a favor de H1a}
+\begin{columns}[T]
+\begin{column}{0.54\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Destino e Cultura} & \textbf{Inclinação em $Z=0$} & \textbf{Interação $z(P)\times Z$} & \textbf{Interação $\ln P \times Z$}\\
+\midrule
+Agr., soja & \est{-0{,}0530^{*}}{0{,}0257} & \textcolor{verde}{\textbf{\est{+0{,}0318^{*}}{0{,}0179}}} & \est{+0{,}1450^{*}}{0{,}0789}\\
+Agr., milho & \est{-0{,}0421^{*}}{0{,}0211} & \textcolor{verde}{\textbf{\est{+0{,}0252^{*}}{0{,}0127}}} & \est{+0{,}1001^{**}}{0{,}0474}\\
+Pas., soja & \est{-0{,}2133^{**}}{0{,}1022} & \textcolor{verde}{\textbf{\est{+0{,}1268^{***}}{0{,}0315}}} & \est{+0{,}5311^{***}}{0{,}1333}\\
+Pas., milho & \est{-0{,}1452}{0{,}0934} & \textcolor{verde}{\textbf{\est{+0{,}1256^{***}}{0{,}0367}}} & \est{+0{,}4532^{***}}{0{,}1280}\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1.8mm}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Inclinação OLS (+10\% preço soja)} & \textbf{Q25 ($Z_s=-0{,}86$)} & \textbf{Q50 ($Z_s=-0{,}24$)} & \textbf{Q75 ($Z_s=+0{,}92$)}\\
+\midrule
+Agricultura (modelo com $z(P)$) & $-0{,}0318$ pp & $-0{,}0240$ pp & $-0{,}0094$ pp\\
+Pastagem (modelo com $z(P)$) & $-0{,}1277^{**}$ pp & $-0{,}0965^{**}$ pp & $-0{,}0383$ pp\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+{\fontsize{6.3}{7.4}\selectfont $Y = b_0 + b_P P_{t-1} + b_Z Z_m + b_{PZ}(P_{t-1}\times Z_m) + u$. $N=2.772$ pares ($137$ mun.), cluster `ibge + ano` ($gl=23$).\par}
+\end{column}
+
+\begin{column}{0.44\textwidth}
+\begin{block}{Intuição: Inclinação Diferencial vs.\ Nível Anual}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.95mm}
+    \item \textbf{1.\ A interação é positiva nos 4 pares ($b_{PZ} > 0$):} na agricultura com soja, $+1\text{ DP}$ de aptidão eleva a inclinação do preço em $+0{,}0318$ pp ($p=0{,}088$, IC $[-0{,}0052; 0{,}0688]$); no milho em log, chega a $+0{,}1001^{**}$ ($p=0{,}046$).
+    \item \textbf{2.\ Pastagem já mostra sinal forte:} $+0{,}1268^{***}$ na soja ($p<0{,}001$) e $+0{,}1256^{***}$ no milho ($p=0{,}002$).
+    \item \textbf{3.\ Por que a reta ainda fica abaixo de zero no Q75?} A tendência negativa agregada dos anos ($b_P=-0{,}0530$) puxa o nível da inclinação para baixo ($-0{,}0530 \to -0{,}0211$ pp a $+1\text{ DP}$). A interação positiva torna a associação menos negativa, mas o OLS ainda mistura cidades e anos.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seção 1.1.3; \texttt{inclinacoes\_ols.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) No segundo degrau dos modelos OLS (seção 1.1.3), saímos da especificação aditiva e testamos a interação multiplicativa Preço vezes Aptidão, exatamente como exige a teoria econômica de H1a.
+% (2) O resultado é revelador: nos quatro cruzamentos — soja e milho, em agricultura e pastagem, seja em nível padronizado ou em logaritmo — o coeficiente da interação é positivo. Na pastagem, é altamente significante a 1% (+0,1268 na soja e +0,1256 no milho); na agricultura, dá +0,0318 na soja (p = 0,088) e +0,1001 em log no milho (p = 0,046).
+% (3) Na tabela inferior, olhando para uma alta de 10% no preço da soja a partir da mediana anual, a inclinação na agricultura passa de -0,0318 ponto percentual no primeiro quartil de aptidão para -0,0094 no terceiro quartil.
+% (4) Ou seja, o OLS com interação já detecta que a resposta relativa cresce com a aptidão, mas a inclinação em nível continua negativa porque o termo isolado de preço (b_P) continua contaminado pelo choque temporal comum pós-2005.
+
+% ================================================
+% SLIDE 5: OLS (3/3) — PONTE FISCAL E CONCLUSÕES DO OLS
+% ================================================
+\begin{frame}{OLS (3/3): seleção amostral nos autos (M02) e conclusões da etapa OLS}
+\begin{columns}[T]
+\begin{column}{0.54\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Agricultura ($Y_{\text{agr}}$)} & \textbf{M01 (2.772)} & \textbf{Ponte (1.140)} & \textbf{M02 (1.140)}\\
+\midrule
+Preço soja / milho & $-0{,}067 / +0{,}048$ & $-0{,}082 / +0{,}071$ & $-0{,}082 / +0{,}070$\\
+Preço boi ($z_{b,t-1}$) & \est{-0{,}0510^{*}}{0{,}0265} & \est{-0{,}0358}{0{,}0302} & \est{-0{,}0350}{0{,}0298}\\
+Aptidão soja ($Z_s$) & \est{-0{,}0367}{0{,}0222} & \est{-0{,}0180}{0{,}0138} & \est{-0{,}0197}{0{,}0137}\\
+Autos flora ($+10$ autos) & -- & -- & \textcolor{alerta}{\est{-0{,}0040}{0{,}0058}}\\
+$R^2$ & $0{,}0562$ & $0{,}0396$ & $0{,}0404$\\
+\midrule
+\textbf{Pastagem ($Y_{\text{pas}}$)} & \textbf{M01 (2.772)} & \textbf{Ponte (1.140)} & \textbf{M02 (1.140)}\\
+\midrule
+Preço boi ($z_{b,t-1}$) & \est{-0{,}2345^{**}}{0{,}1040} & \est{-0{,}0830}{0{,}1036} & \est{-0{,}0762}{0{,}1027}\\
+Aptidão soja ($Z_s$) & \est{+0{,}1773^{**}}{0{,}0722} & \est{+0{,}1325^{**}}{0{,}0572} & \est{+0{,}1179^{*}}{0{,}0613}\\
+Bioma Cerrado & \est{-0{,}9418^{***}}{0{,}2328} & \est{-0{,}6484^{***}}{0{,}1550} & \est{-0{,}6671^{***}}{0{,}1619}\\
+Autos flora ($+10$ autos) & -- & -- & \textcolor{alerta}{\est{-0{,}0355}{0{,}0279}}\\
+$R^2$ & $0{,}1272$ & $0{,}0655$ & $0{,}0681$\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+{\fontsize{6.3}{7.4}\selectfont Ponte e M02 usam a amostra fiscal elegível ($1.140$ pares, $128$ mun., $23$ anos). Cluster duplo `ibge + ano`.\par}
+\end{column}
+
+\begin{column}{0.44\textwidth}
+\begin{block}{Conclusões Gerais dos Modelos OLS}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.9mm}
+    \item \textbf{1.\ Composição $\neq$ fiscalização:} a ponte mostra que a queda de $R^2$ ($0{,}127 \to 0{,}066$ no pasto) e dos coeficientes ocorre \textbf{antes} dos autos, só por restringir a amostra ($2.772 \to 1.140$). O termo \texttt{fiscal} é nulo ($p=0{,}500$ agr.; $p=0{,}217$ pas.).
+    \item \textbf{2.\ Por que o OLS não responde H1a nem H1b?}
+    \begin{itemize}
+        \fontsize{7.1}{8.5}\selectfont
+        \item Mistura 24 choques anuais comuns com políticas pós-2005 e heterogeneidade municipal fixa.
+        \item Autos aditivos não medem a atenuação do gradiente ($P \times Z \times F$) e sofrem de focalização.
+    \end{itemize}
+    \item \textbf{3.\ Próximo passo:} estimar com \textbf{Efeitos Fixos} na amostra limpa ($N=2.767$) para isolar a exposição diferencial.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seção 1.1.4; \texttt{coeficientes.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) No terceiro slide de OLS (seção 1.1.4), incluímos os autos de flora do IBAMA no modelo M02, o que reduz a amostra de 2.772 para 1.140 pares elegíveis. Para não confundir mudança de amostra com efeito da fiscalização, estimamos a "ponte fiscal": o mesmo modelo M01 sem autos, já nos 1.140 pares.
+% (2) A ponte revela que quase toda a alteração de coeficientes e a queda do R quadrado (por exemplo, de 12,7% para 6,6% na pastagem) acontecem antes mesmo de inserir a variável fiscal. Ao acrescentar os autos de flora em M02, o coeficiente é estatisticamente nulo tanto na agricultura (-0,0040; p = 0,500) quanto na pastagem (-0,0355; p = 0,217).
+% (3) Assim, encerramos a etapa OLS com três conclusões claras: primeiro, OLS fornece um diagnóstico descritivo útil do sinal negativo agregado; segundo, a interação P vezes Z já sugere inclinação relativa positiva; terceiro, OLS não resolve H1a nem H1b porque mistura variações espaciais e temporais e não isola a modulação institucional. Passamos agora aos modelos de efeitos fixos.
+
+% ================================================
+% SLIDE 6: EFEITOS FIXOS (1/7) — CONSTRUÇÃO F0 -> F4
+% ================================================
+\begin{frame}{Efeitos Fixos (1/7): construção passo a passo de H1a (de F0 a F4)}
+\begin{columns}[T]
+\begin{column}{0.55\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Etapa ($\beta$ de $\ln P_{t-1}\times Z$)} & \textbf{Agr.\ Soja} & \textbf{Agr.\ Milho} & \textbf{Pas.\ Soja} & \textbf{Pas.\ Milho}\\
+\midrule
+Ponte OLS em log (sem FE) & \est{0{,}1448^{*}}{0{,}0789} & -- & -- & --\\
+F0: + FE Município ($\alpha_m$) & \est{0{,}1424^{**}}{0{,}0551} & -- & -- & --\\
+F1: + FE Ano ($\alpha_m + \gamma_t$) & \est{0{,}1401^{**}}{0{,}0546} & \est{0{,}0933^{***}}{0{,}0281} & \est{0{,}5519^{***}}{0{,}1334} & \est{0{,}4691^{***}}{0{,}1269}\\
+F2: FE Mun.\ + Bioma$\times$Ano & \est{0{,}1460^{***}}{0{,}0546} & \est{0{,}1131^{***}}{0{,}0329} & \est{0{,}2571^{**}}{0{,}1277} & \est{0{,}4660^{***}}{0{,}1351}\\
+F3: + Tendência ($Z\times \tau_t$) & \est{0{,}0797^{**}}{0{,}0328} & \est{0{,}0494^{***}}{0{,}0164} & \est{0{,}3116^{***}}{0{,}1018} & \est{0{,}4565^{***}}{0{,}1393}\\
+\midrule
+\textbf{F4: + Chuva (Referência)} & \textcolor{verde}{\textbf{\est{0{,}0848^{**}}{0{,}0358}}} & \textcolor{verde}{\textbf{\est{0{,}0519^{***}}{0{,}0179}}} & \textcolor{verde}{\textbf{\est{0{,}3206^{***}}{0{,}1016}}} & \textcolor{verde}{\textbf{\est{0{,}4600^{***}}{0{,}1397}}}\\
+\midrule
+Tendência ($Z\times \tau_t$) em F4 & \est{0{,}0405^{***}}{0{,}0144} & \est{0{,}0538^{***}}{0{,}0152} & \est{-0{,}0485}{0{,}0369} & \est{0{,}0033}{0{,}0413}\\
+Anomalia de chuva ($R_{mt}$) & \est{-0{,}0135^{**}}{0{,}0063} & \est{-0{,}0152^{**}}{0{,}0067} & \est{-0{,}0236}{0{,}0155} & \est{-0{,}0210}{0{,}0155}\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+{\fontsize{6.3}{7.4}\selectfont Mesmos $N=2.767$ pares efetivos ($134$ mun., $24$ anos) em todas as linhas. Cluster municipal ($G=134$, $gl=133$, exceto Ponte OLS).\par}
+\end{column}
+
+\begin{column}{0.43\textwidth}
+\begin{block}{Como F0--F4 Responde a H1a?}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.9mm}
+    \item \textbf{1.\ De onde vem a identificação?} $\alpha_m$ absorve $Z_m$ fixo, relevo e distância; $\lambda_{b(m),t}$ absorve $\ln P_{t-1}$ comum e choques anuais de cada bioma (câmbio, juros, leis). Sobra a variação diferencial entre cidades de aptidões distintas no mesmo bioma e ano.
+    \item \textbf{2.\ Papel crítico de $Z\times\tau_t$ (F2 $\to$ F3):} introduzir a tendência linear por aptidão reduz o coeficiente agrícola em quase metade ($0{,}146 \to 0{,}080$ na soja; $0{,}113 \to 0{,}049$ no milho), evitando que $\beta$ roube a difusão tecnológica secular.
+    \item \textbf{3.\ F4 confirma o sinal de H1a:} todas as 4 exposições são positivas e significantes a 1\%--5\% sob cluster municipal.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seção 1.2.2; \texttt{coeficientes.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Agora entramos nos modelos com efeitos fixos (seção 1.2.2), mantendo exatamente os mesmos 2.767 pares efetivos de 134 municípios em todos os degraus de F0 até F4.
+% (2) Uma dúvida frequente em banca é: se os efeitos fixos municipais absorvem a aptidão fixa e os efeitos de bioma por ano absorvem o preço anual comum, de onde vem o coeficiente? Ele vem da interação: medimos se, dentro do mesmo bioma e no mesmo ano, municípios 1 desvio-padrão mais aptos respondem com maior aceleração da conversão quando a cotação internacional sobe.
+% (3) Vejam o degrau mais importante da tabela: ao passar de F2 para F3 e incluir a tendência temporal específica por aptidão (Z vezes tau), o coeficiente agrícola cai de 0,1460 para 0,0797 na soja e de 0,1131 para 0,0494 no milho. Sem essa tendência, o preço capturaria a modernização gradual das regiões mais férteis ao longo das décadas.
+% (4) Completando com a anomalia de precipitação em F4, chegamos à especificação de referência: +0,0848 na soja (p = 0,019) e +0,0519 no milho (p = 0,004) para agricultura, e +0,3206 e +0,4600 para pastagem.
+
+% ================================================
+% SLIDE 7: EFEITOS FIXOS (2/7) — DESTINOS E MODELO CONJUNTO (M3)
+% ================================================
+\begin{frame}{Efeitos Fixos (2/7): magnitudes por destino e exposição conjunta (M3)}
+\begin{columns}[T]
+\begin{column}{0.54\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{Diferencial (+10\% preço $\times$ +1 DP apt.)} & \textbf{Soja (pp)} & \textbf{Milho (pp)}\\
+\midrule
+Agricultura (média $0{,}1124\%$ ao ano) & $+0{,}0081\;[0{,}0013;\, 0{,}0148]$ & $+0{,}0049\;[0{,}0016;\, 0{,}0083]$\\
+Pastagem (média $1{,}1921\%$ ao ano) & $+0{,}0306\;[0{,}0114;\, 0{,}0497]$ & $+0{,}0438\;[0{,}0175;\, 0{,}0702]$\\
+\textbf{Contraste direto $Y_{\text{agr}} - Y_{\text{pas}}$} & \textcolor{alerta}{\textbf{$-0{,}0225^{**}\;[-0{,}0404;\, -0{,}0045]$}} & \textcolor{alerta}{\textbf{$-0{,}0389^{***}\;[-0{,}0647;\, -0{,}0131]$}}\\
+\midrule
+\textbf{Modelo Conjunto F5 (Soja + Milho)} & \textbf{Exposição Soja ($\beta_s$)} & \textbf{Exposição Milho ($\beta_m$)}\\
+\midrule
+Agricultura (F5, $\text{corr.\ res.} = 0{,}532$) & \est{0{,}0815^{*}}{0{,}0433} & \est{0{,}0060}{0{,}0239}\\
+Pastagem (F5) & \est{0{,}1157}{0{,}1058} & \textcolor{verde}{\textbf{\est{0{,}3973^{***}}{0{,}1515}}}\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1.2mm}
+{\fontsize{6.3}{7.4}\selectfont $N=2.767$ ($134$ mun.). ICs de 95\% com cluster municipal ($gl=133$). Contraste $Y_{\text{agr}}-Y_{\text{pas}}$ sob cluster duplo: $p=0{,}123$ (soja) e $p=0{,}051$ (milho). Wald F5 ($F(2,133)$): Agr.\ $F=4{,}12$ ($p=0{,}018$ mun.; $p=0{,}170$ duplo); Pas.\ $F=6{,}31$ ($p=0{,}002$).\par}
+\end{column}
+
+\begin{column}{0.44\textwidth}
+\begin{block}{O que os Destinos e F5 Revelam?}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.95mm}
+    \item \textbf{1.\ Magnitude econômica (agricultura):} alta de $+10\%$ no preço da soja com $+1\text{ DP}$ de aptidão associa-se a $+0{,}0081$ pp ($+7{,}2\%$ da média); para $+50\%$ no preço, equivale a $+0{,}0344$ pp ($+30{,}6\%$).
+    \item \textbf{2.\ Pastagem é 3,8$\times$ a 8,9$\times$ maior em pp:} o contraste formal $Y_{\text{agr}}-Y_{\text{pas}}$ é negativo ($-0{,}0225^{**}$ e $-0{,}0389^{***}$), mas a taxa média do pasto supera 10 vezes a da lavoura e só observamos o \textit{primeiro destino}.
+    \item \textbf{3.\ Separação soja vs.\ milho (F5):} após FE e tendências, as exposições mantêm correlação de $0{,}532$. Na lavoura, a soja retém o sinal ($0{,}0815^*$) e o milho vai a $0{,}0060$; no pasto, ocorre o inverso ($0{,}3973^{***}$ no milho).
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seções 1.2.3 e 1.2.6; \texttt{wald.csv} e \texttt{conferencia\_coordenacao.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Neste slide traduzimos os coeficientes de F4 para pontos percentuais concretos — considerando uma alta real de 10% no preço e 1 desvio-padrão de aptidão — e confrontamos os dois destinos da conversão.
+% (2) Na agricultura, o diferencial estimado é de +0,0081 ponto percentual para soja (+7,2% sobre a taxa média de 0,1124%) e +0,0049 para milho. Na pastagem, o diferencial em pontos percentuais sobe para +0,0306 e +0,0438. A regressão direta da diferença agricultura menos pastagem confirma que o diferencial em pontos percentuais é maior no pasto (-0,0225 e -0,0389, significantes com agrupamento municipal; p = 0,123 e 0,051 sob agrupamento duplo).
+% (3) Essa diferença decorre em parte de a taxa média de abertura para pastagem ser mais de dez vezes superior à agrícola, e de os dados identificarem apenas o primeiro destino observado da vegetação suprimida.
+% (4) Na parte inferior, o modelo conjunto F5 coloca soja e milho na mesma regressão. A correlação residual das exposições é 0,532. Na agricultura, a soja retém praticamente todo o sinal (0,0815) e o milho cai para 0,0060, com teste de Wald conjunto significativo sob cluster municipal (p = 0,018), mas não sob cluster duplo (p = 0,170).
+
+% ================================================
+% SLIDE 8: EFEITOS FIXOS (3/7) — SENSIBILIDADE DA INFERÊNCIA TEMPORAL
+% ================================================
+\begin{frame}{Efeitos Fixos (3/7): a precisão de H1a depende de como tratamos os 24 anos}
+\begin{columns}[T]
+\begin{column}{0.55\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{Inferência ($+10\%$ preço $\times$ $+1$ DP)} & \textbf{Soja (IC 95\% e $p$)} & \textbf{Milho (IC 95\% e $p$)}\\
+\midrule
+\multicolumn{3}{l}{\textit{Painel A --- Agricultura ($+0{,}00809$ pp soja; $+0{,}00494$ pp milho)}}\\
+(1) Cluster Municipal ($G=134$) & $[0{,}00134;\, 0{,}01483]$ ($p=0{,}019$) & $[0{,}00158;\, 0{,}00831]$ ($p=0{,}004$)\\
+(2) Cluster Duplo Mun.+Ano ($gl=23$) & \textcolor{alerta}{$[-0{,}00139;\, 0{,}01757]$ ($p=0{,}091$)} & \textcolor{alerta}{$[-0{,}00052;\, 0{,}01041]$ ($p=0{,}074$)}\\
+(3) Escores Anuais FWL + HAC(2) & \textcolor{verde}{$[0{,}00099;\, 0{,}01519]$ ($p=0{,}027$)} & $[-0{,}00002;\, 0{,}00991]$ ($p=0{,}051$)\\
+\midrule
+\multicolumn{3}{l}{\textit{Painel B --- Pastagem ($+0{,}03055$ pp soja; $+0{,}04384$ pp milho)}}\\
+(1) Cluster Municipal ($G=134$) & $[0{,}01140;\, 0{,}04971]$ ($p=0{,}002$) & $[0{,}01750;\, 0{,}07018]$ ($p=0{,}001$)\\
+(2) Cluster Duplo Mun.+Ano ($gl=23$) & $[0{,}00410;\, 0{,}05701]$ ($p=0{,}025$) & $[0{,}00552;\, 0{,}08216]$ ($p=0{,}027$)\\
+(3) Escores Anuais FWL + HAC(2) & $[0{,}00213;\, 0{,}05898]$ ($p=0{,}036$) & $[0{,}00894;\, 0{,}07874]$ ($p=0{,}016$)\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1.2mm}
+{\fontsize{6.3}{7.4}\selectfont $N=2.767$ ($134$ mun., $24$ anos). Retirar 1 ano por vez: $\hat\beta_s \in [0{,}0490; 0{,}1011]$, $\hat\beta_m \in [0{,}0407; 0{,}0652]$. Sem 2012--2013 ($N=2.547$): $\hat\beta_s=0{,}0947$, $\hat\beta_m=0{,}0624$.\par}
+\end{column}
+
+\begin{column}{0.43\textwidth}
+\begin{block}{Por que Testar Três Covariâncias?}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.9mm}
+    \item \textbf{1.\ Apenas 24 cotações anuais:} o cluster municipal supõe erros independentes entre cidades no mesmo ano. O cluster duplo admite choques comuns no ano; o HAC(2) agrega os escores anuais (FWL) e corrige autocorrelação em janela de 2 defasagens.
+    \item \textbf{2.\ O que resiste:} na pastagem, os dois grãos mantêm $p<0{,}05$ nas três covariâncias. Na agricultura, a soja exclui zero em municipal ($p_{\text{Holm}}=0{,}019$) e HAC(2) ($p=0{,}027$), ficando a 10\% no cluster duplo ($p=0{,}091$).
+    \item \textbf{3.\ Concentração vs.\ influência:} 2012--2013 somam $40{,}5\%$ da dispersão residual do milho ($\sum \tilde X_m^2$), mas retirá-los preserva ambos os coeficientes positivos.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seção 1.2.6; \texttt{conferencia\_coordenacao.csv} e \texttt{influencia\_ano.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Uma pergunta central da banca sobre o painel é se a significância de H1a é artificial por termos apenas 24 cotações anuais repetidas em 134 municípios. Para responder a isso, comparamos três matrizes de covariância sobre exatamente a mesma estimativa pontual de F4.
+% (2) Na agricultura, sob agrupamento municipal (com ajuste de Holm para os dois grãos), soja (p = 0,019) e milho (p = 0,009) são significantes; no método HAC com duas defasagens sobre os escores anuais, a soja continua significante a 5% (p = 0,027) e o milho fica na borda (p = 0,051, com limite inferior em -0,00002 pp). Sob agrupamento duplo por município e ano, ambos ficam significantes apenas a 10% (p = 0,091 e 0,074).
+% (3) Já na pastagem, tanto soja quanto milho mantêm intervalos estritamente positivos e p abaixo de 0,036 nos três métodos de inferência.
+% (4) Verificamos também a influência de anos específicos: embora 2012 e 2013 concentrem 40,5% da variação residual do milho, excluir qualquer ano isolado ou o biênio 2012–2013 em bloco preserva os sinais positivos (0,0947 na soja e 0,0624 no milho).
+
+% ================================================
+% SLIDE 9: EFEITOS FIXOS (4/7) — TIMING, PLACEBO (t+1) E PÓS-2005
+% ================================================
+\begin{frame}{Efeitos Fixos (4/7): preço futuro ($t+1$) e recorte pós-2005 qualificam H1a}
+\begin{columns}[T]
+\begin{column}{0.55\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{Ordem temporal (Agricultura, $N=2.633$)} & \textbf{Soja ($\beta_s$)} & \textbf{Milho ($\beta_m$)}\\
+\midrule
+Só defasado ($t-1$) na ponte & \est{0{,}0825^{**}}{0{,}0349} & \est{0{,}0499^{***}}{0{,}0172}\\
+Só corrente ($t$) na ponte & \est{0{,}0738^{**}}{0{,}0299} & \est{0{,}0717^{***}}{0{,}0225}\\
+\textbf{Defasado ($t-1$) + Futuro ($t+1$) juntos:} & & \\
+\quad Termo defasado ($t-1$) & \est{0{,}0559^{**}}{0{,}0261} & \est{0{,}0198^{**}}{0{,}0100}\\
+\quad \textbf{Termo futuro ($t+1$) [placebo]} & \textcolor{alerta}{\textbf{\est{+0{,}0844^{**}}{0{,}0338}}} & \textcolor{alerta}{\textbf{\est{+0{,}1026^{***}}{0{,}0304}}}\\
+\midrule
+\textbf{Subjanela 2006--2024 ($N=2.189$)} & \textbf{Soja ($\beta_s$)} & \textbf{Milho ($\beta_m$)}\\
+\midrule
+Referência F4 (pós-2005) & \est{-0{,}0067}{0{,}0083} & \est{-0{,}0040}{0{,}0079}\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1.2mm}
+{\fontsize{6.3}{7.4}\selectfont Ponte temporal: $2.633$ pares ($133$ mun., $23$ anos). Futuro ($t+1$) com cluster duplo / HAC(2): soja $p=0{,}074$ / $0{,}067$; milho $p_{\text{Holm}}=0{,}051$ / $0{,}052$. Pastagem em `lead`: $\beta_{t-1}$ positivo ($0{,}449^{***}$ e $0{,}555^{***}$) e $\beta_{t+1}$ negativo ($-0{,}419^{*}$ e $-0{,}317^{*}$). Subjanela 2006--2024: $134$ mun., $19$ anos.\par}
+\end{column}
+
+\begin{column}{0.43\textwidth}
+\begin{block}{O que o Placebo e o Pós-2005 Significam?}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.95mm}
+    \item \textbf{1.\ Preço futuro ($t+1$) positivo na lavoura:} condicionado a $t-1$, o preço de $t+1$ entra forte ($+0{,}0844^{**}$ soja; $+0{,}1026^{***}$ milho; $p_{\text{Holm,mun}}=0{,}0019$).
+    \item \textbf{2.\ Por que isso acontece?} Preços agrícolas têm forte persistência serial ($r \approx 0{,}73$); além disso, derrubar mata, destocar e corrigir o solo leva 2 a 3 anos, gerando resposta ligada a expectativas de ciclo (ou fatores omitidos do ciclo).
+    \item \textbf{3.\ Dependência da janela (2006--2024):} ao excluir 2001--2005, o diferencial agrícola zera ($-0{,}0067$ e $-0{,}0040$). H1a localiza associações nos \textbf{ciclos históricos}, não choques exógenos de um único ano.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seções 1.2.4 e 1.2.7; \texttt{conferencia\_coordenacao.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Neste slide aplicamos dois testes críticos de delimitação temporal para H1a: o teste de ordem temporal com preço futuro em t+1 (seção 1.2.4) e o recorte da subjanela pós-2005 (seção 1.2.7).
+% (2) Nos mesmos 2.633 pares com preço futuro disponível, ao incluirmos t-1 e t+1 juntos na agricultura, o coeficiente do preço futuro entra positivo e estatisticamente significante: +0,0844 na soja (p = 0,014 municipal; p = 0,074 duplo) e +0,1026 no milho (p de Holm = 0,0019 municipal e ~0,051 em cluster duplo e HAC). Na pastagem, ocorre o oposto: t-1 fica ainda mais forte e t+1 entra negativo.
+% (3) Em paralelo, quando restringimos a especificação F4 para 2006–2024 (2.189 pares), os coeficientes agrícolas da soja (-0,0067) e do milho (-0,0040) vão a zero.
+% (4) O que isso mostra? Primeiro, o estímulo diferencial agrícola concentrou-se na fase de expansão inicial antes de 2006; segundo, devido à persistência dos preços e ao ciclo plurianual de preparo da terra, o modelo capta associações diferenciais ligadas a ciclos de mercado, e não o efeito causal isolado de uma cotação anual específica.
+
+% ================================================
+% SLIDE 10: EFEITOS FIXOS (5/7) — H1b COM AUTOS DE FLORA
+% ================================================
+\begin{frame}{Efeitos Fixos (5/7): testando H1b com autos de flora na amostra fiscal}
+\begin{columns}[T]
+\begin{column}{0.55\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Passo (amostra fiscal, $N=1.125$)} & \textbf{Agr.\ Soja} & \textbf{Agr.\ Milho} & \textbf{Pas.\ Soja} & \textbf{Pas.\ Milho}\\
+\midrule
+Referência Ampla F4 ($N=2.767$) & \est{0{,}0848^{**}}{0{,}0358} & \est{0{,}0519^{***}}{0{,}0179} & \est{0{,}3206^{***}}{0{,}1016} & \est{0{,}4600^{***}}{0{,}1397}\\
+\textbf{1.\ Ponte Fiscal ($F4$ sem autos)} & \textcolor{alerta}{\textbf{\est{0{,}0230}{0{,}0544}}} & \textcolor{alerta}{\textbf{\est{0{,}0126}{0{,}0222}}} & \est{0{,}2739^{*}}{0{,}1537} & \est{0{,}4019^{*}}{0{,}2102}\\
+2.\ Nível de autos ($F_{t-1}$) & \est{0{,}0034}{0{,}0063} & \est{0{,}0029}{0{,}0063} & \est{0{,}0166}{0{,}0258} & \est{0{,}0154}{0{,}0262}\\
+\midrule
+\multicolumn{5}{l}{\textbf{3--4.\ Modelo Completo com Tripla:} $\theta(F) = \beta + \delta F$, $F = \ln(1 + \text{autos}_{t-1})$}\\
+Gradiente em $F=0$ ($\hat\beta$) & \est{0{,}0439}{0{,}0724} & \est{0{,}0137}{0{,}0271} & \est{0{,}3316}{0{,}2416} & \est{0{,}5227}{0{,}3176}\\
+Termo $\ln P \times F$ & \est{+0{,}0576^{**}}{0{,}0252} & \est{+0{,}0358^{*}}{0{,}0193} & \est{-0{,}3513^{***}}{0{,}1197} & \est{-0{,}2793^{***}}{0{,}1010}\\
+\textbf{Tripla ($\hat\delta$, H1b prevê $<0$)} & \est{-0{,}0062}{0{,}0121} & \est{-0{,}0014}{0{,}0124} & \est{-0{,}0958}{0{,}0756} & \est{-0{,}1647}{0{,}1263}\\
+\quad IC 95\% municipal de $\hat\delta$ & $[-0{,}030;\, +0{,}018]$ & $[-0{,}026;\, +0{,}023]$ & $[-0{,}245;\, +0{,}054]$ & $[-0{,}415;\, +0{,}085]$\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+{\fontsize{6.3}{7.4}\selectfont Amostra fiscal elegível ($1.125$ pares, $123$ mun., $23$ anos): $237$ zeros temáticos e $888$ positivos (apenas $38$ pares em 2002--2005, todos $>0$). Cluster municipal ($gl=122$).\par}
+\end{column}
+
+\begin{column}{0.43\textwidth}
+\begin{block}{Por que os Autos Não Fecham H1b?}
+\fontsize{7.5}{9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.9mm}
+    \item \textbf{1.\ Queda na Ponte antes dos autos:} a amostra elegível retém $40{,}7\%$ dos pares e tem taxa agrícola média menor ($0{,}0768\%$ vs.\ $0{,}1368\%$). Só de mudar a amostra, o gradiente da soja cai de $0{,}0848$ para $0{,}0230$ ($p=0{,}674$).
+    \item \textbf{2.\ Tripla $\hat\delta$ imprecisa:} embora negativa nos 4 modelos, todos os IC 95\% incluem zero ($p=0{,}608$ soja e $p=0{,}913$ milho na lavoura; de $0 \to 5$ autos na soja agrícola, $-0{,}0011$ pp, IC $[-0{,}0051; +0{,}0030]$).
+    \item \textbf{3.\ Sinal de focalização:} $\ln P \times F > 0$ na agricultura ($+0{,}0576^{**}$) sugere que o IBAMA autua mais onde/quando há maior pressão de abertura, impedindo leitura causal direta.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seção 1.2.5; \texttt{coeficientes.csv} e \texttt{contrastes\_h1b\_adversarial.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Passamos agora para o teste de H1b: os autos de flora do IBAMA no ano anterior reduzem a sensibilidade da conversão aos preços em terras aptas?
+% (2) A amostra fiscal efetiva reúne 1.125 pares de 123 municípios, dos quais 237 são zeros temáticos elegíveis e 888 são positivos — com apenas 38 pares no período 2002–2005, todos positivos.
+% (3) O primeiro diagnóstico vem da ponte fiscal: antes de inserir qualquer variável de autuação, apenas restringindo o modelo F4 a esses 1.125 pares, o coeficiente agrícola da soja cai de 0,0848 para 0,0230 (p = 0,674) e o do milho cai de 0,0519 para 0,0126 (p = 0,570). A seleção amostral altera o gradiente base antes da fiscalização entrar.
+% (4) Ao estimar a interação tripla completa, o parâmetro delta é negativo nos quatro casos (-0,0062 e -0,0014 na agricultura; -0,0958 e -0,1647 na pastagem), mas com intervalos amplos que abrangem redução e aumento sob agrupamento municipal. Além disso, o termo preço vezes autos entra positivo na agricultura (+0,0576), indicando provável focalização da fiscalização em períodos ou locais de pressão.
+
+% ================================================
+% SLIDE 11: EFEITOS FIXOS (6/7) — H1b COM NOVOS EMBARGOS
+% ================================================
+\begin{frame}{Efeitos Fixos (6/7): H1b com novos embargos e sensibilidade à amostra}
+\begin{columns}[T]
+\begin{column}{0.55\textwidth}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{Agricultura (termos novos de embargo)} & \textbf{Soja} & \textbf{Milho}\\
+\midrule
+\multicolumn{3}{l}{\textit{Painel A --- Parâmetros em log ($\theta(E) = \beta + \delta \ln(1+\text{emb}_{t-1})$)}}\\
+Amostra ampla ($N=2.767$): $\hat\beta(0)$ & \est{0{,}0933^{**}}{0{,}0375} & \est{0{,}0483^{***}}{0{,}0169}\\
+\quad Tripla $\hat\delta$ (amostra ampla) & \textcolor{verde}{\textbf{\est{-0{,}0314^{*}}{0{,}0179}}} & \est{+0{,}0068}{0{,}0165}\\
+Recorte fiscal ($N=1.125$): $\hat\beta(0)$ & \est{0{,}0150}{0{,}0669} & \est{0{,}0054}{0{,}0225}\\
+\quad Tripla $\hat\delta$ (recorte fiscal) & \textcolor{alerta}{\textbf{\est{+0{,}0112}{0{,}0152}}} & \est{+0{,}0150}{0{,}0141}\\
+\midrule
+\multicolumn{3}{l}{\textit{Painel B --- Contraste $0 \to 1$ registro ($+10\%$ preço $\times$ $+1$ DP apt., pp)}}\\
+Autos de flora ($N=1.125$) & $-0{,}0004\;[-0{,}0020;\, +0{,}0012]$ & $-0{,}0001\;[-0{,}0017;\, +0{,}0015]$\\
+Novos embargos ($N=2.767$) & \textcolor{verde}{$-0{,}0021\;[-0{,}0044;\, +0{,}0003]$} & $+0{,}0004\;[-0{,}0017;\, +0{,}0026]$\\
+Novos embargos ($N=1.125$) & \textcolor{alerta}{$+0{,}0007\;[-0{,}0013;\, +0{,}0027]$} & $+0{,}0010\;[-0{,}0009;\, +0{,}0028]$\\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+{\fontsize{6.3}{7.4}\selectfont $11.423$ de $12.284$ termos geolocalizados em MT ($N=2.767$: $1.757$ zeros e $268$ com $1$ embargo). IC municipal. Na amostra ampla da soja, $\hat\delta_s$ tem $p_{\text{mun}}=0{,}081$, $p_{\text{duplo}}=0{,}157$ e $p_{\text{HAC2}}=0{,}177$.\par}
+\end{column}
+
+\begin{column}{0.43\textwidth}
+\begin{block}{Por que o Indício nos Embargos Não Fecha H1b?}
+\fontsize{6.8}{7.9}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.25mm}
+    \item \textbf{1.\ Indício pontual na amostra ampla (soja):} passar de $0 \to 1$ embargo reduz o diferencial estimado de $+0{,}0089$ para $+0{,}0068$ pp ($-0{,}0021$ pp, ou $-23{,}3\%$), coerente com bloqueio de crédito e uso da terra.
+    \item \textbf{2.\ Quatro limites que mantêm H1b aberta:}
+    \begin{enumerate}
+        \fontsize{6.6}{7.7}\selectfont
+        \setlength{\itemsep}{0.1mm}
+        \item Todos os ICs de 95\% do contraste $0 \to 1$ incluem zero.
+        \item Na soja ampla, cluster duplo ($p=0{,}157$) e HAC(2) ($p=0{,}177$) perdem significância até a 10\%.
+        \item No milho, a tripla pontual é positiva ($+0{,}0068$).
+        \item \textbf{Nos mesmos $1.125$ pares dos autos, a tripla da soja troca de sinal ($-0{,}0314 \to +0{,}0112$)!}
+    \end{enumerate}
+    \item \textbf{3.\ Implicação:} a diferença entre embargos e autos reflete a \textbf{cobertura amostral}, não dissuasão confirmada.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+% \fonte{Notebook v6, Seção 1.2.8; \texttt{embargos\_contrastes.csv} e \texttt{embargos\_gradientes.csv}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Para verificar se o resultado nulo de H1b vinha apenas das limitações dos autos de infração, a seção 1.2.8 reconstrói a contagem anual de novos termos de embargo do IBAMA geolocalizados em Mato Grosso (11.423 termos válidos), preservando todos os 2.767 pares observados.
+% (2) Na amostra ampla da soja, a tripla de novos embargos entra negativa (-0,0314; p municipal = 0,081): passar de zero para um embargo reduz o diferencial preço-aptidão de +0,0089 para +0,0068 ponto percentual (-0,0021 pp). Esse indício pontual é compatível com a hipótese H1b.
+% (3) Contudo, quatro testes impedem dar H1b como confirmada. Primeiro, os intervalos de confiança de 95% abrangem zero nas três covariâncias. Segundo, sob cluster duplo (p = 0,157) e HAC(2) (p = 0,177) não há significância sequer a 10%. Terceiro, no milho a tripla é positiva (+0,0068).
+% (4) Quarto, e mais decisivo: quando estimamos o mesmo modelo de embargos exatamente sobre os 1.125 pares da amostra fiscal dos autos, o coeficiente da soja inverte para +0,0112 (+0,0007 pp no contraste 0 para 1). Isso prova que a cobertura amostral altera o sinal estimado.
+
+% ================================================
+% SLIDE 12: VEREDITO FINAL — H1a E H1b
+% ================================================
+\begin{frame}{Síntese diagnóstica: até onde conseguimos responder H1a e H1b?}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{H1a: Sim, com Apoio Parcial e Qualificado}
+\fontsize{7.0}{8.3}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.5mm}
+    \item \textbf{O que sustentam os dados ($N=2.767$, 2001--2024):} em painel com FE de Município e Bioma$\times$Ano, tendência por aptidão e chuva ($F4$), preços reais mais altos associam-se a maior conversão bruta nos solos mais aptos: \textbf{$\hat\beta_s=0{,}0848^{**}$} e \textbf{$\hat\beta_m=0{,}0519^{***}$} (agricultura); \textbf{$\hat\beta_s=0{,}3206^{***}$} e \textbf{$\hat\beta_m=0{,}4600^{***}$} (pastagem, $3{,}8\times$--$8{,}9\times$ maior em pp).
+    \item \textbf{Quatro qualificações obrigatórias:}
+    \begin{enumerate}
+        \fontsize{6.8}{8.0}\selectfont
+        \setlength{\itemsep}{0.2mm}
+        \item \textit{Inferência (24 anos):} na lavoura, cluster duplo fica a 10\% ($p=0{,}091$ e $0{,}074$); pastagem e soja HAC(2) mantêm $p<0{,}05$.
+        \item \textit{Conjunto ($F5$):} soja retém sinal ($0{,}0815^*$) e milho zera ($0{,}0060$).
+        \item \textit{Janela:} na lavoura, concentra-se antes de 2006 (pós-2005 $\approx 0$).
+        \item \textit{Placebo $t+1$ positivo:} reflete \textbf{associações diferenciais nos ciclos}, não causalidade anual pontual.
+    \end{enumerate}
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.49\textwidth}
+\begin{block}{H1b: Inconclusiva com as Proxies Observadas}
+\fontsize{7.1}{8.4}\selectfont
+\begin{itemize}
+    \setlength{\itemsep}{0.6mm}
+    \item \textbf{1.\ Autos de flora ($N=1.125$):} a amostra fiscal já derruba o gradiente base antes dos autos ($0{,}0848 \to 0{,}0230$ na soja) e a tripla tem IC que abrange ambos os sinais ($\hat\delta_s=-0{,}0062$, $p=0{,}608$; $\hat\delta_m=-0{,}0014$, $p=0{,}913$).
+    \item \textbf{2.\ Novos embargos ($N=2.767$ vs.\ $1.125$):} indício de atenuação na soja ampla ($\hat\delta_s=-0{,}0314^*$, $-0{,}0021$ pp de $0\to 1$) tem IC95\% com zero, perde precisão sob cluster duplo/HAC e \textbf{troca de sinal ($+0{,}0112$) no recorte fiscal}.
+    \item \textbf{3.\ Limite de identificação:} sem variação exógena da fiscalização, focalização e dissuasão permanecem misturadas ($\ln P \times F > 0$ na lavoura).
+\end{itemize}
+\end{block}
+\vspace{0.3mm}
+\centering\color{verde}\fontsize{7.5}{8.8}\selectfont\textbf{Meta atingida: sabemos exatamente o que o painel sustenta e onde estão os limites de H1a e H1b.}
+\end{column}
+\end{columns}
+% \fonte{Síntese consolidada da v6: \texttt{DECISAO\_FINAL.md} e \texttt{INTERPRETACAO.md}.}
+\end{frame}
+%% COMENTÁRIO:
+% (1) Chegamos à meta máxima desta apresentação: conseguimos responder H1a e H1b com os dados e especificações da v6?
+% (2) Para H1a, a resposta é sim, mas com apoio parcial, associativo e quatro qualificações transparentes. No período completo de 2001 a 2024, municípios de maior aptidão convertem mais vegetação nativa quando os preços sobem — tanto para agricultura (0,0848 na soja e 0,0519 no milho) quanto para pastagem (0,3206 e 0,4600). Porém, devemos registrar honestamente no artigo que: na agricultura, o cluster duplo reduz a precisão para 10%; no modelo conjunto, não se separa o milho da soja; o sinal agrícola zera após 2005; e o preço futuro positivo indica sensibilidade a ciclos plurianuais, e não choques causais isolados ano a ano.
+% (3) Para H1b, a conclusão rigorosa é que a evidência permanece inconclusiva. Nos autos de flora, a seleção amostral já reduz o gradiente antes da variável fiscal e a tripla é imprecisa. Nos novos termos de embargo, o indício negativo na soja da amostra ampla inclui zero no intervalo de 95%, perde força com covariância temporal e inverte de sinal quando restrito aos mesmos pares dos autos. Além disso, a provável focalização do IBAMA impede separar dissuasão de pressão de abertura sem uma fonte exógena de variação.
+% (4) Muito obrigado pela atenção! Estou aberto a perguntas e sugestões para o fechamento do Capítulo 1.
+
+\end{document}

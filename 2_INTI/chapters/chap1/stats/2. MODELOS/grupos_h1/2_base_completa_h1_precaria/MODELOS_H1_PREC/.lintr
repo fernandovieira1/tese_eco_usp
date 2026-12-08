@@ -1,0 +1,3 @@
+exclusions: list(
+    "modelos_fixos_h1_prec_v6.ipynb" = list(line_length_linter = Inf)
+  )

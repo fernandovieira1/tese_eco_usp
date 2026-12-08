@@ -1,0 +1,316 @@
+% !TeX program = pdflatex
+% Tópicos em Microeconomia Aplicada. 26 de novembro de 2026.
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{Madrid}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs,array,tabularx}
+\usepackage{amsmath,amsfonts,amssymb}
+
+% Paleta de cores oficial
+\definecolor{verde}{HTML}{24574D}
+\definecolor{azul}{HTML}{1769A5}
+\definecolor{grafite}{HTML}{253A40}
+\definecolor{cinza}{HTML}{7F8C8D}
+\definecolor{alerta}{HTML}{C0392B}
+
+\setbeamercolor{structure}{fg=verde}
+\setbeamercolor{title}{bg=verde,fg=white}
+\setbeamercolor{frametitle}{bg=verde,fg=white}
+\setbeamercolor{normal text}{fg=grafite}
+\setbeamertemplate{navigation symbols}{}
+
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1em]{author in head/foot}%
+      Retornos, instituições e conversão da vegetação nativa em Mato Grosso%
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,center]{date in head/foot}%
+      \insertframenumber\,/\,\inserttotalframenumber%
+    \end{beamercolorbox}%
+  }%
+}
+
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamertemplate{itemize items}[circle]
+
+\usepackage{adjustbox,tikz}
+\colorlet{terra}{azul}
+\colorlet{linha}{cinza!42}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\corpo}{\fontsize{8.8}{10.6}\selectfont}
+\newcommand{\dados}{\fontsize{8.2}{9.7}\selectfont}
+\newcommand{\nota}[1]{\par\vspace{1.7mm}{\raggedright\fontsize{7.5}{9.2}\selectfont #1\par}}
+\newcommand{\linhaf}[5]{\draw[#5,line width=.9pt] (#3,#1)--(#4,#1);\draw[#5] (#3,#1-.10)--(#3,#1+.10) (#4,#1-.10)--(#4,#1+.10);\fill[#5] (#2,#1) circle (1.8pt);}
+\setbeamercolor{equacao do slide}{bg=verde!6,fg=grafite}
+% O primeiro argumento identifica o modelo, o segundo traz a equação e o terceiro define as variáveis.
+\newcommand{\modeloslide}[3]{%
+  \begin{beamercolorbox}[wd=\textwidth,sep=1.2mm]{equacao do slide}
+    \raggedright{\fontsize{9.1}{10.8}\selectfont\textcolor{verde}{\textbf{#1}}\hspace{1.4mm}#2\par}
+    \vspace{.5mm}{\fontsize{7.8}{9.2}\selectfont #3\par}
+  \end{beamercolorbox}\vspace{1.3mm}%
+}
+\title{Preços agrícolas, aptidão da terra\\e conversão da vegetação nativa}
+\subtitle{Testes incrementais com OLS e efeitos fixos em Mato Grosso}
+\author{Fernando Vieira}
+\institute{Tópicos em Microeconomia Aplicada\\Faculdade de Economia, Administração e Contabilidade de Ribeirão Preto\\Universidade de São Paulo}
+\date{26 de novembro de 2026}
+
+\begin{document}
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{O que foi testado e como foram feitas as comparações?}
+\begin{columns}[T]
+\begin{column}{.46\textwidth}
+\begin{block}{Perguntas e desfechos}
+\corpo
+\begin{itemize}\setlength{\itemsep}{1.2mm}
+\item \textbf{H1a.} Quando o preço sobe, a taxa de conversão aumenta mais nos municípios de maior aptidão para o grão?
+\item \textbf{H1b.} Mais atuação ambiental registrada reduz esse diferencial por aptidão?
+\item \textbf{Desfechos.} Percentual do estoque nativo em $t-1$ convertido diretamente em agricultura ou pastagem em $t$. A agricultura inclui todas as lavouras.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{.52\textwidth}
+\begin{block}{Sequência dos testes}
+\corpo
+\begin{enumerate}\setlength{\itemsep}{1mm}
+\item \textbf{OLS.} Para agricultura e pastagem, começa-se com um preço. Depois entram outros preços, aptidão e, nos grãos, a interação entre preço e aptidão.
+\item \textbf{Efeitos fixos.} As equações são comparadas nas mesmas chaves, primeiro com interceptos municipais. Ao incluir efeitos de ano, identifica-se quais termos ainda variam. Tendência e chuva entram depois.
+\item \textbf{H1b e validade.} Repete-se a equação no recorte fiscal antes de testar se autos ou embargos alteram o diferencial. Os IC de 95\% mostram a precisão. O preço futuro e o recorte pós-2005 verificam o papel do período.
+\end{enumerate}
+\end{block}
+\end{column}
+\end{columns}
+\nota{Mato Grosso, 2001--2024. Painel de origem de 141 municípios, com peso igual por município--ano elegível. Fontes: MapBiomas 10.1, preços internacionais em US\$ de 2024, aptidão de sequeiro e alto insumo do GAEZ v4 e registros do Ibama.}
+\end{frame}
+
+\begin{frame}{Conclusões dos testes incrementais de OLS}
+\modeloslide{Equações}
+  {$Y=a+\sum_{g\in G} b_gP_g+C+u$ \qquad e, para cada grão, \quad $Y=a+bP_g+cZ_g+dP_gZ_g+u$.}
+  {$Y$ é a conversão para lavoura ou pasto (\% do estoque nativo inicial). $P_g$ é o preço real do ano anterior em desvios-padrão (DP) e $Z_g$ é a aptidão do município em DP. $G$ reúne um produto ou os três. Os controles $C$ entram na última linha da tabela.}
+\begin{columns}[T]
+\begin{column}{.52\textwidth}
+\dados
+\textbf{Conversão para lavoura por alta de 1 DP no preço}\par\vspace{1.4mm}
+\begin{tabularx}{\linewidth}{Lcc}\toprule
+\textbf{Regressores} & \textbf{Soja} & \textbf{Milho}\\\midrule
+Preço isolado & $-0{,}051$ & $-0{,}044$\\
+Soja, milho e boi & $-0{,}068$ & $0{,}049$\\
+Três preços + aptidões e bioma & $-0{,}068$ & $0{,}048$\\
+\bottomrule\end{tabularx}
+\nota{Em pontos percentuais, nos mesmos 2.767 pares município--ano. Avaliados um de cada vez, os preços de soja, milho e boi também têm associação negativa com a abertura para pasto.}
+\end{column}
+\begin{column}{.46\textwidth}
+\begin{block}{Menor queda nas terras mais aptas}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+O milho muda de sinal quando entram soja e boi. Como os grãos costumam encarecer juntos, é difícil atribuir a abertura a um deles.\par\vspace{1.6mm}
+Para a mesma alta da soja, a conversão agrícola varia $-0{,}053$ p.p. na aptidão média e $-0{,}021$ p.p. um DP acima. Essa queda menor é compatível com H1a, mas o intervalo de 95\% da diferença inclui zero.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Efeitos fixos começam só com o preço}
+\modeloslide{FE municipal}
+  {$Y_{it}=\alpha_i+\beta L_{t-1}+\varepsilon_{it}$;\qquad com interação, $Y_{it}=\alpha_i+\beta L_{t-1}+\delta L_{t-1}Z_i+\varepsilon_{it}$.}
+  {$Y_{it}$ é a conversão agrícola (\% do estoque nativo inicial). $L_{t-1}$ é o log centrado do preço real anterior da soja, $Z_i$ a aptidão em DP e $\alpha_i$ o intercepto municipal. A tabela acompanha uma alta de 10\% no preço nos mesmos 2.767 pares usados nos OLS.}
+\begin{columns}[T]
+\begin{column}{.57\textwidth}
+\dados
+\begin{tabularx}{\linewidth}{Lcc}\toprule
+\textbf{Mesma amostra, soja} & \shortstack{\textbf{Preço}\\\textbf{(p.p.)}} & \shortstack{\textbf{Diferencial}\\\textbf{por DP (p.p.)}}\\\midrule
+OLS só com preço & $-0{,}0218$ & ---\\
+1. Município, só preço & $-0{,}0215$ & ---\\
+2. Município, $+\,LZ$ & $-0{,}0223$ & $0{,}0136$\\
+3. Município e ano & \emph{absorvido} & $0{,}0134$\\
+4. Município e bioma--ano & \emph{absorvido} & $0{,}0139$\\
+5. $+$ tendência por aptidão & \emph{absorvido} & $0{,}0076$\\
+6. $+$ chuva & \emph{absorvido} & $0{,}0081$\\
+\bottomrule\end{tabularx}
+\nota{Nas duas primeiras linhas, a inclinação é comum a todos. Com interação, a coluna de preço se refere a $Z=0$. A tendência é linear por aptidão. A chuva mede a anomalia municipal em centenas de mm.}
+\end{column}
+\begin{column}{.41\textwidth}
+\begin{block}{O histórico de abertura importa}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+Dois municípios do mesmo bioma enfrentam a mesma cotação da soja. A comparação mostra se a abertura responde mais onde a terra tem maior potencial de produção.\par\vspace{1.6mm}
+Quando o modelo permite ritmos de abertura distintos conforme a aptidão, o diferencial estimado cai quase pela metade.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{O diferencial estimado é maior na abertura para pasto}
+\modeloslide{Modelo por destino}
+  {$Y^d_{it}=\alpha_i+\lambda_{b(i),t}+\beta_d L_{t-1}Z_i+\gamma_d Z_iT_t+\rho_d R_{it}+\varepsilon^d_{it}$.}
+  {$Y^d_{it}$ é a taxa de conversão para agricultura ou pastagem (\% do estoque nativo inicial). $L_{t-1}$ é o log centrado do preço real anterior e $Z_i$ é a aptidão GAEZ do grão em DP. $T_t$ mede décadas desde 2001 e $R_{it}$ mede a anomalia de chuva (100 mm). $\alpha_i$ e $\lambda_{b(i),t}$ são efeitos de município e bioma--ano.}
+\begin{columns}[T]
+\begin{column}{.54\textwidth}
+\dados
+\textbf{Diferencial de conversão por destino (p.p.)}\par\vspace{2mm}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[x=63cm,y=.57cm,every node/.style={font=\scriptsize}]
+\draw[linha,line width=.7pt] (0,.5)--(0,4.4);
+\node[anchor=east,font=\small] at (-.0015,4) {Agricultura, soja};
+\linhaf{4}{0.008085939173006863}{0.0013405099744711708}{0.014831368371542576}{verde}
+\node[anchor=west,font=\small,text=verde] at (0.015831368371542576,4) {$0{,}0081$};
+\node[anchor=east,font=\small] at (-.0015,3) {Agricultura, milho};
+\linhaf{3}{0.00494468822263445}{0.0015758812912832776}{0.008313495153985613}{verde}
+\node[anchor=west,font=\small,text=verde] at (0.009313495153985614,3) {$0{,}0049$};
+\node[anchor=east,font=\small] at (-.0015,2) {Pastagem, soja};
+\linhaf{2}{0.030553128267337602}{0.011397463703010457}{0.04970879283166474}{terra}
+\node[anchor=west,font=\small,text=terra] at (0.05070879283166474,2) {$0{,}0306$};
+\node[anchor=east,font=\small] at (-.0015,1) {Pastagem, milho};
+\linhaf{1}{0.04383799264565576}{0.01749981983593839}{0.07017616545537322}{terra}
+\node[anchor=west,font=\small,text=terra] at (0.07117616545537322,1) {$0{,}0438$};
+\draw[cinza] (0,0)--(.075,0);
+\foreach \x/\lab in {0/0,.02/{0,02},.04/{0,04},.06/{0,06}}{\draw[cinza] (\x,0)--(\x,-.1) node[below,font=\scriptsize]{\lab};}
+\end{tikzpicture}
+\end{adjustbox}
+\nota{Alta de 10\% no preço e diferença de 1 DP na aptidão, com a especificação final do slide anterior. Cada ponto é $\widehat\beta_d\ln(1{,}10)$, em p.p. do estoque nativo inicial. IC de 95\% com agrupamento municipal.}
+\end{column}
+\begin{column}{.44\textwidth}
+\begin{block}{A relação também aparece no pasto}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+A diferença estimada entre municípios mais e menos aptos é maior para abertura de pasto, embora a comparação com lavouras seja imprecisa.\par\vspace{1.6mm}
+A perspectiva de cultivo pode valorizar uma terra que começa como pasto. O uso posterior dessa área continua em aberto.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{A precisão depende de como se tratam os 24 anos}
+\modeloslide{Modelos separados e conjunto}
+  {$Y_{it}=\alpha_i+\lambda_{b(i),t}+\sum_{g\in G}\!\left(\beta_g L_{g,t-1}Z_{ig}+\gamma_g Z_{ig}T_t\right)+\rho R_{it}+\varepsilon_{it}$.}
+  {$Y_{it}$ é a conversão agrícola (\% do estoque nativo inicial). $G$ reúne um grão por vez na tabela e os dois no modelo conjunto. $L_{g,t-1}$ é o log centrado do preço real anterior e $Z_{ig}$ é a aptidão GAEZ do grão em DP. $T_t$ mede décadas desde 2001 e $R_{it}$ mede a anomalia de chuva (100 mm). $\alpha_i$ e $\lambda_{b(i),t}$ são efeitos de município e bioma--ano.}
+\begin{columns}[T]
+\begin{column}{.55\textwidth}
+\dados
+\begin{tabularx}{\linewidth}{Lcc}\toprule
+\textbf{Incerteza} & \shortstack{\textbf{Soja}\\($+0{,}0081$)} & \shortstack{\textbf{Milho}\\($+0{,}0049$)}\\\midrule
+Município & $[0{,}00134\,;\, 0{,}01483]$ & $[0{,}00158\,;\, 0{,}00831]$\\
+Município e ano & $[-0{,}00139\,;\, 0{,}01757]$ & $[-0{,}00052\,;\, 0{,}01041]$\\
+HAC anual (2 defasagens) & $[0{,}00099\,;\, 0{,}01519]$ & $[-0{,}00002\,;\, 0{,}00991]$\\
+\bottomrule\end{tabularx}
+\nota{2.767 pares. IC de 95\% do diferencial agrícola em p.p. por $+10\%$ no preço e $+1$ DP na aptidão. Mantêm-se a estimativa e a amostra. HAC usa os escores anuais da regressão e duas defasagens.}
+\end{column}
+\begin{column}{.43\textwidth}
+\begin{block}{O milho perde força ao incluir a soja}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+Com os dois grãos juntos, o diferencial agrícola do milho cai de $+0{,}0049$ para $+0{,}0006$ p.p. O da soja quase se mantém.\par\vspace{1.6mm}
+Há só 24 preços anuais por grão. Quando se considera essa fonte de incerteza, os intervalos da tabela incluem zero para ambos.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Os dados também associam a conversão ao preço futuro}
+\modeloslide{Teste com preço futuro}
+  {$Y_{it}=\alpha_i+\lambda_{b(i),t}+\beta_{-}L_{t-1}Z_i+\beta_{+}L_{t+1}Z_i+\gamma Z_iT_t+\rho R_{it}+\varepsilon_{it}$.}
+  {$Y_{it}$ é a conversão agrícola (\% do estoque nativo inicial). $L_{t-1}$ e $L_{t+1}$ são os logs dos preços reais do ano anterior e do seguinte, centrados pela mesma média. $Z_i$ é a aptidão GAEZ do grão em DP. $T_t$ mede décadas desde 2001 e $R_{it}$ mede a anomalia de chuva (100 mm). $\alpha_i$ e $\lambda_{b(i),t}$ são efeitos de município e bioma--ano.}
+\begin{columns}[T]
+\begin{column}{.53\textwidth}
+\dados
+\begin{tabularx}{\linewidth}{Lccc}\toprule
+& \textbf{Só $t-1$} & \multicolumn{2}{c}{\textbf{Com $t-1$ e $t+1$}}\\
+\textbf{Grão} & Coef.\ $t-1$ & Coef.\ $t-1$ & Coef.\ $t+1$\\\midrule
+Soja & $0{,}0825$ & $0{,}0559$ & \shortstack{$0{,}0844$\\{\fontsize{7.1}{8.2}\selectfont $[0{,}0176\,;\, 0{,}1512]$}}\\
+Milho & $0{,}0499$ & $0{,}0198$ & \shortstack{$0{,}1026$\\{\fontsize{7.1}{8.2}\selectfont $[0{,}0425\,;\, 0{,}1626]$}}\\
+\bottomrule\end{tabularx}
+\nota{Mesmos 2.633 pares. A primeira coluna omite $L_{t+1}Z_i$. Os IC individuais de 95\% usam agrupamento municipal.}
+\end{column}
+\begin{column}{.45\textwidth}
+\begin{block}{O ano da resposta é incerto}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+A diferença de conversão entre municípios mais e menos aptos também acompanha o preço do ano seguinte. Entre 2006 e 2024, a associação com o preço anterior fica próxima de zero.\par\vspace{1.6mm}
+É difícil atribuir a decisão de abrir terra à cotação de um ano específico.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{A amostra fiscal já tem um gradiente menor antes dos autos}
+\modeloslide{Modelo com autos}
+  {$Y_{it}=\alpha_i+\lambda_{b(i),t}+\gamma ZT_t+\rho R_{it}+\beta LZ+\eta F+\kappa LF+\xi ZF+\delta LZF+\varepsilon_{it}$.}
+  {$Y_{it}$ é a conversão agrícola (\% do estoque nativo inicial). $L$ é o log centrado do preço real anterior, $Z$ é a aptidão GAEZ do grão em DP e $F=\ln(1+\text{autos de flora}_{i,t-1})$. $T_t$ mede décadas desde 2001 e $R_{it}$ mede a anomalia de chuva (100 mm). $\alpha_i$ e $\lambda_{b(i),t}$ são efeitos de município e bioma--ano.}
+\begin{columns}[T]
+\begin{column}{.52\textwidth}
+\dados
+\begin{tabularx}{\linewidth}{Lcc}\toprule
+\textbf{Agricultura} & \textbf{Soja} & \textbf{Milho}\\\midrule
+Base ampla (2.767) & 0,0848 & 0,0519\\
+Mesma equação, base fiscal (1.125) & 0,0230 & 0,0126\\\midrule
+Tripla $\delta$ e IC de 95\% & \shortstack{$-0{,}0062$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0300\,;\,+0{,}0177]$}} & \shortstack{$-0{,}0014$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0258\,;\,+0{,}0231]$}}\\\bottomrule
+\end{tabularx}
+\nota{Gradiente por unidade de log do preço e 1 DP de aptidão. A amostra fiscal cobre 123 municípios e 23 anos. Nas duas primeiras linhas, omitem-se todos os termos com $F$. IC municipal.}
+\end{column}
+\begin{column}{.46\textwidth}
+\begin{block}{O freio previsto por H1b é incerto}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+O risco de sanção pode desestimular a abertura. Mas a diferença por aptidão já encolhe só de selecionar os municípios e anos com contagens válidas.\par\vspace{1.6mm}
+Entre esses pares, que incluem 237 zeros, mais autos podem acompanhar tanto uma redução quanto um aumento da diferença por aptidão.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Na soja, o sinal dos novos embargos varia com a amostra}
+\modeloslide{Modelo por instrumento}
+  {$Y_{it}=\alpha_i+\lambda_{b(i),t}+\gamma ZT_t+\rho R_{it}+\beta LZ+\eta F+\kappa LF+\xi ZF+\delta LZF+\varepsilon_{it}$.}
+  {$Y_{it}$ é a conversão agrícola (\% do estoque nativo inicial). $L$ é o log centrado do preço real anterior e $Z$ é a aptidão GAEZ do grão em DP. $F=\ln(1+N_{i,t-1})$, com $N$ igual ao número de autos ou de novos embargos, em equações separadas. $T_t$ mede décadas desde 2001 e $R_{it}$ mede a anomalia de chuva (100 mm). $\alpha_i$ e $\lambda_{b(i),t}$ são efeitos de município e bioma--ano.}
+\begin{columns}[T]
+\begin{column}{.53\textwidth}
+\dados
+\begin{tabularx}{\linewidth}{Lcc}\toprule
+\textbf{Medida e amostra} & \textbf{Soja} & \textbf{Milho}\\\midrule
+Autos de flora, 1.125 & \shortstack{$-0{,}0004$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0020\,;\, 0{,}0012]$}} & \shortstack{$-0{,}0001$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0017\,;\, 0{,}0015]$}}\\
+Novos embargos, 2.767 & \shortstack{$-0{,}0021$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0044\,;\, 0{,}0003]$}} & \shortstack{$0{,}0004$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0017\,;\, 0{,}0026]$}}\\
+Novos embargos, 1.125 & \shortstack{$0{,}0007$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0013\,;\, 0{,}0027]$}} & \shortstack{$0{,}0010$\\{\fontsize{7.1}{8.2}\selectfont $[-0{,}0009\,;\, 0{,}0028]$}}\\
+\bottomrule\end{tabularx}
+\nota{Mudança no diferencial de conversão agrícola, em p.p., de zero para um registro no ano anterior, para uma alta de 10\% no preço e 1 DP de aptidão. A tabela mostra $\widehat\delta\ln(2)\ln(1{,}10)$ e o IC de 95\% municipal.}
+\end{column}
+\begin{column}{.45\textwidth}
+\begin{block}{O indício de freio é instável}
+\raggedright\fontsize{9.5}{11.8}\selectfont
+Passar de zero para um embargo acompanha uma diferença menor entre terras mais e menos aptas quando a soja encarece. Ao restringir a comparação à amostra fiscal, a estimativa muda de sinal.\par\vspace{1.6mm}
+A fiscalização pode se concentrar onde a pressão para abrir terra já é maior.\par
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Até onde os dados respondem a H1a e H1b?}
+\modeloslide{Leitura das hipóteses}
+  {$\text{H1a: }\beta_{\rm ref}>0 \qquad \text{H1b: }\beta(F)=\beta_0+\delta F,\quad \delta<0$.}
+  {$\beta_{\rm ref}$ é o diferencial da associação entre log do preço real anterior e conversão por 1 DP a mais de aptidão, no modelo de referência. Na equação institucional, $\beta_0$ é esse diferencial a zero registros e $\delta$ mede sua mudança por unidade de $F=\ln(1+\text{registros no ano anterior})$.}
+\begin{columns}[T]
+\begin{column}{.50\textwidth}
+\begin{block}{H1a recebe apoio parcial}
+\corpo
+\begin{itemize}\setlength{\itemsep}{1.1mm}
+\item No período completo, municípios mais aptos exibem um diferencial positivo de conversão associado aos preços agrícolas. A estimativa é maior para pastagem em p.p.
+\item A inferência que agrupa por município e ano inclui zero para os dois grãos na agricultura. Ao restringir a 2006--2024, as estimativas agrícolas se aproximam de zero.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{.48\textwidth}
+\begin{block}{H1b permanece inconclusiva}
+\corpo
+\begin{itemize}\setlength{\itemsep}{1.1mm}
+\item Com os autos, a amostra encolhe e o diferencial preço--aptidão pode cair ou subir.
+\item Com novos embargos, o indício de atenuação da soja na amostra ampla é sensível ao recorte fiscal.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\vspace{2mm}
+{\corpo\textbf{Alcance econômico.} Os resultados localizam onde os ciclos de mercado acompanham a abertura direta. O preço futuro também é informativo e a fiscalização pode se concentrar nas áreas de maior risco. Estimar hectares causados por uma alta de preços ou evitados pela fiscalização exigiria outra fonte de identificação.\par}
+\end{frame}
+\end{document}
