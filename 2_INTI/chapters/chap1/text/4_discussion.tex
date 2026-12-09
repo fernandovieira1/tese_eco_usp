@@ -1,100 +1,93 @@
-% Checkpoint: versao anterior a reestruturacao narrativa de H1, H1a e H1b (2026-12-09).
+% Versão de trabalho da qualificacao2. Reestruturação narrativa autorizada.
+% Pendente de auditorias independentes e aprovação científica final.
+% Fonte primária: modelos_fixos_h1_prec_v6.ipynb, commit bc29b8b, saídas preservadas.
 \section{Resultados e Discussão}
 \label{sec:discussao}
 
-A formação de pastagens responde pela maior parte da conversão direta de vegetação nativa em Mato Grosso. Na amostra econométrica de referência, a taxa anual média é de $1{,}1921$ p.p. do estoque nativo anterior para pastagem e $0{,}1124$ p.p. para agricultura. A importância da pastagem como primeiro destino permite examinar se a associação entre preços de grãos e conversão aparece também nessa margem. Depois de estabelecer a referência para agricultura, compara-se a inclinação entre destinos e discute-se como tecnologia, acesso a mercados e atuação ambiental qualificam essa associação.
+A expansão agropecuária de Mato Grosso ocorreu em paralelo à redução das taxas de conversão direta da vegetação nativa após meados da década de 2000 (Gráfico~\ref{fig:h1-conversao}). Ao mesmo tempo, a formação de pastagens permaneceu como o principal destino da abertura. Nos 2.767 pares município--ano da amostra econométrica de referência, as taxas médias anuais de conversão para pastagem e agricultura foram, respectivamente, $1{,}1921$ e $0{,}1124$ p.p. do estoque nativo anterior. Diante desses fatos, examina-se se a abertura para cada uso se associa aos preços de maneira distinta conforme a capacidade produtiva local (H1a) e se a fiscalização registrada modifica essa relação (H1b).
 
-A Tabela~\ref{tab:ap-dicionario-h1}, no Apêndice~\ref{ap:complementos}, apresenta as definições e as unidades das variáveis usadas nessas estimações.
-
-\subsection{Preços reais, aptidão biofísica e conversão para agricultura (H1a)}
+\subsection{Incentivos de mercado e capacidade produtiva (H1a)}
 \label{discussao-principais}
-
-A Tabela~\ref{tab:h1-principais} reúne as estimativas de referência da soja (M1) e do milho (M2), a especificação conjunta (M3) e as regressões por bioma predominante. M1 e M2 usam 2.767 pares município--ano em 134 municípios, com erros-padrão agrupados por município.
-
-O coeficiente da interação preço--aptidão é positivo na soja ($\hat\beta_s=0{,}0848$, $p=0{,}019$) e no milho ($\hat\beta_m=0{,}0519$, $p=0{,}004$). Uma alta de 50\% no preço real implica uma variação de $\ln(1{,}50)=0{,}4055$. Multiplicada pelos coeficientes, ela corresponde a uma diferença adicional estimada de $0{,}0344$ p.p. na soja e $0{,}0210$ p.p. no milho entre municípios que distam um desvio-padrão de aptidão. Esses valores equivalem a $30{,}6\%$ e $18{,}7\%$ da taxa média amostral de $0{,}1124$ p.p. Na escala original do GAEZ, um desvio-padrão populacional corresponde a cerca de 380 kg/ha para soja e 779 kg/ha para milho. Nos dois casos, o desfecho é a passagem direta de vegetação nativa para agricultura. A cultura aparece no preço e na aptidão usados na regressão. A desagregação dos destinos qualifica, para Mato Grosso, a relação entre preços e aptidão examinada por \citeonline{BermanEtAl2023}.
-
-\input{../stats/tabelas/tab_h1_principais}
-\FloatBarrier
-
-A associação estimada é sensível às trajetórias por aptidão. Ao excluir a tendência diferencial, os coeficientes de preço--aptidão sobem para $0{,}1421$ na soja e $0{,}1112$ no milho. Com a tendência, um desvio-padrão adicional de aptidão está associado a uma diferença de trajetória de $0{,}0405$ e $0{,}0538$ p.p. por década, respectivamente. A tendência permite distinguir parte da evolução gradual da relação com os preços. O controle contemporâneo de chuva, por sua vez, associa 100 mm acima da média municipal de referência a taxas de conversão agrícola cerca de $0{,}0135$ e $0{,}0152$ p.p. menores. Restrições operacionais e observação por satélite são explicações possíveis para esse padrão \cite{ChomitzThomas2003, AssuncaoEtAl2023}.
-
-Quando as exposições de soja e milho entram juntas, a estimativa para milho é imprecisa ($p=0{,}802$), embora o teste conjunto rejeite inclinações nulas ($F=4{,}12$, $p=0{,}0183$). Por bioma, a associação do milho é mais precisa no Cerrado. Os testes com frações territoriais, contudo, não rejeitam igualdade de inclinações entre Amazônia e Cerrado para soja ($p=0{,}703$) ou milho ($p=0{,}911$). Com ajuste de Holm para a família de H1a e biomas, os valores $p$ estaduais passam a $0{,}0767$ e $0{,}0248$, respectivamente, e o milho no Cerrado tem $p=0{,}0248$ (Tabela~\ref{tab:ap-inferencia-holm}).
-
-\subsection{Destinos da conversão e preços relativos}
 \label{discussao-destinos-robustez}
-
-A associação com a exposição agrícola é maior na equação de conversão direta para pastagem. A Tabela~\ref{tab:h1-contraste-destinos} compara as duas inclinações e apresenta o teste formal, com os mesmos pares município--ano para ambos os destinos. Após o ajuste de Holm, a diferença é mais precisa para milho ($p=0{,}0205$) do que para soja ($p=0{,}0727$).
-
-\input{tabelas/tab_quali_destinos}
-\FloatBarrier
-
-A Tabela~\ref{tab:ap-pecuaria} relaciona a abertura para pastagem ao mercado da carne e ao dos grãos. A interação apenas com o preço internacional do boi tem coeficiente impreciso, tanto com o histórico pastoril quanto com a aptidão para soja. Ao incluir o preço da soja e o do boi na mesma equação, a interação da soja com a aptidão permanece positiva ($0{,}3963$, $p$ de Holm de $0{,}0161$). O mesmo ocorre com a razão soja/boi ($0{,}3941$, $p$ de Holm de $0{,}0161$). A demanda de grãos pode elevar o valor esperado da terra aberta mesmo quando seu primeiro uso é pastagem. Essa interpretação é compatível com a expansão agrícola sobre áreas previamente abertas documentada por \citeonline{MacedoEtAl2012} e \citeonline{SimoesEtAl2020}. A evidência municipal deixa em aberto a importância da demanda pecuária local e a trajetória posterior das parcelas convertidas.
-
-\subsection{Tecnologia, ocupação prévia e acesso a mercados}
 \label{discussao-margens}
-
-A Tabela~\ref{tab:h1-margens-tecnologia} verifica se a associação de H1a se mantém com outras medidas de capacidade e se difere conforme o histórico de uso. Nas colunas (1) a (3), as estimativas da soja são nulas ou negativas ao substituir a medida GAEZ de alto insumo pelo rendimento de baixo insumo, pelo índice de adequação ou pelo rendimento histórico da PAM. A comparação é compatível com a importância de condições favoráveis à agricultura mecanizada \cite{Spera2017}. A PAM também muda a composição da amostra. Nos 1.016 pares dela, o GAEZ de referência tem estimativa de $0{,}1467$ ($p=0{,}104$), enquanto a estimativa com o rendimento histórico é $-0{,}0644$. O contraste entre métricas combina diferenças de exposição e precisão.
-
-\input{../stats/tabelas/tab_h1_margens_tecnologia}
-\FloatBarrier
-
-A associação com os preços é menor nos municípios com maior ocupação agrícola prévia. Quando aptidão GAEZ e exposição histórica da soja entram juntas na equação de conversão, as interações têm coeficientes de $0{,}0496$ e $-0{,}1038$, respectivamente. A última coluna, com outro desfecho, mostra crescimento de cerca de $2{,}51$ p.p. por década na participação da área total plantada de milho para cada desvio-padrão adicional de ocupação agrícola histórica. A interação dessa ocupação com o preço do milho é positiva ($0{,}5731$, $p=0{,}072$). O resultado é compatível com a expansão do cultivo em municípios agrícolas consolidados. A contribuição específica da segunda safra, discutida na literatura regional, depende de informação sobre a safra e sobre o uso anterior da área plantada \cite{MacedoEtAl2012, VanWeyEtAl2013, Braganca2018}.
-
-As colunas (1) a (3) da Tabela~\ref{tab:h1-logistica-embargos} acrescentam aproximações de acesso ao mercado. A interação preço--aptidão permanece positiva, entre $0{,}0940$ e $0{,}1009$ para soja e em $0{,}0656$ para milho. Nas colunas com distância portuária, 100 km adicionais estão associados a aproximadamente $0{,}025$ a $0{,}026$ p.p. a mais de conversão. Já a proximidade padronizada a Rondonópolis, ativada a partir de 2013, tem coeficientes de $-0{,}1689$ e $-0{,}1280$. Esses sinais se referem às medidas de distância e proximidade na regressão de abertura para agricultura. A localização dos terminais, a evolução regional da fronteira e outras mudanças contemporâneas podem participar dessas associações.
-
-\input{../stats/tabelas/tab_h1_logistica_embargos}
-\FloatBarrier
-
-\subsection{Autos de infração e novos embargos ambientais (H1b)}
-\label{discussao-logistica-instituicoes}
-
-Na amostra ampla, a área de novos embargos do ano anterior se associa a menor conversão para agricultura. Nas colunas (4) e (5) da Tabela~\ref{tab:h1-logistica-embargos}, os coeficientes são $-0{,}0076$ na soja e $-0{,}0082$ no milho, com valores $p$ ajustados de $0{,}0454$ e $0{,}0407$ nessas especificações restritas. Ao incluir todos os termos inferiores da interação, as estimativas de área mantêm sinal negativo no ponto de referência de preço e aptidão ($-0{,}0055$ e $-0{,}0068$, com $p$ bruto de $0{,}032$ e $0{,}014$). A interpretação refere-se ao fluxo de termos lavrados, que é uma medida de atuação observada. A interdição administrativa e as restrições de acesso a mercados ou financiamento motivam o teste de dissuasão \cite{AssuncaoEtAl2015, Shimshack2014, Sousa2016}.
-
-A evidência de modulação é mais fraca. Na coluna (6), passar de zero para um termo registrado no ano anterior corresponde a uma redução estimada de $0{,}0218$ na inclinação preço--aptidão da soja, de $0{,}0933$ para $0{,}0716$, aproximadamente $23{,}3\%$ da inclinação em zero. A conta multiplica o coeficiente da tripla por $\ln(2)$. O valor $p$ da tripla é $0{,}081$ antes do ajuste e $0{,}3242$ após Holm. No Gráfico~\ref{fig:h1-regimes-embargos}, com dois termos a estimativa central ainda é positiva ($0{,}0588$), mas o intervalo de 95\% já inclui zero. Contagens altas têm pouco suporte na amostra.
-
-\begin{grafico}[htbp]
-    \centering
-    \includegraphics[width=0.93\textwidth]{../stats/figuras/fig_coef_embargos_quali.pdf}
-    \caption{Associação preço--aptidão da soja por número de novos termos de embargo}
-    \label{fig:h1-regimes-embargos}
-    \begin{minipage}{\textwidth}\footnotesize
-    \SingleSpacing
-    \noindent\textbf{Fonte}. Elaboração própria a partir da Tabela~\ref{tab:h1-logistica-embargos}, coluna (6).
-    \end{minipage}
-\end{grafico}
-\FloatBarrier
-
-A subamostra fiscal retém $40{,}7\%$ da referência. Nela, a taxa média de conversão para agricultura é de $0{,}0768$ p.p., ante $0{,}1368$ p.p. nos demais pares da referência. Restringir M1 e M2 a essa amostra reduz as estimativas de preço--aptidão para $0{,}0230$ e $0{,}0126$, respectivamente. Com amostra e especificação comuns, as estimativas dos autos e dos embargos têm intervalos amplos. A comparação entre instrumentos permanece inconclusiva, inclusive para a área de novos embargos (Tabela~\ref{tab:ap-h1b-ponte-quali}).
-
-Em amostras comuns, a associação negativa com a área perde magnitude na escala em níveis e na defasagem de dois anos. O ganho de ajuste com o logaritmo para a área é pequeno. Para a contagem, a passagem de zero para um termo é sensível à escala e à cauda da distribuição. Ao incluir a conversão em $t-1$, o coeficiente da área se aproxima de zero e os intervalos passam a incluí-lo nas duas culturas. O diagnóstico com embargos futuros também é impreciso para a área. Esses resultados qualificam a leitura da associação direta e deixam a atenuação de H1b como evidência sugestiva. As estimativas pareadas e os placebos são reunidos nas Tabelas~\ref{tab:ap-h1b-testes-quali} e~\ref{tab:ap-h1b-sens}.
-
-\subsection{Heterogeneidade temporal e entre biomas}
 \label{discussao-regimes}
-
-A Tabela~\ref{tab:h1-regimes-alinhados} conserva a amostra e os controles de M1 e M2 e flexibiliza a inclinação preço--aptidão por período. Em Mato Grosso, as estimativas são maiores em 2001--2005 e próximas de zero nos períodos seguintes. O teste conjunto de igualdade entre inclinações tem $p=0{,}0701$ para soja e $p=0{,}0046$ para milho. Os três períodos têm cinco, seis e treze anos, respectivamente. A dispersão do log do preço do milho é menor no primeiro período, com desvio-padrão de $0{,}068$, ante $0{,}255$ e $0{,}274$ nos seguintes.
-
-\input{tabelas/tab_quali_regimes}
-\FloatBarrier
-
-Em 2006--2011, a estimativa da soja é de $-0{,}0655$ na Amazônia e $0{,}0463$ no Cerrado. Em um modelo conjunto que flexibiliza as inclinações e os controles por bioma, a diferença Amazônia menos Cerrado é $-0{,}1118$, com $p$ bruto de $0{,}0050$. O Gráfico~\ref{fig:h1-regimes-alinhados} mostra as estimativas por cultura, bioma e período, com intervalos bilaterais de 95\%.
-
-As parametrizações complementares também mostram sinais opostos para soja nesse período, embora a magnitude no primeiro regime seja sensível aos deslocamentos de nível por aptidão. Para 2006--2011, os valores $p$ brutos da soja nas parametrizações anteriores são $0{,}0471$ e $0{,}0384$ na Amazônia e $0{,}0402$ e $0{,}0312$ no Cerrado. Os quatro testes individuais têm $p$ de Holm de $0{,}1247$ (Tabelas~\ref{tab:h1-regimes-biomas} e~\ref{tab:ap-inferencia-holm}). A divergência histórica dialoga com a literatura de governança de cadeias \cite{HeilmayrEtAl2020, HardingEtAl2021}. Atribuí-la à Moratória, ao Código Florestal ou ao deslocamento entre biomas exigiria identificar esses mecanismos separadamente.
-
-\begin{grafico}[htbp]
-    \centering
-    \includegraphics[width=0.93\textwidth]{../stats/figuras/fig_coef_regimes_quali.pdf}
-    \caption{Associação preço--aptidão por bioma e período}
-    \label{fig:h1-regimes-alinhados}
-    \begin{minipage}{\textwidth}\footnotesize
-    \SingleSpacing
-    \noindent\textbf{Fonte}. Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.
-    \end{minipage}
-\end{grafico}
-\FloatBarrier
-
-\subsection{Sensibilidade da inferência e interpretação temporal}
 \label{discussao-inferencia}
 
-A associação estadual de referência mantém sinal positivo e apresenta precisão diferente conforme a covariância usada. Com agrupamento duplo por município e ano, os valores $p$ passam a $0{,}091$ e $0{,}074$ para soja e milho. O FWL-HAC fornece $0{,}027$ e $0{,}051$, e o Driscoll--Kraay fornece $0{,}037$ e $0{,}065$. A subamostra balanceada mantém coeficientes próximos aos de referência. A Tabela~\ref{tab:ap-inferencia-holm} reúne os erros-padrão e os ajustes por família de testes. A grade preenchida com zeros é uma sensibilidade à suposição sobre os pares ausentes (Tabela~\ref{tab:h1-destinos-robustez}).
+As regressões mais simples não permitem estabelecer uma associação positiva entre preços e conversão. No painel observado de 2.772 pares município--ano, as seis estimativas por mínimos quadrados ordinários (MQO) que relacionam separadamente os preços reais defasados de soja, milho e carne bovina aos dois destinos têm sinal negativo. Na conversão agrícola, por exemplo, o coeficiente do preço padronizado do milho passa de $-0{,}0440$ para $0{,}0485$ p.p. ao incluir os preços da soja e da carne. Essa inversão ilustra a dificuldade de distinguir a associação própria de cada commodity diante de cotações correlacionadas e de mudanças econômicas e regulatórias ocorridas no mesmo período. Não constitui, por si só, evidência de que a alta dos preços reduza a abertura.
 
-A relação estadual é pequena e imprecisa na subjanela de 2006 a 2024. Ao acrescentar o preço futuro à especificação com o preço defasado, a interação de $t+1$ é positiva para soja ($0{,}0844$, $p=0{,}014$) e milho ($0{,}1026$, $p=0{,}001$). A persistência das cotações e o tempo de preparação da terra são interpretações possíveis. Esses resultados sustentam uma leitura de associação com os ciclos de preços e limitam a atribuição da conversão a variações anuais isoladas \cite{GoldsmithPinkhamEtAl2020}.
+Conforme o arcabouço teórico da Seção~\ref{literatura-arcabouco}, a receita potencial por hectare depende tanto do preço quanto da capacidade produtiva da terra. A especificação de efeitos fixos da Equação~\eqref{eq:modelo-h1a} explora essa relação. Em um mesmo bioma e ano, os municípios estão expostos à mesma cotação internacional, mas possuem rendimentos potenciais distintos. Como os efeitos fixos absorvem a cotação comum e as características municipais invariantes, o parâmetro de interesse mede a diferença na associação com os preços entre municípios com aptidões distintas, e não o efeito absoluto dos preços.
+
+A Tabela~\ref{tab:q2-incremental} acompanha a construção dessa especificação, preservando os mesmos 2.767 pares município--ano, em 134 municípios. As estimativas são expressas em hectares por 10 mil hectares de vegetação nativa inicial, diante de uma alta de 10\% no preço real internacional do ano anterior e de um desvio-padrão adicional de rendimento potencial GAEZ. Partindo dos MQO com interação, introduzem-se sucessivamente os efeitos fixos de município, de município e ano e de município e bioma por ano, a tendência diferenciada por aptidão e a anomalia de precipitação. Nesta última especificação (F4), os modelos de soja e milho para agricultura correspondem a M1 e M2 da Seção~\ref{estrategia-h1a}.
+
+\input{tabelas/tab_quali2_incremental}
+\FloatBarrier
+
+A inclusão da tendência por aptidão reduz a magnitude da associação com a abertura agrícola. Esse resultado evidencia a importância de distinguir a exposição aos preços das mudanças graduais que acompanham a ocupação das terras mais aptas. Mesmo assim, na referência F4, a associação preço--aptidão permanece positiva nas quatro combinações de cultura e destino. Os coeficientes para agricultura são $0{,}0848$ na soja e $0{,}0519$ no milho. Para pastagem, são $0{,}3206$ e $0{,}4600$, respectivamente. Esses resultados são compatíveis, no sinal, com a relação entre preços e aptidão examinada por \citeonline{BermanEtAl2023}, mas qualificam essa relação ao distinguir o destino imediato da conversão e contemplar formações nativas não florestais.
+
+O Gráfico~\ref{fig:q2-h1a-destinos} apresenta as estimativas F4 na mesma escala da Tabela~\ref{tab:q2-incremental}, com intervalos bilaterais de 95\% por município e por município e ano (estes últimos com a correção comum da ponte incremental). Embora a amostra reúna 2.767 observações, as cotações variam apenas ao longo de 24 anos. Quando a inferência considera também essa dimensão temporal, os intervalos incluem zero para a abertura agrícola.
+
+\input{figuras/graf_quali2_h1a_destinos}
+\FloatBarrier
+
+No caso da soja, a diferença estimada é de $0{,}81$ ha para agricultura e $3{,}06$ ha para pastagem por 10 mil hectares nativos iniciais. Para milho, as estimativas correspondentes são $0{,}49$ e $4{,}38$ ha. Trata-se, portanto, de uma associação de maior magnitude absoluta para pastagem, não necessariamente em proporção à taxa média de cada destino. O Painel A da Tabela~\ref{tab:q2-destinos-conjunto} testa diretamente a diferença entre as inclinações nos mesmos pares município--ano. Sob agrupamento municipal, a diferença agricultura menos pastagem é negativa nas duas culturas, com intervalos de 95\% que excluem zero. Com agrupamento por município e ano, contudo, os intervalos também admitem diferença nula (valores $p$ brutos de $0{,}123$ e $0{,}051$, respectivamente).
+
+\input{tabelas/tab_quali2_destinos_conjunto}
+\FloatBarrier
+
+A aptidão empregada nessas equações refere-se ao cultivo de soja ou milho, e não à pecuária. A associação positiva na abertura de pastagens é compatível com a possibilidade de que a demanda por grãos contribua para a valorização esperada de áreas que venham a receber lavouras. A Tabela~\ref{tab:ap-pecuaria}, no apêndice, oferece evidência complementar: a interação com o preço internacional da carne isolado é imprecisa, enquanto a interação da soja com a aptidão permanece positiva ao incluir o preço da carne ($0{,}3963$) e ao empregar o preço relativo soja/boi ($0{,}3941$). Esse resultado dialoga com a expansão agrícola sobre pastagens documentada por \citeonline{MacedoEtAl2012} e com as relações entre preços relativos e mudança de uso investigadas por \citeonline{Braganca2018} na bacia do Tapajós. Diferentemente deste último estudo, aqui se observa a abertura direta da vegetação nativa, e não a substituição posterior das mesmas parcelas. As medidas disponíveis também não permitem excluir a importância dos incentivos próprios da pecuária local.
+
+A distinção entre as contribuições da soja e do milho encontra limites adicionais. Quando as duas exposições entram na mesma regressão (Painel B da Tabela~\ref{tab:q2-destinos-conjunto}), a estimativa para milho na agricultura cai de $0{,}0519$ para $0{,}0060$, ao passo que a da soja permanece próxima da referência ($0{,}0815$). Na pastagem, o intervalo do milho exclui zero. Os testes conjuntos sob agrupamento municipal rejeitam a nulidade simultânea das duas inclinações, mas não resolvem a dificuldade de separar os incentivos correlacionados dos dois mercados. Além disso, o desfecho agricultura não discrimina a cultura efetivamente implantada.
+
+A relação com a aptidão não se mostrou igualmente pronunciada ao longo do período investigado. Restringindo a referência agrícola a 2006--2024, preservadas a escala das variáveis e a estrutura de controles, os coeficientes estaduais são $-0{,}0067$ para soja e $-0{,}0040$ para milho, ambos imprecisos. O Gráfico~\ref{fig:q2-h1a-janela} confronta essa subjanela (2.189 pares) com o período completo, na mesma escala dos resultados anteriores. As estimativas próximas de zero após 2005 limitam a generalização temporal do achado, embora os intervalos não constituam um teste formal da diferença entre janelas. Os testes conjuntos por regime (Tabela~\ref{tab:h1-regimes-alinhados}) indicam diferenças mais precisas para milho, mas as magnitudes no primeiro regime são sensíveis à parametrização dos deslocamentos de nível por aptidão (Tabela~\ref{tab:h1-regimes-biomas}).
+
+\input{figuras/graf_quali2_h1a_janela}
+\FloatBarrier
+
+A redução das taxas de abertura, em paralelo ao avanço da produção agrícola, é compatível com a consolidação da fronteira discutida na Seção~\ref{sec:contexto-dados}. A associação com os preços é menor nos municípios de maior ocupação agrícola prévia, enquanto a relação entre o preço do milho e a área total plantada nesses municípios tem sinal positivo, embora impreciso a 5\% (Tabela~\ref{tab:h1-margens-tecnologia}). A intensificação em áreas já abertas é uma interpretação compatível com \citeonline{MacedoEtAl2012} e \citeonline{Spera2017}, mas o painel não distingue as safras nem as transições posteriores à abertura. A par disso, medidas alternativas de aptidão da soja produzem estimativas próximas de zero ou negativas, ao passo que as aproximações de acesso logístico preservam o sinal positivo da referência (Tabela~\ref{tab:h1-logistica-embargos}). Não se deve, pois, confundir rendimento potencial GAEZ no cenário de alto insumo e sequeiro com produtividade realizada ou rentabilidade líquida.
+
+Sob a perspectiva territorial, a associação do milho é mais precisa no Cerrado do que na Amazônia. Mesmo assim, os testes com frações territoriais não rejeitam igualdade das inclinações entre esses biomas na amostra ampla ($p=0{,}703$ para soja e $p=0{,}911$ para milho). Entre 2006 e 2011, as estimativas da soja apresentam sinais opostos na Amazônia ($-0{,}0655$) e no Cerrado ($0{,}0463$), com contraste de $-0{,}1118$ e $p$ bruto de $0{,}0050$ no modelo conjunto por bioma. Essa comparação complementar, em um período de mudanças econômicas e institucionais, não identifica o efeito da Moratória da Soja. As parametrizações e os resultados ajustados por multiplicidade constam das Tabelas~\ref{tab:h1-regimes-biomas} e~\ref{tab:ap-inferencia-holm}. O reduzido número de municípios predominantemente pantaneiros restringe a comparação econométrica com o Pantanal.
+
+Por fim, ao acrescentar o preço futuro ($t+1$) à exposição defasada ($t-1$), as interações com a aptidão na conversão agrícola são positivas para soja ($0{,}0844$) e milho ($0{,}1026$), com valores $p$ municipais brutos de $0{,}014$ e $0{,}001$. Na pastagem, os coeficientes futuros têm sinal negativo, mas os intervalos municipais de 95\% incluem zero (Tabela~\ref{tab:q2-temporal-extra}). A associação com cotações futuras pode decorrer da persistência dos preços, de expectativas ou de fatores omitidos que acompanham os ciclos de mercado. A combinação de cotações comuns e exposições locais não basta, por si só, para estabelecer a exogeneidade da interação \cite{GoldsmithPinkhamEtAl2020}. Em conjunto com a sensibilidade à janela amostral, esse diagnóstico limita a atribuição das estimativas à variação anual isolada de um preço.
+
+Nos modelos agrícolas de referência, os valores $p$ brutos passam de $0{,}019$ e $0{,}004$ sob agrupamento municipal para $0{,}091$ e $0{,}074$ sob agrupamento duplo. A Tabela~\ref{tab:ap-inferencia-holm} conserva as famílias de testes da análise anterior, nas quais os valores ajustados da soja e do milho estaduais são $0{,}0767$ e $0{,}0248$. Os exercícios da v6 empregam também famílias mais restritas de dois testes (Tabela~\ref{tab:q2-temporal-extra}). Esses ajustes são apresentados separadamente, pois se referem a conjuntos distintos de comparações.
+
+Tudo considerado, os resultados oferecem respaldo parcial a H1a. No período completo, a interação entre preço e aptidão no cenário de referência tem sinal positivo nos dois destinos. A magnitude e a precisão das associações dependem, entretanto, do período, da medida de capacidade e do tratamento da incerteza. A evidência é associativa e não confirma uma amplificação sistemática da conversão pelos preços próprios de cada atividade.
+
+\subsection{Fiscalização ambiental e modulação dos incentivos econômicos (H1b)}
+\label{discussao-logistica-instituicoes}
+
+À luz da Equação~\eqref{eq:modelo-h1b}, a questão institucional consiste em saber se a atuação fiscalizatória registrada modifica a associação diferencial examinada em H1a. A hipótese H1b prevê uma interação tripla negativa entre preço, aptidão e intensidade da fiscalização no ano anterior ($\delta_d<0$). Convém distinguir esse parâmetro da associação da medida fiscal com a taxa de conversão no ponto de referência de preço e aptidão. Uma menor conversão associada à fiscalização não implica, necessariamente, menor sensibilidade diferencial aos preços.
+
+Como observado na Seção~\ref{descritiva-instituicoes}, a cobertura dos autos de Flora não é uniforme ao longo do painel. Sua inclusão requer restringir a amostra efetiva de 2.767 para 1.125 pares município--ano. A taxa média de conversão agrícola nesse recorte ($0{,}0768$ p.p.) é inferior à dos demais pares da referência ($0{,}1368$ p.p.). A Tabela~\ref{tab:q2-ponte-fiscal} compara os coeficientes da interação preço--aptidão na especificação F4, primeiro na amostra ampla e depois na subamostra fiscal. Nas duas últimas colunas, acrescentam-se a contagem de autos em logaritmo e, a seguir, todas as interações previstas na Equação~\eqref{eq:modelo-h1b}.
+
+\input{tabelas/tab_quali2_ponte_fiscal}
+\FloatBarrier
+
+A diminuição do coeficiente agrícola da soja, de $0{,}0848$ para $0{,}0230$, e do milho, de $0{,}0519$ para $0{,}0126$, já ocorre ao restringir a amostra, sem incluir a variável fiscal. Na pastagem, a redução é proporcionalmente menor. Esse contraste evidencia a relevância da composição da amostra para a interpretação da associação agrícola. A comparação entre indicadores institucionais deve, portanto, considerar estimativas obtidas nos mesmos pares município--ano.
+
+A Tabela~\ref{tab:q2-modulacao} apresenta as interações triplas das especificações completas. A medida institucional corresponde a $\ln(1+n)$, em que $n$ é o número de autos de Flora ou de novos termos de embargo registrados no ano anterior. O Painel A confronta os dois indicadores para agricultura na amostra comum e, no caso dos embargos, também na amostra ampla. O Painel B estende o teste com autos de Flora à pastagem. Os intervalos são bilaterais de 95\%, por município. Os valores $p$ brutos sob agrupamento duplo e HAC de duas defasagens sobre escores anuais constam quando reportados para a interação no notebook v6.
+
+\input{tabelas/tab_quali2_modulacao}
+\FloatBarrier
+
+As interações triplas dos autos de Flora são negativas nas quatro combinações de preços e destinos, mas os intervalos admitem tanto atenuação quanto amplificação da associação. Para os novos embargos na equação agrícola, a estimativa da soja na amostra ampla é negativa ($-0{,}0314$), enquanto a do milho é positiva ($0{,}0068$). Ao restringir essas mesmas especificações aos pares com autos de Flora elegíveis, o coeficiente da soja passa a $0{,}0112$ e o do milho a $0{,}0150$. Nenhuma das oito interações apresenta intervalo municipal de 95\% que exclua zero. Algumas matrizes de covariância duplas das especificações fiscais foram regularizadas por não serem positivas definidas, o que recomenda examinar conjuntamente os métodos alternativos de inferência.
+
+O Gráfico~\ref{fig:q2-h1b} traduz a interação tripla em mudança do diferencial de área convertida para agricultura, considerando a mesma alta de 10\% no preço real e um desvio-padrão adicional de aptidão. A passagem de zero para um registro fiscal equivale a uma variação de $\ln(2)$ na medida institucional. As estimativas negativas representam atenuação do diferencial preço--aptidão, em hectares por 10 mil hectares nativos iniciais. Os intervalos de 95\%, por município e por município e ano, incluem zero em todos os casos representados.
+
+\input{figuras/graf_quali2_h1b}
+\FloatBarrier
+
+Na soja, por exemplo, passar de zero para um novo termo de embargo no painel amplo está associado à redução estimada de $0{,}21$ ha no diferencial de área por 10 mil hectares nativos iniciais, cerca de 23\% da inclinação estimada na ausência de registro. Na subamostra fiscal comum, a estimativa passa a um aumento de $0{,}07$ ha. A primeira estimativa é compatível com H1b, mas a imprecisão e a mudança de sinal não permitem generalizar essa relação. A análise anterior da área registrada nos novos embargos oferece evidência complementar de menor conversão agrícola na amostra ampla. Essa associação enfraquece, contudo, na escala em níveis, com a defasagem de dois anos e ao controlar a conversão anterior nos mesmos pares (Tabelas~\ref{tab:ap-h1b-testes-quali} e~\ref{tab:ap-h1b-sens}). Não constitui, por si só, evidência da modulação por $\delta_d$.
+
+A distinção importa à luz da literatura sobre a economia da fiscalização ambiental (Seção~\ref{literatura-instituicoes}). \citeonline{Shimshack2014} discutiu os incentivos à conformidade decorrentes do monitoramento e das sanções. No caso brasileiro, \citeonline{AssuncaoEtAl2023} exploraram variação instrumental na capacidade de detecção por satélite para identificar o efeito da fiscalização sobre o desmatamento amazônico. \citeonline{Sousa2016}, por sua vez, examinou sanções administrativas na fronteira amazônica de Mato Grosso. Neste artigo, os registros administrativos podem responder à pressão de abertura preexistente. A concentração territorial das ações do IBAMA torna plausível a coexistência de focalização fiscalizatória e dissuasão. As defasagens e os controles utilizados não bastam para separar esses mecanismos. A análise das diferenças entre Amazônia e Cerrado em 2006--2011, por sua vez, dialoga com as evidências sobre a atuação diferenciada de políticas públicas e acordos de cadeia \cite{HardingEtAl2021, HeilmayrEtAl2020}, mas não identifica separadamente a Moratória, a fiscalização pública ou outros eventos contemporâneos.
+
+Nessas condições, H1b permanece inconclusiva. Algumas estimativas são compatíveis com a atenuação prevista, mas não se identifica uma modulação sistemática da associação preço--aptidão pela fiscalização registrada. A insuficiência de evidência não implica ausência de efeito da fiscalização, tampouco invalida resultados da literatura obtidos com desenhos de identificação distintos.
+
+\subsection{Determinantes econômicos e institucionais da conversão (H1)}
+\label{discussao-sintese-h1}
+
+Os resultados permitem responder parcialmente à questão investigada. Entre 2001 e 2024, a interação entre preços internacionais dos grãos e rendimento potencial da terra apresenta associação positiva com a conversão bruta da vegetação nativa nas especificações de referência para agricultura e pastagem. O diferencial estimado é maior, em termos absolutos, na formação de pastagens. Na abertura agrícola, contudo, a associação torna-se pequena e imprecisa entre 2006 e 2024. A configuração produtiva e a trajetória histórica do território importam, pois, para interpretar a relação entre os incentivos de mercado e a conversão.
+
+No que concerne ao ambiente institucional, os resultados não permitem estabelecer em que medida a fiscalização registrada atenua essa associação. A sensibilidade à composição amostral, a imprecisão das interações triplas e a possibilidade de focalização das ações fiscalizatórias limitam a interpretação. H1 encontra, assim, respaldo parcial na dimensão econômica examinada por H1a, enquanto a proposição de modulação institucional de H1b permanece em aberto. Não se identifica o efeito absoluto dos preços próprios para cada uso, nem se confirma causalmente o mecanismo conjunto enunciado na hipótese geral.
+
+Sob essa perspectiva, o estudo contribui para o debate sobre o dilema entre retornos privados e custos sociais da expansão agropecuária ao distinguir o primeiro uso da terra convertida e delimitar o alcance temporal e territorial da associação com os incentivos de mercado. Os resultados não estabelecem a taxa socialmente ótima de conversão, tampouco a eficácia de uma política específica. Permitem, contudo, examinar as condições em que os incentivos privados estão associados à transformação do estoque de vegetação nativa.
