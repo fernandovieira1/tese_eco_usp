@@ -104,7 +104,7 @@ A Tabela~\ref{tab:h1-regimes-biomas} conserva as duas parametrizações da quali
 \input{../stats/tabelas/tab_h1_regimes_biomas}
 \FloatBarrier
 
-A Tabela~\ref{tab:h1-destinos-robustez} reúne a janela pós-2005, o degrau que vale um a partir de 2005, o placebo com preços futuros, a winsorização e o exercício com a grade preenchida. A Tabela~\ref{tab:ap-inferencia-holm} apresenta as covariâncias alternativas, o painel balanceado, o contraste empilhado e a correção Holm--Bonferroni nas quatro famílias da análise de referência.
+A Tabela~\ref{tab:h1-destinos-robustez} reúne a janela pós-2005, o degrau que vale um a partir de 2005, o placebo com preços futuros, a winsorização e o exercício com a grade preenchida. A Tabela~\ref{tab:ap-inferencia-holm} apresenta as covariâncias alternativas, o painel balanceado e a comparação entre destinos. Seu Painel B reúne os ajustes de Holm com agrupamento municipal para as seis inclinações da abertura agrícola no estado e nos dois biomas (F1), os dois contrastes entre destinos (F3), os sete testes de preços na análise da pastagem (F4) e os quatro testes de preços futuros (F5). Os testes de igualdade entre as inclinações da Amazônia e do Cerrado por regime formam outra família (F6), de seis contrastes por destino, com ajuste separado por agrupamento.
 
 Para a conversão em pastagem, a Tabela~\ref{tab:q2-pastagem-embargos-sens} mostra a mudança no diferencial preço--aptidão ao passar de zero a um novo termo ou à mediana positiva da área declarada. As comparações de defasagem mantêm os pares município--ano constantes. As Tabelas~\ref{tab:q2-pastagem-regimes} e~\ref{tab:q2-pastagem-regimes-sens} apresentam os contrastes territoriais e as inclinações de cada regime sob as mesmas parametrizações usadas na análise da abertura agrícola.
 
@@ -121,6 +121,12 @@ Para a conversão em pastagem, a Tabela~\ref{tab:q2-pastagem-embargos-sens} most
 \input{../stats/tabelas/tab_ap_inferencia_holm}
 \FloatBarrier
 
+Na família institucional (F2), a Tabela~\ref{tab:q2-holm-h1b} apresenta os valores $p$ brutos com agrupamento municipal. O ajuste é feito em conjunto para as quatro interações triplas com autos de Flora no recorte fiscal e as dezesseis interações com número e área de novos embargos no painel amplo e no recorte fiscal. O ajuste produz $p=1{,}0000$ nos vinte testes.
+
+\input{tabelas/tab_quali2_holm_h1b}
+\FloatBarrier
+\FloatBarrier
+
 
 % Especificações completas e sensibilidade das estimativas discutidas na Seção 4.
 \subsection{Especificações completas e exercícios complementares}
@@ -131,7 +137,7 @@ A Tabela~\ref{tab:q2-incremental} mostra como os efeitos fixos, a tendência por
 \input{tabelas/tab_quali2_incremental}
 \FloatBarrier
 
-Os modelos de referência e as comparações por bioma constam da Tabela~\ref{tab:h1-principais}. A Tabela~\ref{tab:h1-contraste-destinos} apresenta o contraste empilhado e os valores ajustados de Holm para a família de regimes e destinos. As Tabelas~\ref{tab:h1-margens-tecnologia} e~\ref{tab:h1-logistica-embargos} apresentam as medidas alternativas de aptidão e ocupação anterior, o acesso logístico e a área registrada nos novos embargos. A Tabela~\ref{tab:h1-regimes-alinhados} permite comparar as inclinações por regime temporal, mantidos os controles de M1 e M2.
+Os modelos de referência e as comparações por bioma constam da Tabela~\ref{tab:h1-principais}. A Tabela~\ref{tab:h1-contraste-destinos} apresenta as diferenças entre destinos e os valores $p$ municipais da família F3. As Tabelas~\ref{tab:h1-margens-tecnologia} e~\ref{tab:h1-logistica-embargos} apresentam as medidas alternativas de aptidão e ocupação anterior, o acesso logístico e a área registrada nos novos embargos. A Tabela~\ref{tab:h1-regimes-alinhados} permite comparar as inclinações por regime temporal, mantidos os controles de M1 e M2.
 
 \input{../stats/tabelas/tab_h1_principais}
 \FloatBarrier
@@ -144,7 +150,7 @@ Os modelos de referência e as comparações por bioma constam da Tabela~\ref{ta
 \input{tabelas/tab_quali_regimes}
 \FloatBarrier
 
-Na Tabela~\ref{tab:q2-modulacao}, o coeficiente da interação tripla indica como varia a inclinação preço--aptidão por unidade de $\ln(1+n)$, sendo $n$ o número de registros em $t-1$. Nas equações agrícolas, comparam-se os valores $p$ brutos sob agrupamento por município, por município e ano e sob HAC dos escores anuais. Nas equações de pastagem, os traços indicam covariâncias alternativas sem resultado disponível.
+Na Tabela~\ref{tab:q2-modulacao}, o coeficiente da interação tripla indica como varia a inclinação preço--aptidão por unidade de $\ln(1+n)$, sendo $n$ o número de registros em $t-1$. Para os dois destinos da abertura, comparam-se os valores $p$ brutos sob agrupamento por município, por município e ano e sob HAC dos escores anuais. O símbolo $\dagger$ indica que a covariância dupla foi regularizada.
 
 \input{tabelas/tab_quali2_modulacao}
 \FloatBarrier
@@ -171,7 +177,7 @@ O Gráfico~\ref{fig:h1-regimes-embargos} apresenta a inclinação preço--aptid�
 \end{grafico}
 \FloatBarrier
 
-Na Tabela~\ref{tab:q2-temporal-extra}, o Painel A inclui conjuntamente a exposição ao preço de $t-1$ e de $t+1$ em 2.633 pares, preservados os controles da referência. O Painel B ajusta as comparações entre soja e milho dentro de cada uma das quatro perguntas indicadas. Seu alcance é mais restrito que o das famílias da análise de referência (Tabela~\ref{tab:ap-inferencia-holm}).
+Na Tabela~\ref{tab:q2-temporal-extra}, incluem-se conjuntamente as exposições ao preço de $t-1$ e de $t+1$ em 2.633 pares, preservados os controles da referência. Os quatro testes relativos à exposição ao preço futuro formam a família F5 da Tabela~\ref{tab:ap-inferencia-holm}.
 
 \input{tabelas/tab_quali2_temporal_extra}
 \FloatBarrier

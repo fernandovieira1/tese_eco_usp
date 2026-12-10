@@ -1,7 +1,7 @@
 % Notebook v6: blob 11e162455f888b0517374469af13c365baf54c34.
 \begin{table}[!htbp]
 \centering\small\SingleSpacing
-\setlength{\tabcolsep}{4pt}
+\setlength{\tabcolsep}{2.25pt}
 \normalcaption\captionstyle{\centering}
 \caption{Preços, aptidão e conversão por primeiro destino (H1a)}
 \label{tab:q2-regressoes-h1a}
@@ -11,15 +11,17 @@ Variável dependente & \multicolumn{3}{c}{Agricultura} & \multicolumn{3}{c}{Past
 \cmidrule(lr){2-4}\cmidrule(l){5-7}
 Regressor & (1) M1 & (2) M2 & (3) M3 & (4) M1 & (5) M2 & (6) M3 \\
 \midrule
-Log-preço da soja $\times$ aptidão & $0{,}0848$ & -- & $0{,}0815$ & $0{,}3206$ & -- & $0{,}1157$ \\
+Log-preço da soja $\times$ aptidão & $0{,}0848^{\ast\ast}$ & -- & $0{,}0815^{\ast}$ & $0{,}3206^{\ast\ast\ast}$ & -- & $0{,}1157$ \\
  & $(0{,}0358)$ &  & $(0{,}0433)$ & $(0{,}1016)$ &  & $(0{,}1058)$ \\
-Log-preço do milho $\times$ aptidão & -- & $0{,}0519$ & $0{,}0060$ & -- & $0{,}4600$ & $0{,}3973$ \\
+ & $[0{,}0481]^{\ast}$ &  & $[0{,}0547]$ & $[0{,}1342]^{\ast\ast}$ &  & $[0{,}1106]$ \\
+Log-preço do milho $\times$ aptidão & -- & $0{,}0519^{\ast\ast\ast}$ & $0{,}0060$ & -- & $0{,}4600^{\ast\ast\ast}$ & $0{,}3973^{\ast\ast\ast}$ \\
  &  & $(0{,}0179)$ & $(0{,}0239)$ &  & $(0{,}1397)$ & $(0{,}1515)$ \\
-Aptidão da soja $\times$ tendência & $0{,}0405$ & -- & $0{,}0247$ & $-0{,}0485$ & -- & $-0{,}0712$ \\
+ &  & $[0{,}0277]^{\ast}$ & $[0{,}0277]$ &  & $[0{,}1943]^{\ast\ast}$ & $[0{,}1928]^{\ast}$ \\
+Aptidão da soja $\times$ tendência & $0{,}0405^{\ast\ast\ast}$ & -- & $0{,}0247$ & $-0{,}0485$ & -- & $-0{,}0712^{\ast}$ \\
  & $(0{,}0144)$ &  & $(0{,}0198)$ & $(0{,}0369)$ &  & $(0{,}0430)$ \\
-Aptidão do milho $\times$ tendência & -- & $0{,}0538$ & $0{,}0346$ & -- & $0{,}0033$ & $0{,}0514$ \\
+Aptidão do milho $\times$ tendência & -- & $0{,}0538^{\ast\ast\ast}$ & $0{,}0346$ & -- & $0{,}0033$ & $0{,}0514$ \\
  &  & $(0{,}0152)$ & $(0{,}0220)$ &  & $(0{,}0413)$ & $(0{,}0446)$ \\
-Anomalia de precipitação & $-0{,}0135$ & $-0{,}0152$ & $-0{,}0137$ & $-0{,}0236$ & $-0{,}0210$ & $-0{,}0240$ \\
+Anomalia de precipitação & $-0{,}0135^{\ast\ast}$ & $-0{,}0152^{\ast\ast}$ & $-0{,}0137^{\ast\ast}$ & $-0{,}0236$ & $-0{,}0210$ & $-0{,}0240$ \\
  & $(0{,}0063)$ & $(0{,}0067)$ & $(0{,}0062)$ & $(0{,}0155)$ & $(0{,}0155)$ & $(0{,}0154)$ \\
 \midrule
 Pares município--ano & 2.767 & 2.767 & 2.767 & 2.767 & 2.767 & 2.767 \\
