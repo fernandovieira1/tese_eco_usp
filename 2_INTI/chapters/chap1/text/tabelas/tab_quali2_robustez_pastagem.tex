@@ -1,0 +1,32 @@
+% Gerada a partir da estimação em audit/qualificacao2_20261210_assimetria_pastagem.
+\begin{table}[!htbp]
+\centering\footnotesize\SingleSpacing
+\setlength{\tabcolsep}{4pt}
+\normalcaption\captionstyle{\centering}
+\caption{Exposição aos preços dos grãos e robustez por destino da abertura}
+\label{tab:q2-robustez-pastagem}
+\begin{tabular}{@{}lccccr@{}}
+\toprule
+& \multicolumn{2}{c}{Agricultura} & \multicolumn{2}{c}{Pastagem} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Especificação & Soja & Milho & Soja & Milho & Pares \\
+\midrule
+Referência & $0{,}085$ & $0{,}052$ & $0{,}321$ & $0{,}460$ & 2.767 \\
+ & $[-0{,}015;\ 0{,}184]$ & $[-0{,}005;\ 0{,}109]$ & $[0{,}043;\ 0{,}598]$ & $[0{,}058;\ 0{,}862]$ &  \\
+Janela 2006--2024 & $-0{,}007$ & $-0{,}004$ & $0{,}555$ & $0{,}592$ & 2.189 \\
+ & $[-0{,}038;\ 0{,}025]$ & $[-0{,}025;\ 0{,}017]$ & $[0{,}020;\ 1{,}089]$ & $[0{,}066;\ 1{,}119]$ &  \\
+Degrau a partir de 2005 & $0{,}001$ & $0{,}003$ & $0{,}432$ & $0{,}377$ & 2.769 \\
+ & $[-0{,}031;\ 0{,}033]$ & $[-0{,}034;\ 0{,}040]$ & $[0{,}119;\ 0{,}744]$ & $[0{,}082;\ 0{,}672]$ &  \\
+Winsorização no p99 & $0{,}056$ & $0{,}043$ & $0{,}302$ & $0{,}408$ & 2.767 \\
+ & $[-0{,}006;\ 0{,}117]$ & $[-0{,}002;\ 0{,}089]$ & $[0{,}084;\ 0{,}520]$ & $[0{,}092;\ 0{,}724]$ &  \\
+Painel balanceado & $0{,}083$ & $0{,}054$ & $0{,}279$ & $0{,}485$ & 2.256 \\
+ & $[-0{,}015;\ 0{,}180]$ & $[-0{,}005;\ 0{,}114]$ & $[0{,}002;\ 0{,}555]$ & $[0{,}048;\ 0{,}922]$ &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte.} Elaboração própria.
+\par\smallskip
+\noindent\textbf{Nota.} Coeficientes da interação preço--aptidão e IC de 95\% com agrupamento por município e ano. A taxa de conversão está em pontos percentuais do estoque nativo inicial. O corte de winsorização é específico de cada destino. O painel balanceado efetivo compreende 94 municípios com 24 anos. Todas as regressões incluem precipitação e efeitos fixos municipais. Na linha do degrau, efeitos fixos anuais substituem os de bioma por ano, e a tendência por aptidão dá lugar a deslocamentos de nível a partir de 2005 associados à aptidão e à fração amazônica do município.
+\end{minipage}
+\end{table}
