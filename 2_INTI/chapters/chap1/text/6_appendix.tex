@@ -7,6 +7,8 @@
 \renewcommand{\thetable}{A\arabic{table}}
 \setcounter{grafico}{0}
 \renewcommand{\thegrafico}{A\arabic{grafico}}
+\providecommand*{\theHgrafico}{}
+\renewcommand*{\theHgrafico}{ap.\arabic{grafico}}
 
 \section{Estatísticas Descritivas Complementares e Testes Adicionais}
 \label{ap:complementos}
@@ -111,11 +113,16 @@ A Tabela~\ref{tab:h1-destinos-robustez} reúne a janela pós-2005, o degrau que 
 \FloatBarrier
 
 
-% Especificações completas preservadas da versão anterior; resultados v6 identificados separadamente.
+% Especificações completas e sensibilidade das estimativas discutidas na Seção 4.
 \subsection{Especificações completas e exercícios complementares}
 \label{ap:q2-especificacoes}
 
-As tabelas a seguir preservam as especificações completas da análise anterior à reorganização narrativa. Os modelos de referência e as comparações por bioma são reunidos na Tabela~\ref{tab:h1-principais}. A Tabela~\ref{tab:h1-contraste-destinos} conserva o contraste empilhado e os valores ajustados de Holm da família original. As medidas alternativas de aptidão e histórico produtivo, os exercícios logísticos e a área registrada nos novos embargos são apresentados nas Tabelas~\ref{tab:h1-margens-tecnologia} e~\ref{tab:h1-logistica-embargos}. A Tabela~\ref{tab:h1-regimes-alinhados} conserva a especificação que flexibiliza as inclinações por regime temporal, com os controles de M1 e M2.
+A Tabela~\ref{tab:q2-incremental} mostra como os efeitos fixos, a tendência por aptidão e a precipitação alteram os diferenciais de conversão na amostra comum de 2.767 pares. Cada célula expressa a diferença associada a um aumento de 10\% no preço defasado e um desvio-padrão adicional de aptidão para o grão.
+
+\input{tabelas/tab_quali2_incremental}
+\FloatBarrier
+
+Os modelos de referência e as comparações por bioma constam da Tabela~\ref{tab:h1-principais}. A Tabela~\ref{tab:h1-contraste-destinos} apresenta o contraste empilhado e os valores ajustados de Holm para a família de regimes e destinos. As Tabelas~\ref{tab:h1-margens-tecnologia} e~\ref{tab:h1-logistica-embargos} apresentam as medidas alternativas de aptidão e ocupação anterior, o acesso logístico e a área registrada nos novos embargos. A Tabela~\ref{tab:h1-regimes-alinhados} permite comparar as inclinações por regime temporal, mantidos os controles de M1 e M2.
 
 \input{../stats/tabelas/tab_h1_principais}
 \FloatBarrier
@@ -128,7 +135,12 @@ As tabelas a seguir preservam as especificações completas da análise anterior
 \input{tabelas/tab_quali_regimes}
 \FloatBarrier
 
-O Gráfico~\ref{fig:h1-regimes-embargos} conserva o exercício de modulação pela contagem de novos embargos na equação da soja para agricultura na amostra ampla. Contagens mais elevadas têm pouco suporte amostral. O Gráfico~\ref{fig:h1-regimes-alinhados} reúne as inclinações preço--aptidão para Amazônia e Cerrado por regime e cultura, com intervalos bilaterais de 95\%. Essas comparações não identificam o efeito isolado de uma política ambiental.
+Na Tabela~\ref{tab:q2-modulacao}, o coeficiente da interação tripla indica como varia a inclinação preço--aptidão por unidade de $\ln(1+n)$, sendo $n$ o número de registros em $t-1$. Nas equações agrícolas, comparam-se os valores $p$ brutos sob agrupamento por município, por município e ano e sob HAC dos escores anuais. Nas equações de pastagem, os traços indicam covariâncias alternativas sem resultado disponível.
+
+\input{tabelas/tab_quali2_modulacao}
+\FloatBarrier
+
+O Gráfico~\ref{fig:h1-regimes-embargos} apresenta a inclinação preço--aptidão da soja para diferentes contagens de novos termos de embargo na amostra ampla. Contagens mais elevadas têm pouco suporte amostral. O Gráfico~\ref{fig:h1-regimes-alinhados} reúne as inclinações para Amazônia e Cerrado por regime e cultura, com intervalos bilaterais de 95\%. A comparação situa a heterogeneidade temporal e territorial sem atribuí-la a uma política ambiental isolada.
 
 \begin{grafico}[htbp]
     \centering
@@ -150,7 +162,7 @@ O Gráfico~\ref{fig:h1-regimes-embargos} conserva o exercício de modulação pe
 \end{grafico}
 \FloatBarrier
 
-A Tabela~\ref{tab:q2-temporal-extra} apresenta resultados adicionais registrados no notebook v6. O Painel A inclui conjuntamente a exposição ao preço de $t-1$ e de $t+1$ em 2.633 pares, preservados os controles da referência. O Painel B documenta os ajustes de Holm das quatro famílias de dois testes adotadas naquele notebook, sem substituir as famílias mais amplas da Tabela~\ref{tab:ap-inferencia-holm}. Os ajustes se referem a conjuntos distintos de comparações.
+Na Tabela~\ref{tab:q2-temporal-extra}, o Painel A inclui conjuntamente a exposição ao preço de $t-1$ e de $t+1$ em 2.633 pares, preservados os controles da referência. O Painel B ajusta as comparações entre soja e milho dentro de cada uma das quatro perguntas indicadas. Seu alcance é mais restrito que o das famílias da análise de referência (Tabela~\ref{tab:ap-inferencia-holm}).
 
 \input{tabelas/tab_quali2_temporal_extra}
 \FloatBarrier
