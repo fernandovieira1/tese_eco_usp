@@ -11,13 +11,16 @@
 \multicolumn{6}{l}{\textbf{Exposição defasada e futura na mesma equação ($N=2.633$)}}\\
 Destino & Cultura & $t-1$ & IC 95\% (mun.) & $t+1$ & IC 95\% (mun.)\\
 \midrule
-Agricultura & Soja & $0{,}0559$ & $[0{,}0043;\ 0{,}1075]$ & $0{,}0844$ & $[0{,}0176;\ 0{,}1512]$\\
-Agricultura & Milho & $0{,}0198$ & $[0{,}000005;\ 0{,}0395]$ & $0{,}1026$ & $[0{,}0425;\ 0{,}1626]$\\
-Pastagem & Soja & $0{,}4493$ & $[0{,}1665;\ 0{,}7321]$ & $-0{,}4189$ & $[-0{,}8565;\ 0{,}0186]$\\
-Pastagem & Milho & $0{,}5553$ & $[0{,}2145;\ 0{,}8960]$ & $-0{,}3170$ & $[-0{,}6691;\ 0{,}0351]$\\
+Agricultura & Soja & $0{,}0559^{\ast\ast}$ & $[0{,}0043;\ 0{,}1075]$ & $0{,}0844^{\ast\ast}$ & $[0{,}0176;\ 0{,}1512]$ \\
+Agricultura & Milho & $0{,}0198^{\ast\ast}$ & $[0{,}000005;\ 0{,}0395]$ & $0{,}1026^{\ast\ast\ast}$ & $[0{,}0425;\ 0{,}1626]$ \\
+Pastagem & Soja & $0{,}4493^{\ast\ast\ast}$ & $[0{,}1665;\ 0{,}7321]$ & $-0{,}4189^{\ast}$ & $[-0{,}8565;\ 0{,}0186]$ \\
+Pastagem & Milho & $0{,}5553^{\ast\ast\ast}$ & $[0{,}2145;\ 0{,}8960]$ & $-0{,}3170^{\ast}$ & $[-0{,}6691;\ 0{,}0351]$ \\
 \bottomrule
 \end{tabular}
 
 
-{\footnotesize\textbf{Fonte.} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par}
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par\smallskip
+\noindent\textbf{Nota:} Cada regressão inclui o log-preço defasado ($t-1$) e o futuro ($t+1$), ambos interagidos com a aptidão da cultura indicada. O desfecho está em p.p. do estoque nativo inicial e $N$ conta pares município--ano. Os efeitos fixos de município e de bioma por ano, a tendência por aptidão e a precipitação seguem os modelos de referência. IC de 95\% e asteriscos referem-se ao agrupamento municipal. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). Os quatro testes com preços futuros formam a família F5 para o ajuste de Holm.
+\end{minipage}
 \end{table}

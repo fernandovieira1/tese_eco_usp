@@ -3,31 +3,34 @@
 \centering
 \caption{Contraste entre destinos e associação conjunta dos preços de soja e milho}
 \label{tab:q2-destinos-conjunto}
-\small
-\setlength{\tabcolsep}{4pt}
+\footnotesize\SingleSpacing
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrrr}
 \toprule
 \multicolumn{6}{l}{\textbf{A. Agricultura menos pastagem (ha por 10 mil ha nativos)}}\\
 Cultura & Diferença & IC 95\% (mun.) & $p$ mun. & $p$ mun.+ano & $p$ HAC\\
 \midrule
-Soja & $-2{,}25$ & $[-4{,}04;\ -0{,}45]$ & $0{,}015$ & $0{,}123$ & $0{,}160$\\
-Milho & $-3{,}89$ & $[-6{,}47;\ -1{,}31]$ & $0{,}003$ & $0{,}051$ & $0{,}038$\\
+Soja & $-2{,}25^{\ast\ast}$ & $[-4{,}04;\ -0{,}45]$ & $0{,}0145$ & $0{,}1231$ & $0{,}1599$ \\
+Milho & $-3{,}89^{\ast\ast\ast}$ & $[-6{,}47;\ -1{,}31]$ & $0{,}0034$ & $0{,}0513$ & $0{,}0379$ \\
 \bottomrule
 \end{tabular}
 
 \medskip
-\begin{tabular}{lrrrr}
+\begin{tabular}{lrrrrrr}
 \toprule
-\multicolumn{5}{l}{\textbf{B. Modelo conjunto: coeficientes de preço $\times$ aptidão}}\\
-Destino & Soja (coef.) & IC 95\% & Milho (coef.) & IC 95\%\\
+\multicolumn{7}{l}{\textbf{B. Modelo conjunto: coeficientes de preço $\times$ aptidão}}\\
+Destino & Soja (coef.) & IC 95\% (mun.) & $p$ duplo & Milho (coef.) & IC 95\% (mun.) & $p$ duplo\\
 \midrule
-Agricultura & $0{,}0815$ & $[-0{,}0041;\ 0{,}1671]$ & $0{,}0060$ & $[-0{,}0412;\ 0{,}0532]$\\
-Pastagem & $0{,}1157$ & $[-0{,}0936;\ 0{,}3250]$ & $0{,}3973$ & $[0{,}0977;\ 0{,}6969]$\\
+Agricultura & $0{,}0815^{\ast}$ & $[-0{,}0041;\ 0{,}1671]$ & $0{,}1495$ & $0{,}0060$ & $[-0{,}0412;\ 0{,}0532]$ & $0{,}8300$ \\
+Pastagem & $0{,}1157$ & $[-0{,}0936;\ 0{,}3250]$ & $0{,}3065$ & $0{,}3973^{\ast\ast\ast}$ & $[0{,}0977;\ 0{,}6969]$ & $0{,}0508$ \\
 \midrule
-\multicolumn{5}{l}{Wald conjunto (município): agricultura $p=0{,}018$; pastagem $p=0{,}002$.}\\
+\multicolumn{7}{l}{Wald conjunto (município): agricultura $p=0{,}0183$ e pastagem $p=0{,}0024$.}\\
 \bottomrule
 \end{tabular}
 
 \par\smallskip
-{\footnotesize\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par}
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par\smallskip
+\noindent\textbf{Nota:} Todos os modelos usam 2.767 pares município--ano. No Painel A, a diferença entre as taxas de conversão para agricultura e pastagem é o desfecho da especificação por cultura. O coeficiente de log-preço $\times$ aptidão é expresso em hectares por 10 mil hectares nativos iniciais para uma alta de 10\% no preço defasado e um desvio-padrão adicional de aptidão. No Painel B, M3 inclui as duas exposições e os coeficientes estão em p.p. do estoque nativo inicial. O Wald testa a nulidade conjunta das duas interações. IC de 95\% e asteriscos referem-se ao agrupamento municipal. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). O agrupamento duplo é por município e ano. O HAC usa escores anuais e duas defasagens.
+\end{minipage}
 \end{table}
