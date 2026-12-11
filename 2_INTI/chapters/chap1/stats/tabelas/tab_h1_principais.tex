@@ -11,15 +11,15 @@
  & (1) & (2) & (3) & (4) & (5) & (6) & (7) \\
 Variável & M1 Soja & M2 Milho & M3 Conj. & Amaz. (S) & Cerr. (S) & Amaz. (M) & Cerr. (M) \\
 \midrule
-$\ln P_{s,t-1} \times Z_{i,s}$ & 0,0848** & -- & 0,0815* & 0,0866 & 0,0752* & -- & -- \\
+$\ln P_{S,t-1} \times Z_{Sm}$ & 0,0848** & -- & 0,0815* & 0,0866 & 0,0752* & -- & -- \\
  & (0,0358) &  & (0,0433) & (0,0610) & (0,0439) &  &  \\
-$\ln P_{m,t-1} \times Z_{i,m}$ & -- & 0,0519*** & 0,0060 & -- & -- & 0,0185 & 0,0572*** \\
+$\ln P_{M,t-1} \times Z_{Mm}$ & -- & 0,0519*** & 0,0060 & -- & -- & 0,0185 & 0,0572*** \\
  &  & (0,0179) & (0,0239) &  &  & (0,0514) & (0,0192) \\
-$Z_{i,s} \times \tau_t$ & 0,0405*** & -- & 0,0247 & 0,0396* & 0,0473** & -- & -- \\
+$Z_{Sm} \times \tau_t$ & 0,0405*** & -- & 0,0247 & 0,0396* & 0,0473** & -- & -- \\
  & (0,0144) &  & (0,0198) & (0,0232) & (0,0183) &  &  \\
-$Z_{i,m} \times \tau_t$ & -- & 0,0538*** & 0,0346 & -- & -- & 0,0426 & 0,0623*** \\
+$Z_{Mm} \times \tau_t$ & -- & 0,0538*** & 0,0346 & -- & -- & 0,0426 & 0,0623*** \\
  &  & (0,0152) & (0,0220) &  &  & (0,0361) & (0,0175) \\
-Precipitação ($R_{it}$) & -0,0135** & -0,0152** & -0,0137** & -0,0230** & -0,0023 & -0,0241** & -0,0048 \\
+Precipitação ($R_{mt}$) & -0,0135** & -0,0152** & -0,0137** & -0,0230** & -0,0023 & -0,0241** & -0,0048 \\
  & (0,0063) & (0,0067) & (0,0062) & (0,0104) & (0,0058) & (0,0108) & (0,0073) \\
 \midrule
 Observações & 2.767 & 2.767 & 2.767 & 1.303 & 1.412 & 1.303 & 1.412 \\
@@ -33,6 +33,6 @@ EF Ano & Não & Não & Não & Sim & Sim & Sim & Sim \\
 \par\smallskip\begin{minipage}{\textwidth}\footnotesize
 \SingleSpacing
 \noindent\textbf{Fonte:} elaboração própria com MapBiomas 10.1, Banco Mundial, BLS/FRED, FAO/IIASA (GAEZ v4) e IBGE.\par\medskip
-\noindent\textbf{Nota:} Variável dependente em pontos percentuais do estoque nativo inicial ($Y_{mt}^{\text{agr}}$, média estadual de $0{,}112$~p.p.). Coeficientes medem a variação diferencial da conversão diante de $\ln P_{t-1}$ por desvio-padrão do rendimento potencial GAEZ ($Z_{i,c}$, alto insumo). A associação positiva na soja ($0{,}0848^{**}$) e no milho ($0{,}0519^{***}$) tem maior precisão no Cerrado; em M3, a colinearidade entre preços dilui os termos conjuntos. Erros-padrão agrupados por município entre parênteses (* $p<0{,}10$; ** $p<0{,}05$; *** $p<0{,}01$).
+\noindent\textbf{Nota:} Variável dependente em pontos percentuais do estoque nativo inicial ($Y_{mt}^{\text{agr}}$, média estadual de $0{,}112$~p.p.). Coeficientes medem a variação diferencial da conversão diante de $\ln P_{t-1}$ por desvio-padrão do rendimento potencial GAEZ ($Z_{jm}$, alto insumo). A associação positiva na soja ($0{,}0848^{**}$) e no milho ($0{,}0519^{***}$) tem maior precisão no Cerrado; em M3, a colinearidade entre preços dilui os termos conjuntos. Erros-padrão agrupados por município entre parênteses (* $p<0{,}10$; ** $p<0{,}05$; *** $p<0{,}01$).
 \end{minipage}
 \end{table}
