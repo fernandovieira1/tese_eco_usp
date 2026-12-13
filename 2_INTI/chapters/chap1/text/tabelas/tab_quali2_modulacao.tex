@@ -5,7 +5,7 @@
 \label{tab:q2-modulacao}
 \small
 \setlength{\tabcolsep}{4pt}
-\footnotesize
+\footnotesize\SingleSpacing
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{llrrrrrr}
 \toprule
@@ -22,12 +22,20 @@ Embargos & Milho & 1.125 & $0{,}0150$ & $[-0{,}0129;\ 0{,}0429]$ & $0{,}2901$ & 
 \multicolumn{8}{l}{\textbf{B. Conversão direta para pastagem (autos de Flora)}}\\
 Autos & Soja & 1.125 & $-0{,}0958$ & $[-0{,}2455;\ 0{,}0538]$ & $0{,}2072$ & $0{,}2909$ & $0{,}1999$ \\
 Autos & Milho & 1.125 & $-0{,}1647$ & $[-0{,}4147;\ 0{,}0852]$ & $0{,}1945$ & $0{,}1933$ & $0{,}0432$ \\
+\midrule
+\multicolumn{8}{l}{\textbf{C. Variação da inclinação em relação ao preço na aptidão média (autos de Flora)}}\\
+Destino & Cultura & $N$ & $\hat\phi_2$ & IC 95\% (mun.) & $p$ mun. & $p$ duplo & $p$ HAC\\
+\midrule
+Agricultura & Soja & 1.125 & $0{,}0576^{\ast\ast}$ & $[0{,}0076;\ 0{,}1075]$ & $0{,}0243$ & $0{,}0914^{\dagger}$ & $0{,}1709$ \\
+Agricultura & Milho & 1.125 & $0{,}0358^{\ast}$ & $[-0{,}0024;\ 0{,}0740]$ & $0{,}0658$ & $0{,}0901^{\dagger}$ & $0{,}1515$ \\
+Pastagem & Soja & 1.125 & $-0{,}3513^{\ast\ast\ast}$ & $[-0{,}5883;\ -0{,}1143]$ & $0{,}0040$ & $0{,}0107$ & $0{,}0003$ \\
+Pastagem & Milho & 1.125 & $-0{,}2793^{\ast\ast\ast}$ & $[-0{,}4793;\ -0{,}0793]$ & $0{,}0066$ & $0{,}0159$ & $0{,}0015$ \\
 \bottomrule
 \end{tabular}
 
 \par\smallskip
 \begin{minipage}{\textwidth}\footnotesize\SingleSpacing
 \noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4, séries de preços reais e registros do IBAMA.\par\smallskip
-\noindent\textbf{Nota:} A interação tripla $\hat\delta$ mede quanto o coeficiente de log-preço defasado $\times$ aptidão varia com uma unidade de $\ln(1+n)$ de registros no ano anterior. O desfecho está em p.p. do estoque nativo inicial. $N$ é o número de pares município--ano. Os IC de 95\% e os asteriscos seguem o agrupamento municipal. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). O agrupamento duplo é por município e ano, e o HAC usa escores anuais com duas defasagens. $\dagger$ indica regularização numérica da covariância dupla.
+\noindent\textbf{Nota:} Nos Painéis A e B, a interação tripla $\hat\delta$ mede quanto o coeficiente de log-preço defasado $\times$ aptidão varia com uma unidade de $\ln(1+n)$ de registros no ano anterior. No Painel C, $\hat\phi_2$ mede a variação da inclinação em relação ao log-preço para a mesma unidade de fiscalização em $Z=0$. Esses testes complementares estão fora da família F2. O desfecho está em p.p. do estoque nativo inicial. $N$ é o número de pares município--ano. Os IC de 95\% e os asteriscos seguem o agrupamento municipal. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). O agrupamento duplo é por município e ano, e o HAC usa escores anuais com duas defasagens. $\dagger$ indica regularização numérica da covariância dupla.
 \end{minipage}
 \end{table}

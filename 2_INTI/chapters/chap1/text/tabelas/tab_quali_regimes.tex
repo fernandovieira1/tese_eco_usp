@@ -4,7 +4,7 @@
 \setlength{\tabcolsep}{4pt}
 \captionstyle{\centering}
 \normalcaption
-\caption{Inclinação preço--aptidão por período em Mato Grosso}
+\caption{Inclinação preço--aptidão na abertura agrícola por período em Mato Grosso}
 \label{tab:h1-regimes-alinhados}
 \begin{tabular}{lrrrrr}
 \toprule
@@ -16,11 +16,13 @@ Período ou teste & Pares & Soja & IC de 95\% & Milho & IC de 95\% \\
 2006--2011 & 667 & 0,0078 & [-0,0316 a 0,0472] & 0,0100 & [-0,0342 a 0,0542] \\
 2012--2024 & 1.522 & 0,0081 & [-0,0128 a 0,0289] & -0,0035 & [-0,0187 a 0,0117] \\
 \midrule
-Igualdade das inclinações ($p$) &  & 0,0701 &  & 0,0046 &  \\
+Wald ($p$ municipal) & & 0,0701 & & 0,0046 & \\
+Wald ($p$ duplo) & & 0,2256 & & $0{,}0579^{\dagger}$ & \\
 \bottomrule
 \end{tabular}
 \par\smallskip\begin{minipage}{\textwidth}\footnotesize
 \SingleSpacing
-\noindent\textbf{Fonte}. Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.
+\noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par\smallskip
+\noindent\textbf{Nota:} Inclinações de log-preço defasado $\times$ aptidão na taxa de conversão para agricultura, em p.p. do estoque nativo inicial. Os intervalos usam agrupamento municipal. Mantidos os controles de M1 e M2, o teste de Wald avalia a igualdade das três inclinações estimadas conjuntamente nos 2.767 pares. Reportam-se valores $p$ brutos com agrupamento por município e por município e ano (duplo). $\dagger$ indica regularização numérica da covariância dupla.
 \end{minipage}
 \end{table}

@@ -5,10 +5,10 @@
 \label{tab:q2-temporal-extra}
 \small
 \setlength{\tabcolsep}{4pt}
-\footnotesize
+\footnotesize\SingleSpacing
 \begin{tabular}{llrrrr}
 \toprule
-\multicolumn{6}{l}{\textbf{Exposição defasada e futura na mesma equação ($N=2.633$)}}\\
+\multicolumn{6}{l}{\textbf{A. Exposição defasada e futura na mesma equação ($N=2.633$)}}\\
 Destino & Cultura & $t-1$ & IC 95\% (mun.) & $t+1$ & IC 95\% (mun.)\\
 \midrule
 Agricultura & Soja & $0{,}0559^{\ast\ast}$ & $[0{,}0043;\ 0{,}1075]$ & $0{,}0844^{\ast\ast}$ & $[0{,}0176;\ 0{,}1512]$ \\
@@ -17,10 +17,23 @@ Pastagem & Soja & $0{,}4493^{\ast\ast\ast}$ & $[0{,}1665;\ 0{,}7321]$ & $-0{,}41
 Pastagem & Milho & $0{,}5553^{\ast\ast\ast}$ & $[0{,}2145;\ 0{,}8960]$ & $-0{,}3170^{\ast}$ & $[-0{,}6691;\ 0{,}0351]$ \\
 \bottomrule
 \end{tabular}
+\par\smallskip
+\begin{tabular}{llrrrrr}
+\toprule
+\multicolumn{7}{l}{\textbf{B. Diferença entre os coeficientes das exposições futura e defasada}}\\
+Destino & Cultura & Diferença & EP mun. & $p$ mun. & $p$ duplo & $p$ HAC\\
+\midrule
+Agricultura & Soja & $0{,}0285$ & $0{,}0223$ & $0{,}2041$ & $0{,}6607$ & $0{,}6965$ \\
+Agricultura & Milho & $0{,}0828^{\ast\ast\ast}$ & $0{,}0251$ & $0{,}0012$ & $0{,}1171$ & $0{,}1592$ \\
+Pastagem & Soja & $-0{,}8682^{\ast\ast}$ & $0{,}3449$ & $0{,}0130$ & $0{,}0871$ & $0{,}0576$ \\
+Pastagem & Milho & $-0{,}8723^{\ast\ast\ast}$ & $0{,}3227$ & $0{,}0078$ & $0{,}0515$ & $0{,}0204$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
 
 
 \begin{minipage}{\textwidth}\footnotesize\SingleSpacing
 \noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par\smallskip
-\noindent\textbf{Nota:} Cada regressão inclui o log-preço defasado ($t-1$) e o futuro ($t+1$), ambos interagidos com a aptidão da cultura indicada. O desfecho está em p.p. do estoque nativo inicial e $N$ conta pares município--ano. Os efeitos fixos de município e de bioma por ano, a tendência por aptidão e a precipitação seguem os modelos de referência. IC de 95\% e asteriscos referem-se ao agrupamento municipal. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). Os quatro testes com preços futuros formam a família F5 para o ajuste de Holm.
+\noindent\textbf{Nota:} Cada regressão inclui o log-preço defasado ($t-1$) e o futuro ($t+1$), ambos interagidos com a aptidão da cultura indicada. O desfecho está em p.p. do estoque nativo inicial e $N$ conta pares município--ano. Os efeitos fixos de município e de bioma por ano, a tendência por aptidão e a precipitação seguem os modelos de referência. IC de 95\% e asteriscos referem-se ao agrupamento municipal. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). A família F5 de Holm abrange os quatro testes de nulidade do coeficiente futuro no Painel A. O Painel B testa a igualdade dos coeficientes na mesma regressão, considerando sua covariância. Os valores $p$ são bilaterais e sem ajuste, com agrupamento por município, por município e ano (duplo) e HAC anual com duas defasagens.
 \end{minipage}
 \end{table}
