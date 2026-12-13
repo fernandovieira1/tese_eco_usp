@@ -110,9 +110,18 @@ Cada artigo tem um projeto LaTeX independente, com configuração ABNT. Para com
 latexmk -pdf -synctex=1 -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-O histórico de evolução dos arquivos versionados pode ser consultado nos commits. O mecanismo de backup integral do projeto é o Restic, conforme definido no protocolo de pesquisa.
+O histórico de evolução dos arquivos versionados pode ser consultado diretamente nos registros de commits do repositório.
 
-As diretrizes para o uso de IA neste trabalho estão em [AGENTS.md](AGENTS.md). Na cópia local, o protocolo de pesquisa e os guias de estilo e de código ficam em `2_INTI/auxiliary/agents/`.
+## Transparência e Política de Uso de Inteligência Artificial
+
+Em conformidade com as melhores práticas acadêmicas e com o arcabouço regulatório brasileiro vigente para a educação superior e a pesquisa científica — em especial as **Diretrizes para a Utilização da Inteligência Artificial na Educação Brasileira** do Ministério da Educação e do Conselho Nacional de Educação (**Parecer CNE/CP nº 15/2026** e **Resolução CNE/CP nº 1, de 11 de novembro de 2026**) e as normas de integridade científica do CNPq (**Portaria CNPq nº 2.664/2026** e **Portaria CNPq nº 3.004/2026**) —, bem como com orientações universitárias de boas práticas científicas e diretrizes editoriais internacionais, adota-se neste repositório uma política estrita de uso auxiliar, supervisionado e transparente de ferramentas computacionais e de inteligência artificial (IA).
+
+Sob esses princípios, aplicam-se integralmente a este trabalho as seguintes salvaguardas:
+
+- **Autoria intelectual exclusiva:** a concepção científica da pesquisa, a formulação do problema e das hipóteses, o desenho empírico e econométrico, a escolha das fontes, a interpretação econômica dos resultados e a redação substantiva dos argumentos são de autoria exclusiva do pesquisador, sob orientação acadêmica. Sistemas de IA não constituem autores nem coautores do trabalho.
+- **Suporte estritamente auxiliar e validação humana integral:** ferramentas de IA foram utilizadas exclusivamente como apoio técnico e linguístico ao pesquisador, abrangendo organização e depuração de código, formatação e verificação em LaTeX, revisão gramatical e de clareza textual e checagens técnicas de consistência interna entre texto, tabelas e referências. Todo conteúdo passou por leitura crítica, conferência independente e aprovação final do autor.
+- **Integridade dos dados, referências e reprodutibilidade:** é vedado o emprego de IA para gerar, simular ou alterar dados brutos, resultados estatísticos e estimativas econométricas, introduzir referências bibliográficas não verificadas ou substituir o julgamento científico humano. As bases de dados, rotinas computacionais, saídas econométricas e fontes bibliográficas permanecem documentadas e auditáveis neste repositório e nos acervos complementares indicados acima.
+- **Responsabilidade e proteção de dados:** o autor responde integralmente pela exatidão, originalidade e conformidade ética e jurídica do conteúdo apresentado, inclusive quanto à proteção e privacidade de dados nos termos da Lei Geral de Proteção de Dados (LGPD).
 
 <!-- ***
 SUYANA: Esperança

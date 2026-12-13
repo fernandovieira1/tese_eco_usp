@@ -55,8 +55,18 @@ yarn-error.log*
 # 2_INTI/chapters/*/main.pdf
 # 2_INTI/chapters/*/text/main.pdf
 
-# Sistema operacional
+# Sistema operacional e IDE
 .DS_Store
 Thumbs.db
 Desktop.ini
 .Rproj.user
+.RData
+.Rhistory
+Rplots.pdf
+*.Rproj
+.vscode
+.qodo/
+
+# Governança local de IA e diretrizes de agentes
+AGENTS.md
+CLAUDE.md
