@@ -24,7 +24,7 @@ INTI: Sol
 
 Este repositório reúne os textos, dados, códigos e demais materiais de trabalho da tese de doutorado em Economia na FEARP/USP.
 
-Na etapa INTI, o esforço está concentrado no desenvolvimento de dois artigos empíricos, que servirão de base à qualificação. O **Artigo 1 examina H1**, sobre retornos econômicos, instituições e conversão da vegetação. O **Artigo 2 examina H2**, sobre vegetação previamente existente, choques climáticos e produtividade agrícola.
+Na etapa INTI, dois artigos empíricos constituem a base da qualificação. O **Artigo 1** investiga como a conversão de vegetação nativa para lavouras e pastagens se associa aos preços agropecuários, à aptidão da terra e à fiscalização ambiental (H1). O **Artigo 2** examina a relação entre vegetação previamente existente, choques climáticos e produtividade agrícola (H2).
 
 O **Artigo 3 será definido em etapa posterior**, a partir dos mecanismos e questões que emergirem dessas investigações.
 
@@ -41,18 +41,41 @@ Essa relação envolve três dimensões transversais: a **endogeneidade ambienta
 
 ## Estrutura prevista da tese
 
-### Artigo 1 — H1: retornos, instituições e conversão
+### Artigo 1 — Incentivos de mercado, fiscalização e conversão do uso da terra entre biomas: evidências de Mato Grosso, Brasil (2001–2024)
 
-O artigo investiga como retornos econômicos e instituições se relacionam com as decisões de conversão da vegetação em Mato Grosso. Seu projeto LaTeX está em `2_INTI/chapters/chap1/text/main.tex`.
+[Artigo em PDF](2_INTI/chapters/chap1/text/main.pdf) · [Projeto LaTeX](2_INTI/chapters/chap1/text/main.tex) · [Fluxograma em PDF](2_INTI/chapters/chap1/text/figuras/fluxograma_capitulo_1.pdf) · [Fluxograma editável no draw.io](2_INTI/chapters/chap1/text/figuras/fluxograma_capitulo_1.drawio)
 
-**H1:** a taxa de conversão de vegetação nativa para usos agropecuários aumenta quando se eleva o retorno econômico esperado desses usos.
+A expansão das lavouras pode ocorrer sobre pastagens já formadas ou pela abertura de novas áreas. Para medir a conversão direta de vegetação nativa, o artigo distingue a lavoura da pastagem como primeiro uso observado após a abertura. Diante de uma mesma alta de preços, a conversão aumenta mais nos municípios de maior aptidão produtiva? Em que medida a fiscalização ambiental atenua essa diferença?
 
-O exame de H1 reúne duas previsões empíricas, sem hipóteses autônomas:
+#### Hipóteses
 
-- maior resposta da conversão aos preços onde a capacidade produtiva local da terra é mais elevada;
-- condicionamento da resposta da conversão aos retornos esperados pelo ambiente institucional.
+Pela hipótese geral **H1**, a alta no preço de cada produto estimula a conversão de vegetação nativa para o uso correspondente. A magnitude dessa resposta depende de dois mecanismos.
 
-As diferenças entre atividades e biomas integram a análise de heterogeneidade. A estratégia prevê dados em painel, exposição territorial aos preços, medidas institucionais e suas interações. A interpretação causal depende da identificação e não decorre automaticamente da inclusão de efeitos fixos ou defasagens.
+- **H1a — Mercado e aptidão local.** Uma mesma alta de preço eleva mais a receita potencial por hectare onde a terra é mais apta ao cultivo. Espera-se, portanto, maior resposta da conversão nesses municípios.
+- **H1b — Fiscalização ambiental.** Ao elevar o custo esperado da abertura irregular, a fiscalização atenua o diferencial de resposta aos preços entre municípios de maior e menor aptidão.
+
+#### Dados e estratégia econométrica
+
+O painel reúne **134 municípios e 2.767 pares município–ano** na Amazônia, no Cerrado e no Pantanal. Para cada destino, a taxa anual de conversão bruta corresponde à parcela da vegetação nativa do ano anterior que passou diretamente a lavoura ou pastagem, segundo o MapBiomas (Coleção 10.1).
+
+O teste de H1a explora a interação entre o logaritmo do preço internacional real da soja ou do milho no ano anterior (Banco Mundial) e a aptidão municipal para o respectivo grão. A aptidão corresponde ao rendimento potencial padronizado em sequeiro sob alto nível de insumos (GAEZ v4). Os modelos incluem efeitos fixos de município e de bioma por ano, tendência por aptidão e anomalia de precipitação.
+
+O teste de H1b acrescenta a interação tripla entre log-preço, aptidão e fiscalização registrada pelo IBAMA no ano anterior. Os autos de infração da categoria Flora delimitam uma amostra de **123 municípios e 1.125 pares município–ano**. O número de novos embargos e a área declarada nos termos permitem comparar esse recorte com o painel amplo.
+
+#### Principais resultados
+
+Para uma **alta de 10% no preço real do ano anterior**, comparam-se dois municípios do mesmo bioma predominante separados por um desvio-padrão de rendimento potencial do grão. A tabela apresenta a abertura adicional estimada no município mais apto por **10 mil hectares de vegetação nativa no início da transição**. Estima-se uma regressão para cada combinação de grão e destino.
+
+| Grão (2001–2024) | Diferença de aptidão | Abertura para lavouras | Formação de pastagens |
+| --- | ---: | ---: | ---: |
+| Soja | 379,58 kg/ha | +0,81 ha | +3,06 ha |
+| Milho | 778,52 kg/ha | +0,49 ha | +4,38 ha |
+
+**H1a recebe respaldo parcial na agricultura.** Os intervalos de confiança de 95% para os diferenciais agrícolas incluem zero quando os erros são agrupados por município e ano. Em 2006–2024, esses diferenciais estaduais se aproximam de zero. Entre 2006 e 2011, nos primeiros anos da Moratória da Soja, as estimativas agrícolas para ambos os grãos são negativas na Amazônia e positivas no Cerrado. Essa comparação não isola o efeito do acordo.
+
+**Na formação de pastagens, a associação com os preços dos grãos persiste em 2006–2024.** Essa exposição cruzada indica que o primeiro uso da terra aberta pode responder a incentivos de outra atividade. O teste de H1a para o preço da carne bovina exigiria uma medida comparável de aptidão pecuária.
+
+**A evidência para H1b é inconclusiva.** Após o ajuste de Holm, nenhum dos 20 testes da interação tripla com agrupamento municipal indica atenuação estatisticamente significativa. Na aptidão média, mais autos de Flora associam-se a uma resposta menor da formação de pastagens aos preços dos grãos. Essa comparação complementar mantém a aptidão fixa. Os registros administrativos não permitem separar a dissuasão do direcionamento das ações a áreas sob maior pressão de abertura.
 
 ### Artigo 2 — H2: vegetação, clima e produtividade
 
@@ -76,13 +99,12 @@ O terceiro artigo, cuja realização e escopo ainda estão em aberto, é pensado
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | `1_SUYANA/`              | Materiais históricos da etapa de elaboração do projeto de pesquisa               |
 | `2_INTI/`                | Materiais da fase atual de pesquisa e da qualificação                             |
-| `2_INTI/chapters/chap1/` | Artigo relativo a H1 e bibliografia própria                                        |
+| `2_INTI/chapters/chap1/text/` | Artigo 1, bibliografia, tabelas, figuras e fluxograma |
+| `2_INTI/chapters/chap1/stats/` | Preparação dos dados, análise descritiva e modelos econométricos do Artigo 1 |
 | `2_INTI/chapters/chap2/` | Artigo relativo a H2 e bibliografia própria                                        |
 
 
-Cada capítulo tem um projeto LaTeX independente, com a mesma estrutura de arquivos e configuração ABNT.
-
-Na pasta do respectivo capítulo, compile com:
+Cada artigo tem um projeto LaTeX independente, com configuração ABNT. Para compilar, execute o comando na pasta que contém o respectivo `main.tex`, em `2_INTI/chapters/chap1/text/` para o Artigo 1 ou em `2_INTI/chapters/chap2/` para o Artigo 2.
 
 ```powershell
 latexmk -pdf -synctex=1 -interaction=nonstopmode -halt-on-error main.tex
@@ -90,7 +112,7 @@ latexmk -pdf -synctex=1 -interaction=nonstopmode -halt-on-error main.tex
 
 O histórico de evolução dos arquivos versionados pode ser consultado nos commits. O mecanismo de backup integral do projeto é o Restic, conforme definido no protocolo de pesquisa.
 
-As diretrizes para o uso de IA neste trabalho estão documentadas em [AGENTS.md](AGENTS.md), no [protocolo de pesquisa](2_INTI/RESEARCH_PROTOCOL.md) e no [guia de estilo](2_INTI/STYLE_GUIDE.md).
+As diretrizes para o uso de IA neste trabalho estão em [AGENTS.md](AGENTS.md). Na cópia local, o protocolo de pesquisa e os guias de estilo e de código ficam em `2_INTI/auxiliary/agents/`.
 
 <!-- ***
 SUYANA: Esperança

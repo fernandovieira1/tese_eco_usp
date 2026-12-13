@@ -1,0 +1,1334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="32.8.3" type="device" pages="6">
+  <diagram id="geral" name="01  Visão geral">
+    <mxGraphModel dx="1600" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#F8F9F6" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el1" value="CAPÍTULO 1     /     MATO GROSSO     /     2001–2024">
+          <mxGeometry x="56" y="15" width="493" height="37" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="nav-geral" value="01   Visão geral">
+          <mxGeometry x="557" y="14" width="165" height="39" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el3" value="">
+          <mxGeometry x="569" y="57" width="141" height="4" as="geometry" />
+        </mxCell>
+        <object id="nav-teoria" label="02   Literatura" link="data:page/id,teoria">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="722" y="14" width="157" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-dados" label="03   Dados" link="data:page/id,dados">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="879" y="14" width="121" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-mercado" label="04   H1a · Mercado" link="data:page/id,mercado">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1000" y="14" width="182" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-fiscal" label="05   H1b · Fiscalização" link="data:page/id,fiscal">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1182" y="14" width="207" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-sintese" label="06   Síntese" link="data:page/id,sintese">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1389" y="14" width="155" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el9" value="">
+          <mxGeometry x="56" y="61" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=45;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el10" value="Preços, fiscalização e conversão da vegetação nativa">
+          <mxGeometry x="54" y="73" width="1492" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=22;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el11" value="Como uma alta no preço da soja pode estar associada à abertura de pastagens?">
+          <mxGeometry x="56" y="136" width="1488" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el12" value="">
+          <mxGeometry x="56" y="1056" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el13" value="Fernando Souza de Vieira    ·    Economia Aplicada, FEARP/USP    ·    Capítulo 1, introdução e seções 1 a 5">
+          <mxGeometry x="56" y="1067" width="1300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el14" value="FIGURA     /     01   DE   06">
+          <mxGeometry x="1320" y="1067" width="224" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="motivo" value="">
+          <mxGeometry x="56" y="188" width="468" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="motivo" id="el16" value="MOTIVAÇÃO">
+          <mxGeometry x="24" y="15" width="420" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=26;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="motivo" id="el17" value="Converter ou conservar?">
+          <mxGeometry x="24" y="44" width="420" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="motivo" id="el18" value="A abertura gera renda privada imediata. Os&#10;benefícios de conservar a vegetação se&#10;distribuem no espaço e no tempo.">
+          <mxGeometry x="24" y="84" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="problema" value="">
+          <mxGeometry x="566" y="188" width="468" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="problema" id="el20" value="PROBLEMA">
+          <mxGeometry x="24" y="15" width="420" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=26;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="problema" id="el21" value="Onde a abertura cresce mais?">
+          <mxGeometry x="24" y="44" width="420" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="problema" id="el22" value="Quando o preço sobe, a abertura cresce mais&#10;nas terras mais aptas? A fiscalização reduz&#10;essa diferença?">
+          <mxGeometry x="24" y="84" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="objetivo" value="">
+          <mxGeometry x="1076" y="188" width="468" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="objetivo" id="el24" value="OBJETIVO">
+          <mxGeometry x="24" y="15" width="420" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=26;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="objetivo" id="el25" value="Distinguir o primeiro uso">
+          <mxGeometry x="24" y="44" width="420" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="objetivo" id="el26" value="Comparar a abertura para lavouras e&#10;pastagens conforme os preços, a aptidão da&#10;terra e a fiscalização.">
+          <mxGeometry x="24" y="84" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e-motivo-problema" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#506774;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="motivo" target="problema" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-problema-objetivo" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#506774;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="problema" target="objetivo" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="literatura" value="">
+          <mxGeometry x="56" y="389" width="1488" height="77" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="literatura" id="el28" value="LITERATURA">
+          <mxGeometry x="24" y="5" width="198" height="67" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#527183;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="literatura" id="el29" value="">
+          <mxGeometry x="233" y="16.94" width="1" height="43.120000000000005" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="literatura" id="el30" value="A abertura depende do retorno esperado por hectare, dos custos de implantação e do risco de sanção. Uma alta no&#10;preço dos grãos também pode valorizar terras ainda destinadas à pastagem.">
+          <mxGeometry x="259" y="8" width="1207" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="e-objetivo-literatura" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#506774;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.842741935483871;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="objetivo" target="literatura" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="h1a" value="">
+          <mxGeometry x="56" y="493" width="722" height="141" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="h1a" id="el32" value="HIPÓTESE H1a / MERCADO E APTIDÃO">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="h1a" id="el33" value="A aptidão amplia a resposta ao preço">
+          <mxGeometry x="24" y="44" width="674" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="h1a" id="el34" value="Dada a mesma alta de preço, a receita potencial por hectare cresce mais&#10;onde a terra é mais apta ao cultivo do grão.">
+          <mxGeometry x="24" y="82" width="674" height="46" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="h1b" value="">
+          <mxGeometry x="822" y="493" width="722" height="141" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="h1b" id="el36" value="HIPÓTESE H1b / FISCALIZAÇÃO AMBIENTAL">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="h1b" id="el37" value="A fiscalização atenua esse diferencial">
+          <mxGeometry x="24" y="44" width="674" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="h1b" id="el38" value="Se o custo esperado da infração aumenta, a diferença de resposta entre&#10;terras mais e menos aptas pode diminuir.">
+          <mxGeometry x="24" y="82" width="674" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="e-literatura-h1a" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.24260752688172044;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="literatura" target="h1a" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-literatura-h1b" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.7573924731182796;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="literatura" target="h1b" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E8F1F9;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="painel" value="">
+          <mxGeometry x="56" y="661" width="1488" height="80" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="painel" id="el40" value="DADOS E MÉTODO">
+          <mxGeometry x="24" y="5" width="198" height="70" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#A8C5DF;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="painel" id="el41" value="">
+          <mxGeometry x="233" y="17.6" width="1" height="44.800000000000004" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="painel" id="el42" value="O painel reúne 2.767 pares município–ano em 134 municípios. O recorte fiscal mantém 1.125 pares. As regressões&#10;incluem efeitos fixos de município e de bioma por ano.">
+          <mxGeometry x="259" y="8" width="1207" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e-h1a-painel" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.24260752688172044;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="h1a" target="painel" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-h1b-painel" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.7573924731182796;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="h1b" target="painel" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="mercado" value="">
+          <mxGeometry x="56" y="770" width="722" height="145" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mercado" id="el44" value="PREÇO × APTIDÃO / RESPALDO PARCIAL">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mercado" id="el45" value="O diferencial agrícola recua após 2005">
+          <mxGeometry x="24" y="44" width="674" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mercado" id="el46" value="Em 2006–2024, o diferencial é próximo de zero nas lavouras e permanece&#10;positivo nas pastagens para soja e milho.">
+          <mxGeometry x="24" y="82" width="674" height="46" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="fiscal" value="">
+          <mxGeometry x="822" y="770" width="722" height="145" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fiscal" id="el48" value="PREÇO × APTIDÃO × FISCALIZAÇÃO / INCONCLUSIVO">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fiscal" id="el49" value="A atenuação permanece em aberto">
+          <mxGeometry x="24" y="44" width="674" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fiscal" id="el50" value="Os registros de autos e embargos podem refletir tanto dissuasão quanto&#10;fiscalização dirigida a áreas sob pressão de abertura.">
+          <mxGeometry x="24" y="82" width="674" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="e-painel-mercado" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.24260752688172044;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="painel" target="mercado" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-painel-fiscal" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.7573924731182796;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="painel" target="fiscal" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="resposta" value="">
+          <mxGeometry x="56" y="945" width="1488" height="87" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="resposta" id="el52" value="CONTRIBUIÇÃO">
+          <mxGeometry x="24" y="5" width="198" height="77" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#527183;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="resposta" id="el53" value="">
+          <mxGeometry x="233" y="19.14" width="1" height="48.720000000000006" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="resposta" id="el54" value="O primeiro uso da terra pode responder aos preços de outra atividade. Acompanhar apenas a lavoura direta deixa&#10;de fora a maior parte da conversão observada.">
+          <mxGeometry x="259" y="8" width="1207" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="e-mercado-resposta" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.24260752688172044;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="mercado" target="resposta" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-fiscal-resposta" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.7573924731182796;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="fiscal" target="resposta" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="teoria" name="02  Literatura">
+    <mxGraphModel dx="1600" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#F8F9F6" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el55" value="CAPÍTULO 1     /     MATO GROSSO     /     2001–2024">
+          <mxGeometry x="56" y="15" width="493" height="37" as="geometry" />
+        </mxCell>
+        <object id="nav-geral" label="01   Visão geral" link="data:page/id,geral">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="557" y="14" width="165" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="nav-teoria" value="02   Literatura">
+          <mxGeometry x="722" y="14" width="157" height="39" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el58" value="">
+          <mxGeometry x="734" y="57" width="133" height="4" as="geometry" />
+        </mxCell>
+        <object id="nav-dados" label="03   Dados" link="data:page/id,dados">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="879" y="14" width="121" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-mercado" label="04   H1a · Mercado" link="data:page/id,mercado">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1000" y="14" width="182" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-fiscal" label="05   H1b · Fiscalização" link="data:page/id,fiscal">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1182" y="14" width="207" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-sintese" label="06   Síntese" link="data:page/id,sintese">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1389" y="14" width="155" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el63" value="">
+          <mxGeometry x="56" y="61" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=45;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el64" value="Por que o mesmo preço pode levar a decisões distintas?">
+          <mxGeometry x="54" y="73" width="1492" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=22;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el65" value="O produtor compara a renda esperada da abertura com o valor de conservar a parcela. Três questões orientam essa comparação.">
+          <mxGeometry x="56" y="136" width="1488" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el66" value="">
+          <mxGeometry x="56" y="1056" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el67" value="Capítulo 1    ·    Introdução e seções 1.1 a 1.4   ·   Modelo de uso da terra e preço de reserva, equações 1 e 2">
+          <mxGeometry x="56" y="1067" width="1300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el68" value="FIGURA     /     02   DE   06">
+          <mxGeometry x="1320" y="1067" width="224" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="renda" value="">
+          <mxGeometry x="56" y="190" width="472" height="214" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="renda" id="el70" value="RENDA DA TERRA">
+          <mxGeometry x="24" y="15" width="424" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="renda" id="el71" value="Retorno por hectare">
+          <mxGeometry x="24" y="44" width="424" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="renda" id="el72" value="Angelsen (2010) relaciona a abertura à renda&#10;dos usos alternativos. Berman et al. (2023)&#10;associaram preços agrícolas ponderados pela&#10;aptidão à perda de cobertura arbórea nos&#10;trópicos.">
+          <mxGeometry x="24" y="83" width="424" height="114" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="destino" value="">
+          <mxGeometry x="564" y="190" width="472" height="214" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="destino" id="el74" value="USOS ALTERNATIVOS">
+          <mxGeometry x="24" y="15" width="424" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="destino" id="el75" value="Expansão em áreas já abertas">
+          <mxGeometry x="24" y="44" width="424" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="destino" id="el76" value="Macedo et al. (2012) documentaram o avanço&#10;da soja sobre pastagens. No Tapajós, Bragança&#10;(2018) associou a valorização relativa das&#10;lavouras à substituição de pastos e a menos&#10;desmatamento local.">
+          <mxGeometry x="24" y="83" width="424" height="114" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="sancao" value="">
+          <mxGeometry x="1072" y="190" width="472" height="214" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="sancao" id="el78" value="INSTITUIÇÕES">
+          <mxGeometry x="24" y="15" width="424" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="sancao" id="el79" value="Custo esperado da infração">
+          <mxGeometry x="24" y="44" width="424" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="sancao" id="el80" value="Shimshack (2014) relaciona a dissuasão à&#10;probabilidade e à severidade da punição. Na&#10;Amazônia, Assunção, Gandour e Rocha (2023)&#10;estimaram queda do desmatamento com&#10;fiscalização orientada por satélite.">
+          <mxGeometry x="24" y="83" width="424" height="114" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="lacuna1" value="">
+          <mxGeometry x="56" y="433" width="472" height="132" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lacuna1" id="el82" value="LACUNA / COBERTURA">
+          <mxGeometry x="24" y="15" width="424" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lacuna1" id="el83" value="A perda de árvores revela pouco sobre&#10;savanas e campos. Que uso sucede à retirada&#10;da vegetação nativa?">
+          <mxGeometry x="24" y="44" width="424" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E8F1F9;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="lacuna2" value="">
+          <mxGeometry x="564" y="433" width="472" height="132" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lacuna2" id="el85" value="LACUNA / TRAJETÓRIA">
+          <mxGeometry x="24" y="15" width="424" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lacuna2" id="el86" value="Quanto da pressão dos preços se manifesta&#10;na abertura direta para lavouras ou para&#10;pastagens?">
+          <mxGeometry x="24" y="44" width="424" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="lacuna3" value="">
+          <mxGeometry x="1072" y="433" width="472" height="132" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lacuna3" id="el88" value="LACUNA / TERRITÓRIO">
+          <mxGeometry x="24" y="15" width="424" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lacuna3" id="el89" value="O diferencial por aptidão varia entre biomas&#10;contíguos e com a atuação registrada do&#10;IBAMA?">
+          <mxGeometry x="24" y="44" width="424" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e-renda-lacuna1" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="renda" target="lacuna1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-destino-lacuna2" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="destino" target="lacuna2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-sancao-lacuna3" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="sancao" target="lacuna3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="decisao" value="">
+          <mxGeometry x="56" y="605" width="1488" height="127" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="decisao" id="el91" value="DECISÃO NA PARCELA / A ABERTURA TORNA-SE ATRATIVA QUANDO O SALDO ESPERADO É POSITIVO">
+          <mxGeometry x="24" y="15" width="1440" height="26" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=27;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="decisao" id="el92" value="Saldo esperado = preço × rendimento potencial − custos − sanção esperada − valor de conservar">
+          <mxGeometry x="24" y="44" width="1440" height="42" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#DFE9EF;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="decisao" id="el93" value="Os custos incluem abertura, implantação, produção e transporte. A sanção esperada combina a probabilidade percebida de punição e a penalidade.">
+          <mxGeometry x="24" y="87" width="1440" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="e-lacuna1-decisao" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.1586021505376344;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="lacuna1" target="decisao" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-lacuna2-decisao" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="lacuna2" target="decisao" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-lacuna3-decisao" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.8413978494623656;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="lacuna3" target="decisao" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="ganho" value="">
+          <mxGeometry x="56" y="771" width="722" height="135" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="ganho" id="el95" value="H1a / MAIOR RECEITA POTENCIAL">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=21;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="ganho" id="el96" value="Uma alta de preço rende mais por hectare onde a terra é mais apta. A&#10;resposta municipal depende de ainda haver áreas nativas próximas do&#10;limiar de abertura.">
+          <mxGeometry x="24" y="44" width="674" height="76" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="freio" value="">
+          <mxGeometry x="822" y="771" width="722" height="135" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="freio" id="el98" value="H1b / MAIOR CUSTO ESPERADO">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=21;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="freio" id="el99" value="O risco de sanção eleva o preço necessário para justificar a abertura&#10;irregular. Testa-se se esse custo reduz a diferença de resposta entre&#10;municípios de aptidões distintas.">
+          <mxGeometry x="24" y="44" width="674" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e-decisao-ganho" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.24260752688172044;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="decisao" target="ganho" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-decisao-freio" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.7573924731182796;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="decisao" target="freio" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E8F1F9;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="hipotese" value="">
+          <mxGeometry x="56" y="945" width="1488" height="87" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="hipotese" id="el101" value="HIPÓTESE GERAL H1">
+          <mxGeometry x="24" y="5" width="236" height="77" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#A8C5DF;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="hipotese" id="el102" value="">
+          <mxGeometry x="271" y="19.14" width="1" height="48.720000000000006" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="hipotese" id="el103" value="A alta no preço de cada produto estimula a conversão para o uso correspondente. A aptidão local amplia essa&#10;resposta e a fiscalização ambiental a atenua.">
+          <mxGeometry x="297" y="8" width="1169" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="e-ganho-hipotese" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.24260752688172044;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="ganho" target="hipotese" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-freio-hipotese" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.7573924731182796;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="freio" target="hipotese" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="dados" name="03  Dados">
+    <mxGraphModel dx="1600" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#F8F9F6" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el104" value="CAPÍTULO 1     /     MATO GROSSO     /     2001–2024">
+          <mxGeometry x="56" y="15" width="493" height="37" as="geometry" />
+        </mxCell>
+        <object id="nav-geral" label="01   Visão geral" link="data:page/id,geral">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="557" y="14" width="165" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-teoria" label="02   Literatura" link="data:page/id,teoria">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="722" y="14" width="157" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="nav-dados" value="03   Dados">
+          <mxGeometry x="879" y="14" width="121" height="39" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el108" value="">
+          <mxGeometry x="891" y="57" width="97" height="4" as="geometry" />
+        </mxCell>
+        <object id="nav-mercado" label="04   H1a · Mercado" link="data:page/id,mercado">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1000" y="14" width="182" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-fiscal" label="05   H1b · Fiscalização" link="data:page/id,fiscal">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1182" y="14" width="207" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-sintese" label="06   Síntese" link="data:page/id,sintese">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1389" y="14" width="155" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el112" value="">
+          <mxGeometry x="56" y="61" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=45;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el113" value="Da cobertura da terra ao painel municipal">
+          <mxGeometry x="54" y="73" width="1492" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=22;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el114" value="A cada ano, mede-se que parcela da vegetação nativa existente no ano anterior passou diretamente a lavoura ou pastagem.">
+          <mxGeometry x="56" y="136" width="1488" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el115" value="">
+          <mxGeometry x="56" y="1056" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el116" value="Capítulo 1    ·    Seções 2 e 3.2, equação 3 e Tabela 1   ·   Participações calculadas com as áreas do Gráfico 1 (MapBiomas 10.1 e IBGE)">
+          <mxGeometry x="56" y="1067" width="1300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el117" value="FIGURA     /     03   DE   06">
+          <mxGeometry x="1320" y="1067" width="224" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="mapa" value="">
+          <mxGeometry x="56" y="192" width="736" height="184" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mapa" id="el119" value="MAPBIOMAS 10.1 / TRANSIÇÃO ENTRE DOIS ANOS">
+          <mxGeometry x="24" y="14" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mapa" id="el120" value="Florestas, savanas e campos em t − 1">
+          <mxGeometry x="24" y="49" width="685" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mapa" id="el121" value="Em t, as lavouras temporárias e perenes formam um destino e a pastagem,&#10;outro. Conta-se o primeiro uso observado. A troca de uma pastagem antiga&#10;por lavoura fica fora da medida.">
+          <mxGeometry x="24" y="89" width="685" height="78" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E8F1F9;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="taxa" value="">
+          <mxGeometry x="56" y="414" width="736" height="149" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="taxa" id="el123" value="TAXA ANUAL DE CONVERSÃO BRUTA POR DESTINO">
+          <mxGeometry x="24" y="15" width="688" height="25" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=23;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="taxa" id="el124" value="Y (%) = 100 ×">
+          <mxGeometry x="24" y="50" width="156" height="81" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="taxa" id="el125" value="área nativa convertida ao destino no ano t">
+          <mxGeometry x="185" y="44" width="520" height="40" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#A8C5DF;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="taxa" id="el126" value="">
+          <mxGeometry x="184" y="86" width="522" height="2" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="taxa" id="el127" value="área nativa observada no ano t − 1">
+          <mxGeometry x="185" y="90" width="520" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e-mapa-taxa" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="mapa" target="taxa" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="atributos" value="">
+          <mxGeometry x="56" y="601" width="736" height="284" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el129" value="VARIÁVEIS ASSOCIADAS A CADA PAR MUNICÍPIO–ANO">
+          <mxGeometry x="24" y="14" width="688" height="25" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el130" value="Preços">
+          <mxGeometry x="24" y="47" width="143" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el131" value="Banco Mundial, Pink Sheet. Soja, milho e carne em dólares de&#10;2024 pelo CPI-U, com defasagem de um ano.">
+          <mxGeometry x="175" y="47" width="542" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="atributos" id="el132" value="">
+          <mxGeometry x="24" y="102" width="688" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el133" value="Aptidão">
+          <mxGeometry x="24" y="105" width="143" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el134" value="GAEZ v4, FAO/IIASA. Rendimento potencial em sequeiro, com&#10;alto nível de insumos e clima de 1961–1990.">
+          <mxGeometry x="175" y="105" width="542" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="atributos" id="el135" value="">
+          <mxGeometry x="24" y="160" width="688" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el136" value="Fiscalização">
+          <mxGeometry x="24" y="163" width="143" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el137" value="IBAMA. Autos de Flora, número de novos embargos e área&#10;declarada nos termos, todos do ano anterior.">
+          <mxGeometry x="175" y="163" width="542" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="atributos" id="el138" value="">
+          <mxGeometry x="24" y="218" width="688" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el139" value="Chuva">
+          <mxGeometry x="24" y="221" width="143" height="51" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="atributos" id="el140" value="CHIRPS v2. Desvio da chuva anual em relação à média de&#10;1981–2000, em unidades de 100 mm.">
+          <mxGeometry x="175" y="221" width="542" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="e-taxa-atributos" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="taxa" target="atributos" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="grade" value="">
+          <mxGeometry x="850" y="192" width="694" height="115" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=38;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grade" id="el142" value="3.384">
+          <mxGeometry x="20" y="5" width="150" height="105" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grade" id="el143" value="">
+          <mxGeometry x="181" y="18" width="1" height="79" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grade" id="el144" value="Pares possíveis na malha do IBGE">
+          <mxGeometry x="203" y="15" width="473" height="28" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grade" id="el145" value="141 municípios × 24 anos. Predominam a Amazônia&#10;em 76, o Cerrado em 61 e o Pantanal em 4.">
+          <mxGeometry x="203" y="47" width="473" height="59" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="validos" value="">
+          <mxGeometry x="850" y="346" width="694" height="115" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=38;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="validos" id="el147" value="2.772">
+          <mxGeometry x="20" y="5" width="150" height="105" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="validos" id="el148" value="">
+          <mxGeometry x="181" y="18" width="1" height="79" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="validos" id="el149" value="Taxas observadas nos dois destinos">
+          <mxGeometry x="203" y="15" width="473" height="28" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="validos" id="el150" value="Excluem-se 612 pares sem observação válida para&#10;um ou ambos os destinos.">
+          <mxGeometry x="203" y="47" width="473" height="59" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="ampla" value="">
+          <mxGeometry x="850" y="500" width="694" height="166" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=38;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="ampla" id="el152" value="2.767">
+          <mxGeometry x="20" y="5" width="150" height="156" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#8AC6B5;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="ampla" id="el153" value="">
+          <mxGeometry x="181" y="18" width="1" height="130" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="ampla" id="el154" value="Painel amplo / 134 municípios">
+          <mxGeometry x="203" y="15" width="473" height="28" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="ampla" id="el155" value="Saem 5 pares isolados nos grupos de efeitos fixos. As&#10;médias anuais das taxas municipais são 0,1124%&#10;para lavouras e 1,1921% para pastagens. Usam-se os&#10;dois destinos em H1a e nos testes com embargos.">
+          <mxGeometry x="203" y="47" width="473" height="110" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="fiscal" value="">
+          <mxGeometry x="850" y="705" width="694" height="180" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=38;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fiscal" id="el157" value="1.125">
+          <mxGeometry x="20" y="5" width="150" height="170" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#E4AD8F;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="fiscal" id="el158" value="">
+          <mxGeometry x="181" y="18" width="1" height="144" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fiscal" id="el159" value="Amostra fiscal / 123 municípios">
+          <mxGeometry x="203" y="15" width="473" height="28" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fiscal" id="el160" value="Dos 2.772 pares, 1.140 têm registros elegíveis para&#10;autos de Flora no ano anterior. Excluem-se 15 pares&#10;isolados nesse recorte. Restam 237 zeros com tema&#10;conhecido e 888 contagens positivas, de 2002 a 2024.">
+          <mxGeometry x="203" y="47" width="473" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="e-mapa-grade" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=1;exitY=0.3125;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="mapa" target="grade" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-grade-validos" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#506774;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="grade" target="validos" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-validos-ampla" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="validos" target="ampla" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-validos-fiscal" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="validos" target="fiscal" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="821" y="403.5" />
+              <mxPoint x="821" y="795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="fato" value="">
+          <mxGeometry x="56" y="924" width="1488" height="108" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=36;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fato" id="el162" value="Pastagem">
+          <mxGeometry x="25" y="10" width="265" height="86" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#527183;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="fato" id="el163" value="">
+          <mxGeometry x="307" y="19" width="1" height="70" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="fato" id="el164" value="Da área nativa convertida para os dois destinos, a pastagem concentrou 91,2% nos 95 municípios com série&#10;contínua e 91,6% na amostra cuja cobertura varia a cada ano.">
+          <mxGeometry x="333" y="12" width="1128" height="83" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mercado" name="04  H1a · Mercado">
+    <mxGraphModel dx="1600" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#F8F9F6" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el165" value="CAPÍTULO 1     /     MATO GROSSO     /     2001–2024">
+          <mxGeometry x="56" y="15" width="493" height="37" as="geometry" />
+        </mxCell>
+        <object id="nav-geral" label="01   Visão geral" link="data:page/id,geral">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="557" y="14" width="165" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-teoria" label="02   Literatura" link="data:page/id,teoria">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="722" y="14" width="157" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-dados" label="03   Dados" link="data:page/id,dados">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="879" y="14" width="121" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="nav-mercado" value="04   H1a · Mercado">
+          <mxGeometry x="1000" y="14" width="182" height="39" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el170" value="">
+          <mxGeometry x="1012" y="57" width="158" height="4" as="geometry" />
+        </mxCell>
+        <object id="nav-fiscal" label="05   H1b · Fiscalização" link="data:page/id,fiscal">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1182" y="14" width="207" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-sintese" label="06   Síntese" link="data:page/id,sintese">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1389" y="14" width="155" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el173" value="">
+          <mxGeometry x="56" y="61" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=45;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el174" value="H1a   /   Onde a abertura acompanha mais os preços?">
+          <mxGeometry x="54" y="73" width="1492" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=22;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el175" value="Compara-se a resposta de dois municípios do mesmo bioma predominante, com um desvio-padrão de diferença na aptidão para o grão.">
+          <mxGeometry x="56" y="136" width="1488" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el176" value="">
+          <mxGeometry x="56" y="1056" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el177" value="Capítulo 1    ·    Equação 4, Gráfico 4 e Tabelas 1 a 3, A15 e A17   ·   Modelos separados para soja (M1) e milho (M2)">
+          <mxGeometry x="56" y="1067" width="1300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el178" value="FIGURA     /     04   DE   06">
+          <mxGeometry x="1320" y="1067" width="224" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="preco" value="">
+          <mxGeometry x="56" y="190" width="465" height="188" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="preco" id="el180" value="01 / EXPOSIÇÃO">
+          <mxGeometry x="24" y="15" width="417" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="preco" id="el181" value="Log-preço real × aptidão">
+          <mxGeometry x="24" y="44" width="417" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="preco" id="el182" value="Combina-se o logaritmo centrado da cotação do&#10;ano anterior com a aptidão padronizada do grão&#10;(Z). Um desvio-padrão equivale a 379,58 kg/ha&#10;na soja e 778,52 kg/ha no milho.">
+          <mxGeometry x="24" y="82" width="417" height="92" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="efeitos" value="">
+          <mxGeometry x="565" y="190" width="470" height="188" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="efeitos" id="el184" value="02 / MÍNIMOS QUADRADOS ORDINÁRIOS">
+          <mxGeometry x="24" y="15" width="422" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="efeitos" id="el185" value="Efeitos fixos e controles">
+          <mxGeometry x="24" y="44" width="422" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="efeitos" id="el186" value="Controlam-se fatores municipais fixos e choques&#10;anuais comuns a cada bioma, inclusive o preço.&#10;Somam-se tendência por aptidão e anomalia de&#10;chuva.">
+          <mxGeometry x="24" y="82" width="422" height="92" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="beta" value="">
+          <mxGeometry x="1079" y="190" width="465" height="188" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="beta" id="el188" value="03 / TESTE DE MERCADO">
+          <mxGeometry x="24" y="15" width="417" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="beta" id="el189" value="Para lavouras, espera-se β &gt; 0">
+          <mxGeometry x="24" y="44" width="417" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="beta" id="el190" value="β mede quanto a inclinação da taxa em relação&#10;ao log-preço varia por desvio-padrão de&#10;aptidão. Para uma alta de 10%, o diferencial em&#10;hectares é 100 × β × ln(1,10).">
+          <mxGeometry x="24" y="82" width="417" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e-preco-efeitos" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="preco" target="efeitos" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-efeitos-beta" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="efeitos" target="beta" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="grafico" value="">
+          <mxGeometry x="56" y="409" width="1488" height="324" as="geometry" />
+        </mxCell>
+        <mxCell id="e-beta-grafico" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.84375;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="beta" target="grafico" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=27;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el192" value="Alta de 10% no preço do ano anterior">
+          <mxGeometry x="26" y="14" width="930" height="36" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el193" value="Diferença estimada em hectares por 10 mil ha de vegetação nativa inicial, 2001–2024">
+          <mxGeometry x="26" y="55" width="935" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el194" value="">
+          <mxGeometry x="995" y="22" width="1" height="280" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el195" value="COMO LER OS INTERVALOS">
+          <mxGeometry x="1021" y="18" width="440" height="27" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el196" value="Cada ponto representa a diferença estimada de&#10;abertura no município mais apto. As barras&#10;mostram intervalos de 95% com agrupamento&#10;por município e ano.">
+          <mxGeometry x="1021" y="56" width="440" height="105" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el197" value="">
+          <mxGeometry x="1021" y="174" width="440" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el198" value="Os intervalos agrícolas incluem zero. No teste&#10;direto entre destinos, os valores p sob o mesmo&#10;agrupamento são 0,1231 para soja e 0,0513&#10;para milho.">
+          <mxGeometry x="1021" y="184" width="440" height="121" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#84979C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el199" value="">
+          <mxGeometry x="327" y="97" width="2" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el200" value="0">
+          <mxGeometry x="307" y="277" width="42" height="29" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#DFE7E7;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el201" value="">
+          <mxGeometry x="465" y="97" width="1" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el202" value="2">
+          <mxGeometry x="445" y="277" width="42" height="29" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#DFE7E7;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el203" value="">
+          <mxGeometry x="603" y="97" width="1" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el204" value="4">
+          <mxGeometry x="583" y="277" width="42" height="29" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#DFE7E7;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el205" value="">
+          <mxGeometry x="741" y="97" width="1" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el206" value="6">
+          <mxGeometry x="721" y="277" width="42" height="29" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#DFE7E7;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el207" value="">
+          <mxGeometry x="879" y="97" width="1" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el208" value="8">
+          <mxGeometry x="859" y="277" width="42" height="29" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el209" value="Soja">
+          <mxGeometry x="26" y="102" width="85" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el210" value="Lavouras">
+          <mxGeometry x="113" y="102" width="140" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el211" value="">
+          <mxGeometry x="318.71" y="116.5" width="130.17000000000002" height="3" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el212" value="">
+          <mxGeometry x="317.71" y="111" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el213" value="">
+          <mxGeometry x="447.88" y="111" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el214" value="">
+          <mxGeometry x="376.79" y="111" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el215" value="+0,81">
+          <mxGeometry x="893" y="101" width="76" height="34" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el216" value="Milho">
+          <mxGeometry x="26" y="146" width="85" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el217" value="Lavouras">
+          <mxGeometry x="113" y="146" width="140" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el218" value="">
+          <mxGeometry x="324.51" y="160.5" width="75.21000000000004" height="3" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el219" value="">
+          <mxGeometry x="323.51" y="155" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el220" value="">
+          <mxGeometry x="398.72" y="155" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#006A5C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el221" value="">
+          <mxGeometry x="355.12" y="155" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el222" value="+0,49">
+          <mxGeometry x="893" y="145" width="76" height="34" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el223" value="Soja">
+          <mxGeometry x="26" y="190" width="85" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el224" value="Pastagens">
+          <mxGeometry x="113" y="190" width="140" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el225" value="">
+          <mxGeometry x="356.64" y="204.5" width="364.36" height="3" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el226" value="">
+          <mxGeometry x="355.64" y="199" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el227" value="">
+          <mxGeometry x="720.0" y="199" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el228" value="">
+          <mxGeometry x="531.82" y="199" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el229" value="+3,06">
+          <mxGeometry x="893" y="189" width="76" height="34" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el230" value="Milho">
+          <mxGeometry x="26" y="234" width="85" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=20;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el231" value="Pastagens">
+          <mxGeometry x="113" y="234" width="140" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el232" value="">
+          <mxGeometry x="367.31" y="248.5" width="526.3499999999999" height="3" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el233" value="">
+          <mxGeometry x="366.31" y="243" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el234" value="">
+          <mxGeometry x="892.66" y="243" width="2" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#245D8C;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="grafico" id="el235" value="">
+          <mxGeometry x="623.48" y="243" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="grafico" id="el236" value="+4,38">
+          <mxGeometry x="893" y="233" width="76" height="34" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="lavouras" value="">
+          <mxGeometry x="56" y="775" width="722" height="141" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lavouras" id="el238" value="LAVOURAS / RESPALDO PARCIAL A H1a">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=21;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="lavouras" id="el239" value="A abertura agrícola acompanha mais os preços onde há maior aptidão.&#10;Com erros agrupados por município e ajuste de Holm, os valores p são&#10;0,0767 para soja e 0,0248 para milho.">
+          <mxGeometry x="24" y="44" width="674" height="76" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E8F1F9;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="pastos" value="">
+          <mxGeometry x="822" y="775" width="722" height="141" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="pastos" id="el241" value="PASTAGENS / EXPOSIÇÃO A OUTRA ATIVIDADE">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=21;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="pastos" id="el242" value="Os diferenciais positivos referem-se aos mercados de grãos. Para&#10;testar o preço próprio da carne bovina seria necessária uma medida&#10;comparável de aptidão pecuária.">
+          <mxGeometry x="24" y="44" width="674" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e-grafico-lavouras" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.24260752688172044;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="grafico" target="lavouras" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-grafico-pastos" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.7573924731182796;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="grafico" target="pastos" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="m3" value="">
+          <mxGeometry x="56" y="957" width="1488" height="76" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="m3" id="el244" value="M3 / DOIS GRÃOS">
+          <mxGeometry x="24" y="5" width="220" height="66" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#527183;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="m3" id="el245" value="">
+          <mxGeometry x="255" y="16.72" width="1" height="42.56" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=21;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="m3" id="el246" value="Os preços de soja e milho variam juntos (correlação de 0,948). Incluí-los na mesma regressão limita a precisão com&#10;que se distingue a contribuição de cada mercado.">
+          <mxGeometry x="281" y="8" width="1185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e-lavouras-m3" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.24260752688172044;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="lavouras" target="m3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pastos-m3" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.7573924731182796;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="pastos" target="m3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fiscal" name="05  H1b · Fiscalização">
+    <mxGraphModel dx="1600" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#F8F9F6" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el247" value="CAPÍTULO 1     /     MATO GROSSO     /     2001–2024">
+          <mxGeometry x="56" y="15" width="493" height="37" as="geometry" />
+        </mxCell>
+        <object id="nav-geral" label="01   Visão geral" link="data:page/id,geral">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="557" y="14" width="165" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-teoria" label="02   Literatura" link="data:page/id,teoria">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="722" y="14" width="157" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-dados" label="03   Dados" link="data:page/id,dados">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="879" y="14" width="121" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-mercado" label="04   H1a · Mercado" link="data:page/id,mercado">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1000" y="14" width="182" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="nav-fiscal" value="05   H1b · Fiscalização">
+          <mxGeometry x="1182" y="14" width="207" height="39" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#A94320;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el253" value="">
+          <mxGeometry x="1194" y="57" width="183" height="4" as="geometry" />
+        </mxCell>
+        <object id="nav-sintese" label="06   Síntese" link="data:page/id,sintese">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1389" y="14" width="155" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el255" value="">
+          <mxGeometry x="56" y="61" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=45;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el256" value="H1b   /   A fiscalização atenua a resposta aos preços?">
+          <mxGeometry x="54" y="73" width="1492" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=22;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el257" value="A hipótese institucional prevê que o diferencial de resposta aos preços diminua onde a atuação registrada do IBAMA é mais intensa.">
+          <mxGeometry x="56" y="136" width="1488" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el258" value="">
+          <mxGeometry x="56" y="1056" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el259" value="Capítulo 1    ·    Equação 5, Gráfico 5 e Tabelas 4 a 6, A16 e A23   ·   Os testes com autos de Flora usam o recorte fiscal">
+          <mxGeometry x="56" y="1067" width="1300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el260" value="FIGURA     /     05   DE   06">
+          <mxGeometry x="1320" y="1067" width="224" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="recorte" value="">
+          <mxGeometry x="56" y="190" width="466" height="184" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="recorte" id="el262" value="01 / COMPOSIÇÃO DA AMOSTRA">
+          <mxGeometry x="24" y="15" width="418" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=23;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="recorte" id="el263" value="Reestimar H1a no recorte fiscal">
+          <mxGeometry x="24" y="44" width="418" height="29" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="recorte" id="el264" value="Ao passar de 2.767 para 1.125 pares, antes de&#10;incluir os autos, o coeficiente agrícola cai de&#10;0,0848 para 0,0230 na soja e de 0,0519 para&#10;0,0126 no milho.">
+          <mxGeometry x="24" y="81" width="418" height="92" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="medida" value="">
+          <mxGeometry x="566" y="190" width="468" height="184" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="medida" id="el266" value="02 / REGISTROS DO ANO ANTERIOR">
+          <mxGeometry x="24" y="15" width="420" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="medida" id="el267" value="Comparar três medidas">
+          <mxGeometry x="24" y="44" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="medida" id="el268" value="Cada regressão usa ln(1 + x) para uma medida.&#10;Os autos de Flora exigem o recorte fiscal. O&#10;número de novos embargos e a área declarada&#10;permitem usar as duas amostras.">
+          <mxGeometry x="24" y="82" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="modelo" value="">
+          <mxGeometry x="1078" y="190" width="466" height="184" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="modelo" id="el270" value="03 / MODELO COMPLETO">
+          <mxGeometry x="24" y="15" width="418" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="modelo" id="el271" value="Preservar os controles de H1a">
+          <mxGeometry x="24" y="44" width="418" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="modelo" id="el272" value="Incluem-se a fiscalização, suas interações com&#10;log-preço e aptidão e a interação tripla. A&#10;comparação entre especificações mantém os&#10;mesmos pares em cada recorte.">
+          <mxGeometry x="24" y="82" width="418" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e-recorte-medida" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="recorte" target="medida" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-medida-modelo" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="medida" target="modelo" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="delta" value="">
+          <mxGeometry x="56" y="411" width="1488" height="95" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="delta" id="el274" value="TESTE PRINCIPAL δ &lt; 0">
+          <mxGeometry x="24" y="5" width="238" height="85" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#527183;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="delta" id="el275" value="">
+          <mxGeometry x="273" y="20.9" width="1" height="53.2" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="delta" id="el276" value="O diferencial por aptidão passa a ser β + δ × fiscalização. A interação tripla mede quanto esse diferencial varia&#10;quando aumenta a fiscalização registrada.">
+          <mxGeometry x="299" y="8" width="1167" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="e-modelo-delta" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.8434139784946236;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="modelo" target="delta" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="autos" value="">
+          <mxGeometry x="56" y="543" width="722" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="autos" id="el278" value="AUTOS DE FLORA / 1.125 PARES">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="autos" id="el279" value="Quatro estimativas negativas e imprecisas">
+          <mxGeometry x="24" y="44" width="674" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="autos" id="el280" value="Nas duas culturas e nos dois destinos, os intervalos de 95% incluem zero&#10;com agrupamento municipal ou duplo. Apenas 38 pares do recorte fiscal&#10;são de 2002 a 2005.">
+          <mxGeometry x="24" y="83" width="674" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="embargos" value="">
+          <mxGeometry x="822" y="543" width="722" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="embargos" id="el282" value="NOVOS EMBARGOS / DUAS AMOSTRAS">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="embargos" id="el283" value="O sinal muda com a amostra">
+          <mxGeometry x="24" y="44" width="674" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="embargos" id="el284" value="Na abertura agrícola associada à soja, o coeficiente da interação tripla com&#10;o número de embargos passa de −0,0314 no painel amplo a +0,0112 no&#10;recorte fiscal.">
+          <mxGeometry x="24" y="83" width="674" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e-delta-autos" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.24260752688172044;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="delta" target="autos" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-delta-embargos" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.7573924731182796;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="delta" target="embargos" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="holm" value="">
+          <mxGeometry x="56" y="752" width="1488" height="90" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="holm" id="el286" value="H1b / INCONCLUSIVA">
+          <mxGeometry x="24" y="5" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#E4AD8F;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="holm" id="el287" value="">
+          <mxGeometry x="275" y="19.8" width="1" height="50.400000000000006" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="holm" id="el288" value="Nos 20 testes da interação tripla, todos os valores p municipais ajustados por Holm são 1,0000. A evidência&#10;deixa em aberto se a fiscalização atenua o diferencial por aptidão.">
+          <mxGeometry x="301" y="8" width="1165" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e-autos-holm" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.24260752688172044;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="autos" target="holm" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-embargos-holm" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.7573924731182796;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="embargos" target="holm" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="phi" value="">
+          <mxGeometry x="56" y="881" width="1488" height="152" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el290" value="ANÁLISE COMPLEMENTAR / PREÇO × AUTOS NA APTIDÃO MÉDIA DOS 141 MUNICÍPIOS">
+          <mxGeometry x="24" y="12" width="900" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el291" value="Para uma alta de 10% no preço, passar de zero a um auto no ano anterior associa-se a menor&#10;resposta da abertura de pastagens, em hectares por 10 mil ha nativos iniciais. A comparação&#10;fica fora do ajuste de Holm.">
+          <mxGeometry x="24" y="48" width="842" height="83" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el292" value="SOJA">
+          <mxGeometry x="906" y="28" width="280" height="25" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=38;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el293" value="−2,32 ha">
+          <mxGeometry x="906" y="58" width="280" height="54" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el294" value="MILHO">
+          <mxGeometry x="1150" y="28" width="280" height="25" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=38;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el295" value="−1,85 ha">
+          <mxGeometry x="1150" y="58" width="280" height="54" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="phi" id="el296" value="">
+          <mxGeometry x="887" y="21" width="1" height="110" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=18;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="phi" id="el297" value="φ₂ mede a mudança na inclinação quando Z = 0.">
+          <mxGeometry x="899" y="114" width="563" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="e-holm-phi" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=1;" edge="1" source="holm" target="phi" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sintese" name="06  Síntese">
+    <mxGraphModel dx="1600" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#F8F9F6" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el298" value="CAPÍTULO 1     /     MATO GROSSO     /     2001–2024">
+          <mxGeometry x="56" y="15" width="493" height="37" as="geometry" />
+        </mxCell>
+        <object id="nav-geral" label="01   Visão geral" link="data:page/id,geral">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="557" y="14" width="165" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-teoria" label="02   Literatura" link="data:page/id,teoria">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="722" y="14" width="157" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-dados" label="03   Dados" link="data:page/id,dados">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="879" y="14" width="121" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-mercado" label="04   H1a · Mercado" link="data:page/id,mercado">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1000" y="14" width="182" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="nav-fiscal" label="05   H1b · Fiscalização" link="data:page/id,fiscal">
+          <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1">
+            <mxGeometry x="1182" y="14" width="207" height="39" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=17;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="nav-sintese" value="06   Síntese">
+          <mxGeometry x="1389" y="14" width="155" height="39" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el305" value="">
+          <mxGeometry x="1401" y="57" width="131" height="4" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el306" value="">
+          <mxGeometry x="56" y="61" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=45;fontStyle=1;fontFamily=Georgia;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el307" value="O que muda entre períodos e biomas?">
+          <mxGeometry x="54" y="73" width="1492" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=22;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el308" value="A comparação histórica situa os resultados no tempo. Os contrastes regionais, por si sós, não identificam efeitos causais das políticas.">
+          <mxGeometry x="56" y="136" width="1488" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CBD7D9;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="1" id="el309" value="">
+          <mxGeometry x="56" y="1056" width="1488" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#506774;fontSize=17;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el310" value="Capítulo 1    ·    Seções 4.3, 4.4 e 5, Gráfico 6 e Tabelas 7, A10, A12, A15 e A24   ·   Amazônia e Cerrado por bioma predominante">
+          <mxGeometry x="56" y="1067" width="1300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#142E40;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="1" id="el311" value="FIGURA     /     06   DE   06">
+          <mxGeometry x="1320" y="1067" width="224" height="33" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="inicio" value="">
+          <mxGeometry x="56" y="190" width="464" height="191" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="inicio" id="el313" value="2001–2005 / INÍCIO DA SÉRIE">
+          <mxGeometry x="24" y="15" width="416" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="inicio" id="el314" value="Pico da abertura direta">
+          <mxGeometry x="24" y="44" width="416" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="inicio" id="el315" value="As taxas de conversão atingem picos em&#10;2001–2004. Os maiores diferenciais agrícolas&#10;se concentram no primeiro período e dependem&#10;dos controles adotados.">
+          <mxGeometry x="24" y="83" width="416" height="92" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E8F1F9;strokeColor=#A8C5DF;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="moratoria" value="">
+          <mxGeometry x="568" y="190" width="464" height="191" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="moratoria" id="el317" value="2006–2011 / MORATÓRIA DA SOJA">
+          <mxGeometry x="24" y="15" width="416" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="moratoria" id="el318" value="Sinais opostos entre biomas">
+          <mxGeometry x="24" y="44" width="416" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="moratoria" id="el319" value="Tanto na soja quanto no milho, o diferencial&#10;agrícola estimado é negativo na Amazônia e&#10;positivo no Cerrado. A mudança em relação a&#10;2001–2005 é imprecisa.">
+          <mxGeometry x="24" y="83" width="416" height="92" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="codigo" value="">
+          <mxGeometry x="1080" y="190" width="464" height="191" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="codigo" id="el321" value="2012–2024 / CÓDIGO FLORESTAL">
+          <mxGeometry x="24" y="15" width="416" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#245D8C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="codigo" id="el322" value="Contrastes próximos de zero">
+          <mxGeometry x="24" y="44" width="416" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=19;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="codigo" id="el323" value="As diferenças agrícolas entre Amazônia e&#10;Cerrado ficam próximas de zero nos dois grãos.&#10;O Pantanal tem menor cobertura e entra no&#10;contraste por frações em 2001–2024.">
+          <mxGeometry x="24" y="83" width="416" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e-inicio-moratoria" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="inicio" target="moratoria" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-moratoria-codigo" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=0;" edge="1" source="moratoria" target="codigo" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#142E40;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="janela" value="">
+          <mxGeometry x="56" y="413" width="1488" height="188" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el325" value="2006–2024 / SEM OS CINCO PRIMEIROS ANOS">
+          <mxGeometry x="27" y="16" width="658" height="28" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=26;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el326" value="O que se observa em cada destino?">
+          <mxGeometry x="27" y="52" width="688" height="35" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#E0EBF1;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el327" value="Com 2.189 pares, reestima-se cada destino separadamente. Uma alta de&#10;10% no preço defasado e um desvio-padrão adicional de aptidão&#10;correspondem aos diferenciais ao lado.">
+          <mxGeometry x="27" y="94" width="690" height="79" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#547080;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="janela" id="el328" value="">
+          <mxGeometry x="743" y="22" width="1" height="144" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=19;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el329" value="Hectares por 10 mil ha de vegetação nativa inicial">
+          <mxGeometry x="776" y="12" width="679" height="32" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=19;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el330" value="Primeiro destino">
+          <mxGeometry x="785" y="50" width="260" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=19;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el331" value="Preço da soja">
+          <mxGeometry x="1044" y="50" width="188" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFD998;fontSize=19;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el332" value="Preço do milho">
+          <mxGeometry x="1250" y="50" width="188" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#486777;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="janela" id="el333" value="">
+          <mxGeometry x="782" y="91" width="666" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el334" value="Lavouras">
+          <mxGeometry x="785" y="91" width="260" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el335" value="−0,06">
+          <mxGeometry x="1044" y="91" width="188" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el336" value="−0,04">
+          <mxGeometry x="1250" y="91" width="188" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#486777;strokeColor=none;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;connectable=0;" vertex="1" parent="janela" id="el337" value="">
+          <mxGeometry x="782" y="132" width="666" height="1" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=22;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el338" value="Pastagens">
+          <mxGeometry x="785" y="132" width="260" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el339" value="+5,29">
+          <mxGeometry x="1044" y="132" width="188" height="41" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=24;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="janela" id="el340" value="+5,64">
+          <mxGeometry x="1250" y="132" width="188" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="e-moratoria-janela" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="moratoria" target="janela" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-codigo-janela" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#245D8C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.8440860215053764;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="codigo" target="janela" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="sensibilidade" value="">
+          <mxGeometry x="56" y="642" width="722" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="sensibilidade" id="el342" value="ROBUSTEZ / COBERTURA E APTIDÃO">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="sensibilidade" id="el343" value="Os preços dos grãos e a pastagem">
+          <mxGeometry x="24" y="44" width="674" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="sensibilidade" id="el344" value="A associação resiste ao recorte de 94 municípios com painel balanceado e&#10;ao limite do percentil 99 para os extremos. Na lavoura, o resultado da soja&#10;varia com a medida de aptidão.">
+          <mxGeometry x="24" y="83" width="674" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#CBD7D9;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="identificacao" value="">
+          <mxGeometry x="822" y="642" width="722" height="178" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="identificacao" id="el346" value="IDENTIFICAÇÃO / PREÇOS E FISCALIZAÇÃO">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="identificacao" id="el347" value="Que mecanismos permanecem em aberto?">
+          <mxGeometry x="24" y="44" width="674" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="identificacao" id="el348" value="O preço futuro também se associa à abertura agrícola, o que dificulta isolar&#10;o choque de um único ano. A atuação do IBAMA pode se concentrar onde&#10;a pressão de abertura já é maior.">
+          <mxGeometry x="24" y="83" width="674" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e-janela-sensibilidade" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.24260752688172044;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="janela" target="sensibilidade" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-janela-identificacao" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.7573924731182796;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="janela" target="identificacao" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E1F2EB;strokeColor=#8AC6B5;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="mercados" value="">
+          <mxGeometry x="56" y="861" width="722" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mercados" id="el350" value="IMPLICAÇÃO PARA O MONITORAMENTO">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#006A5C;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mercados" id="el351" value="Acompanhar a trajetória das parcelas">
+          <mxGeometry x="24" y="44" width="674" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="mercados" id="el352" value="O histórico de uso da terra pode revelar se a pastagem precede a lavoura.&#10;Distinguir essa sequência do deslocamento da pecuária exige acompanhar&#10;também os rebanhos.">
+          <mxGeometry x="24" y="83" width="674" height="72" as="geometry" />
+        </mxCell>
+        <mxCell style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FBECE1;strokeColor=#E4AD8F;strokeWidth=1.5;html=0;whiteSpace=wrap;shadow=0;collapsible=0;recursiveResize=1;" vertex="1" parent="1" id="governanca" value="">
+          <mxGeometry x="822" y="861" width="722" height="172" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=16;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="governanca" id="el354" value="IMPLICAÇÃO PARA A AVALIAÇÃO DA POLÍTICA">
+          <mxGeometry x="24" y="15" width="674" height="23" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#A94320;fontSize=25;fontStyle=1;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="governanca" id="el355" value="Separar dissuasão e direcionamento">
+          <mxGeometry x="24" y="44" width="674" height="31" as="geometry" />
+        </mxCell>
+        <mxCell style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontColor=#243E4B;fontSize=20;fontStyle=0;fontFamily=Arial;resizable=1;rotatable=0;connectable=0;autosize=0;" vertex="1" parent="governanca" id="el356" value="A evidência sobre H1b permanece inconclusiva. Para isolar o efeito da&#10;fiscalização, seriam necessárias medidas de esforço e variações na&#10;atuação estatal independentes da pressão de abertura.">
+          <mxGeometry x="24" y="83" width="674" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e-sensibilidade-mercados" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#006A5C;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="sensibilidade" target="mercados" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-identificacao-governanca" style="edgeStyle=none;rounded=1;curved=0;html=0;endArrow=block;endFill=1;endSize=4;strokeWidth=2.6;strokeColor=#A94320;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;dashed=0;" edge="1" source="identificacao" target="governanca" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
