@@ -1,0 +1,41 @@
+% Gerada a partir da estimação em audit/qualificacao2_20261210_assimetria_pastagem.
+\begin{table}[!htbp]
+\centering\footnotesize\SingleSpacing
+\setlength{\tabcolsep}{1.6pt}
+\normalcaption\captionstyle{\centering}
+\caption{Sensibilidade da modulação por embargos na abertura para pastagem}
+\label{tab:q2-pastagem-embargos-sens}
+\begin{tabular}{@{}lccccr@{}}
+\toprule
+& \multicolumn{2}{c}{Soja} & \multicolumn{2}{c}{Milho} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Escala e defasagem & Municipal & Duplo & Municipal & Duplo & Pares \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{A. De zero a um novo termo}}\\
+Log, $t-1$ & $0{,}0023$ & $0{,}0023$ & $0{,}0012$ & $0{,}0012$ & 2.767 \\
+ & $[-0{,}0870;\ 0{,}0915]$ & $[-0{,}0786;\ 0{,}0832]$ & $[-0{,}1314;\ 0{,}1339]$ & $[-0{,}1213;\ 0{,}1238]$ &  \\
+Nível, $t-1$ & $-0{,}0154^{\ast}$ & $-0{,}0154$ & $-0{,}0273^{\ast\ast}$ & $-0{,}0273^{\ast}$ & 2.767 \\
+ & $[-0{,}0312;\ 0{,}0004]$ & $[-0{,}0345;\ 0{,}0037]^{\dagger}$ & $[-0{,}0533;\ -0{,}0012]$ & $[-0{,}0556;\ 0{,}0011]^{\dagger}$ &  \\
+Log, $t-1$ (comum) & $-0{,}0146$ & $-0{,}0146$ & $-0{,}0149$ & $-0{,}0149$ & 2.650 \\
+ & $[-0{,}1040;\ 0{,}0748]$ & $[-0{,}0996;\ 0{,}0704]$ & $[-0{,}1488;\ 0{,}1189]$ & $[-0{,}1421;\ 0{,}1123]$ &  \\
+Log, $t-2$ (comum) & $0{,}0140$ & $0{,}0140$ & $0{,}0141$ & $0{,}0141$ & 2.650 \\
+ & $[-0{,}1159;\ 0{,}1438]$ & $[-0{,}0988;\ 0{,}1267]^{\dagger}$ & $[-0{,}1596;\ 0{,}1878]$ & $[-0{,}1324;\ 0{,}1607]$ &  \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{B. De zero a 380,76 ha declarados}}\\
+Log, $t-1$ & $-0{,}1793$ & $-0{,}1793$ & $-0{,}3430$ & $-0{,}3430$ & 2.767 \\
+ & $[-0{,}4185;\ 0{,}0598]$ & $[-0{,}4895;\ 0{,}1309]$ & $[-0{,}7592;\ 0{,}0733]$ & $[-0{,}7930;\ 0{,}1071]$ &  \\
+Nível, $t-1$ & $-0{,}0120^{\ast}$ & $-0{,}0120^{\ast\ast\ast}$ & $-0{,}0325^{\ast\ast}$ & $-0{,}0325^{\ast}$ & 2.767 \\
+ & $[-0{,}0251;\ 0{,}0012]$ & $[-0{,}0190;\ -0{,}0049]$ & $[-0{,}0637;\ -0{,}0014]$ & $[-0{,}0670;\ 0{,}0019]$ &  \\
+Log, $t-1$ (comum) & $-0{,}2252^{\ast}$ & $-0{,}2252$ & $-0{,}3806^{\ast}$ & $-0{,}3806^{\ast}$ & 2.650 \\
+ & $[-0{,}4688;\ 0{,}0185]$ & $[-0{,}5655;\ 0{,}1152]$ & $[-0{,}7941;\ 0{,}0329]$ & $[-0{,}8353;\ 0{,}0741]$ &  \\
+Log, $t-2$ (comum) & $-0{,}0261$ & $-0{,}0261$ & $-0{,}1332$ & $-0{,}1332$ & 2.650 \\
+ & $[-0{,}3061;\ 0{,}2539]$ & $[-0{,}4129;\ 0{,}3608]$ & $[-0{,}5226;\ 0{,}2563]$ & $[-0{,}5505;\ 0{,}2842]$ &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte:} Elaboração própria.
+\par\smallskip
+\noindent\textbf{Nota:} Mudança estimada na inclinação preço--aptidão ao passar de zero para o número ou a área indicados em cada painel. Intervalos bilaterais de 95\% com agrupamento por município (Municipal) ou por município e ano (Duplo). A escala logarítmica é $\ln(1+x)$. As duas defasagens são comparadas nos mesmos pares município--ano. $\dagger$ A matriz de covariância foi regularizada numericamente. O desfecho está em p.p. do estoque nativo inicial e o preço é defasado. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$).
+\end{minipage}
+\end{table}

@@ -2,12 +2,23 @@
 % As saídas já estão em p.p.; multiplicar por 100 para ha/10 mil ha nativos.
 \begin{table}[htbp]
 \centering
-\caption{Construção incremental da associação preço--aptidão (ha por 10 mil ha nativos iniciais)}
+\caption{Associação com os preços e construção do diferencial por aptidão}
 \label{tab:q2-incremental}
 \small
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrr}
 \toprule
+\multicolumn{5}{l}{\textbf{A. Preço do milho e abertura agrícola, MQO (p.p.)}}\\
+Preços incluídos & Coef. milho & EP duplo & $p$ bruto & Pares \\
+\midrule
+Apenas milho & $-0{,}0440^{\ast}$ & $0{,}0222$ & $0{,}0593$ & 2.772 \\
+Milho, soja e carne bovina & $0{,}0485$ & $0{,}0603$ & $0{,}4291$ & 2.772 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{tabular}{lrrrr}
+\toprule
+\multicolumn{5}{l}{\textbf{B. Diferencial por aptidão (ha por 10 mil ha nativos)}}\\
 & \multicolumn{2}{c}{Soja} & \multicolumn{2}{c}{Milho}\\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}
 Especificação & Agricultura & Pastagem & Agricultura & Pastagem\\
@@ -15,12 +26,15 @@ Especificação & Agricultura & Pastagem & Agricultura & Pastagem\\
 MQO com interação & $1{,}38$ & $5{,}09$ & $0{,}96$ & $4{,}40$\\
 F0: município & $1{,}36$ & $5{,}23$ & $0{,}93$ & $4{,}70$\\
 F1: município e ano & $1{,}34$ & $5{,}26$ & $0{,}89$ & $4{,}47$\\
-F2: município e bioma-ano & $1{,}39$ & $2{,}45$ & $1{,}08$ & $4{,}44$\\
+F2: município e bioma por ano & $1{,}39$ & $2{,}45$ & $1{,}08$ & $4{,}44$\\
 F3: F2 + tendência por aptidão & $0{,}76$ & $2{,}97$ & $0{,}47$ & $4{,}35$\\
 F4: F3 + precipitação & $0{,}81$ & $3{,}06$ & $0{,}49$ & $4{,}38$\\
 \bottomrule
 \end{tabular}
 
 \par\smallskip
-{\footnotesize\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par}
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4 e séries de preços reais.\par\smallskip
+\noindent\textbf{Nota:} No Painel A, o coeficiente mede a variação da taxa de abertura para agricultura, em pontos percentuais do estoque nativo no ano anterior, por um desvio-padrão a mais no preço real defasado do milho. EP duplo agrupa por município e ano. Pares são observações município--ano. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). No Painel B, as seis especificações usam os mesmos 2.767 pares. Os valores traduzem os coeficientes de log-preço $\times$ aptidão em hectares por 10 mil hectares nativos iniciais, para alta de 10\% no preço defasado e um desvio-padrão adicional de aptidão.
+\end{minipage}
 \end{table}

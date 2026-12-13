@@ -7,20 +7,38 @@
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrr}
 \toprule
+\multicolumn{5}{l}{\textbf{A. Diferencial preço--aptidão}}\\
 & Painel amplo & \multicolumn{3}{c}{Subamostra fiscal}\\
 \cmidrule(lr){3-5}
 Destino e cultura & F4 & F4 & Com autos & \shortstack{Modelo completo\\(zero autos)}\\
 \midrule
-Agricultura -- soja & $0{,}0848$ & $0{,}0230$ & $0{,}0225$ & $0{,}0439$\\
-Agricultura -- milho & $0{,}0519$ & $0{,}0126$ & $0{,}0121$ & $0{,}0137$\\
-Pastagem -- soja & $0{,}3206$ & $0{,}2739$ & $0{,}2715$ & $0{,}3316$\\
-Pastagem -- milho & $0{,}4600$ & $0{,}4019$ & $0{,}3993$ & $0{,}5227$\\
+Agricultura -- soja & $0{,}0848^{\ast\ast}$ & $0{,}0230$ & $0{,}0225$ & $0{,}0439$ \\
+ & $(0{,}0358)$ & $(0{,}0544)$ & $(0{,}0544)$ & $(0{,}0724)$ \\
+Agricultura -- milho & $0{,}0519^{\ast\ast\ast}$ & $0{,}0126$ & $0{,}0121$ & $0{,}0137$ \\
+ & $(0{,}0179)$ & $(0{,}0222)$ & $(0{,}0221)$ & $(0{,}0271)$ \\
+Pastagem -- soja & $0{,}3206^{\ast\ast\ast}$ & $0{,}2739^{\ast}$ & $0{,}2715^{\ast}$ & $0{,}3316$ \\
+ & $(0{,}1016)$ & $(0{,}1537)$ & $(0{,}1532)$ & $(0{,}2416)$ \\
+Pastagem -- milho & $0{,}4600^{\ast\ast\ast}$ & $0{,}4019^{\ast}$ & $0{,}3993^{\ast}$ & $0{,}5227$ \\
+ & $(0{,}1397)$ & $(0{,}2102)$ & $(0{,}2104)$ & $(0{,}3176)$ \\
 \midrule
 Pares município--ano & 2.767 & 1.125 & 1.125 & 1.125\\
 Municípios & 134 & 123 & 123 & 123\\
 \bottomrule
 \end{tabular}
+\par\medskip
+\begin{tabular}{lrrrr}
+\toprule
+\multicolumn{5}{l}{\textbf{B. Taxa média de abertura agrícola (p.p.)}}\\
+Grupo & Média & EP mun. & Pares & Municípios \\
+\midrule
+Recorte fiscal & $0{,}0768$ & $0{,}0123$ & 1.125 & 123 \\
+Demais pares & $0{,}1368$ & $0{,}0237$ & 1.642 & 127 \\
+\bottomrule
+\end{tabular}
 
 \par\smallskip
-{\footnotesize\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4, séries de preços reais e registros do IBAMA.\par}
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte:} Elaboração própria com MapBiomas 10.1, GAEZ v4, séries de preços reais e registros do IBAMA.\par\smallskip
+\noindent\textbf{Nota:} O Painel A mostra os coeficientes de log-preço defasado $\times$ aptidão, com EP agrupados por município entre parênteses. A taxa de conversão está em p.p. do estoque nativo inicial. F4 inclui efeitos fixos municipais e de bioma por ano, tendência por aptidão e precipitação. A coluna com autos acrescenta $\ln(1+n)$ no ano anterior. O modelo completo acrescenta as interações e avalia o diferencial em zero autos. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). O Painel B separa os pares do painel amplo pela elegibilidade para o recorte fiscal e apresenta as médias das taxas municipais, com EP agrupados por município.
+\end{minipage}
 \end{table}

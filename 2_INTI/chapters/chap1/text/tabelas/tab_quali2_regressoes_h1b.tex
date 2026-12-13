@@ -1,6 +1,6 @@
 % Notebook v6: blob 11e162455f888b0517374469af13c365baf54c34.
 \begin{table}[!htbp]
-\centering\small\SingleSpacing
+\centering\footnotesize\SingleSpacing
 \setlength{\tabcolsep}{4pt}
 \normalcaption\captionstyle{\centering}
 \caption{Fiscalização e modulação da associação preço--aptidão (H1b)}
@@ -14,11 +14,12 @@ Regressor & (1) Soja & (2) Milho & (3) Soja & (4) Milho \\
 \midrule
 Log-preço $\times$ aptidão $\times$ fiscalização ($\delta_d$) & $-0{,}0062$ & $-0{,}0014$ & $-0{,}0958$ & $-0{,}1647$ \\
  & $(0{,}0121)$ & $(0{,}0124)$ & $(0{,}0756)$ & $(0{,}1263)$ \\
+ & $[0{,}0171]^{\dagger}$ & $[0{,}0114]^{\dagger}$ & $[0{,}0886]$ & $[0{,}1228]$ \\
 Log-preço $\times$ aptidão ($\beta_d$) & $0{,}0439$ & $0{,}0137$ & $0{,}3316$ & $0{,}5227$ \\
  & $(0{,}0724)$ & $(0{,}0271)$ & $(0{,}2416)$ & $(0{,}3176)$ \\
 Fiscalização ($\phi_1$) & $-0{,}0009$ & $-0{,}0001$ & $0{,}0260$ & $0{,}0284$ \\
  & $(0{,}0059)$ & $(0{,}0059)$ & $(0{,}0249)$ & $(0{,}0269)$ \\
-Log-preço $\times$ fiscalização ($\phi_2$) & $0{,}0576$ & $0{,}0358$ & $-0{,}3513$ & $-0{,}2793$ \\
+Log-preço $\times$ fiscalização ($\phi_2$) & $0{,}0576^{\ast\ast}$ & $0{,}0358^{\ast}$ & $-0{,}3513^{\ast\ast\ast}$ & $-0{,}2793^{\ast\ast\ast}$ \\
  & $(0{,}0252)$ & $(0{,}0193)$ & $(0{,}1197)$ & $(0{,}1010)$ \\
 Aptidão $\times$ fiscalização ($\phi_3$) & $-0{,}0007$ & $-0{,}0020$ & $-0{,}0430$ & $-0{,}0444$ \\
  & $(0{,}0140)$ & $(0{,}0105)$ & $(0{,}0279)$ & $(0{,}0286)$ \\
@@ -34,9 +35,10 @@ Amostra & \multicolumn{2}{c}{Painel amplo} & \multicolumn{2}{c}{Recorte fiscal} 
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
 Regressor & (5) Soja & (6) Milho & (7) Soja & (8) Milho \\
 \midrule
-Log-preço $\times$ aptidão $\times$ fiscalização ($\delta_d$) & $-0{,}0314$ & $0{,}0068$ & $0{,}0112$ & $0{,}0150$ \\
+Log-preço $\times$ aptidão $\times$ fiscalização ($\delta_d$) & $-0{,}0314^{\ast}$ & $0{,}0068$ & $0{,}0112$ & $0{,}0150$ \\
  & $(0{,}0179)$ & $(0{,}0165)$ & $(0{,}0152)$ & $(0{,}0141)$ \\
-Log-preço $\times$ aptidão ($\beta_d$) & $0{,}0933$ & $0{,}0483$ & $0{,}0150$ & $0{,}0054$ \\
+ & $[0{,}0215]$ & $[0{,}0125]$ & $[0{,}0141]^{\dagger}$ & $[0{,}0109]^{\dagger}$ \\
+Log-preço $\times$ aptidão ($\beta_d$) & $0{,}0933^{\ast\ast}$ & $0{,}0483^{\ast\ast\ast}$ & $0{,}0150$ & $0{,}0054$ \\
  & $(0{,}0375)$ & $(0{,}0169)$ & $(0{,}0669)$ & $(0{,}0225)$ \\
 Fiscalização ($\phi_1$) & $0{,}0082$ & $-0{,}0030$ & $0{,}0030$ & $0{,}0027$ \\
  & $(0{,}0124)$ & $(0{,}0112)$ & $(0{,}0067)$ & $(0{,}0056)$ \\
@@ -53,5 +55,8 @@ Tendência por aptidão e precipitação & Sim & Sim & Sim & Sim \\
 \bottomrule
 \end{tabular}
 \par\smallskip
-{\footnotesize\textbf{Fonte:} Elaboração própria a partir das estimações das Seções~\ref{estrategia-variaveis} e~\ref{estrategia-econometrica}.\par}
+\begin{minipage}{\textwidth}\footnotesize\SingleSpacing
+\noindent\textbf{Fonte:} Elaboração própria a partir das estimações das Seções~\ref{estrategia-variaveis} e~\ref{estrategia-econometrica}.\par\smallskip
+\noindent\textbf{Nota:} O desfecho é a taxa de conversão em p.p. do estoque nativo inicial. A fiscalização é $\ln(1+n)$, com $n$ igual à contagem de autos de Flora ou de novos termos de embargo no ano anterior. O coeficiente $\delta_d$ mede como a fiscalização modula a interação entre log-preço defasado e aptidão. Os parênteses trazem EP municipais e os colchetes, EP agrupados por município e ano para $\delta_d$. Os asteriscos seguem os valores $p$ brutos ($^{\ast}p<0{,}10$, $^{\ast\ast}p<0{,}05$ e $^{\ast\ast\ast}p<0{,}01$). As marcas junto aos coeficientes são municipais e as marcas junto aos colchetes são do agrupamento duplo. Pares são observações município--ano. $\dagger$ indica regularização numérica da covariância dupla.
+\end{minipage}
 \end{table}
