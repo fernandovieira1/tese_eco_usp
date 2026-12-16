@@ -1,6 +1,7 @@
 # Dados locais
 2_INTI/xdata
 2_INTI/backup
+2_INTI/xdiversos
 
 # Materiais auxiliares locais
 2_INTI/audit
@@ -10,8 +11,6 @@
 2_INTI/thread
 2_INTI/reports
 2_INTI/chapters/chap1/jem
-2_INTI/xdiversos
-2_INTI/xdiversos/zotero_export
 
 # Python
 __pycache__/
