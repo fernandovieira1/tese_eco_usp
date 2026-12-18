@@ -3,7 +3,7 @@
 - **Candidato:** Fernando Souza de Vieira  
 - **Orientador:** Prof. Dr. Alexandre Chibebe Nicolella  
 - **Tese (título de trabalho):** *Uso da terra, vegetação nativa e produtividade em Mato Grosso*  
-- **Versões disponíveis:** `qualificacao_25.pdf` (**22 quadros principais, incluindo 2 divisórias, 30 págs. · 24:00 planejados + 1:00 de margem = 25 min**) e `qualificacao_20.pdf` (**19 quadros principais, incluindo 2 divisórias, 27 págs. · 19:00 planejados + 1:00 de margem = 20 min**).  
+- **Versões disponíveis:** `qualificacao_25.pdf` (**22 quadros principais + divisória `APÊNDICE` + 8 apêndices = 31 págs. · 24:00 planejados + 1:00 de margem = 25 min**) e `qualificacao_20.pdf` (**19 quadros principais + divisória `APÊNDICE` + 8 apêndices = 28 págs. · 19:00 planejados + 1:00 de margem = 20 min**).  
 - **Ritmo adotado:** cerca de **125 a 135 palavras por minuto** em fala natural, com transições objetivas nas duas divisórias, tempo extra reservado para leitura passo a passo da célula da Tabela 1 / Gráfico 1 e **duas pausas marcadas** (após a comparação em hectares e após H1b).  
 - **Aviso metodológico de ritmo:** os tempos abaixo resultam da contagem de palavras faladas somada às pausas; **a validação definitiva do ritmo depende de ensaio oral cronometrado**.
 
@@ -40,9 +40,9 @@
 * **Transição:** Detalho agora o problema, as hipóteses e a relação do Artigo 1 com esse projeto original.
 * **Objeção provável:** *"Os dois artigos estimam conjuntamente um modelo de equilíbrio completo?"* -- **Resposta:** Não. Cada artigo isola um elo observacional com identificação própria; não estimamos conjuntamente lucro, bem-estar ou equilíbrio geral.
 
-### Q4: `1.2` Visão Geral do Artigo 1: Problema, Hipóteses e Elo com o Projeto (`1:00` | Acumulado: `2:30`)
+### Q4: Visão Geral do Artigo 1: Problema, Hipóteses e Elo com o Projeto (`1:00` | Acumulado: `2:30`)
 * **Apontar na tela:** Coluna esquerda (*Problema e relação com o projeto*) e coluna direita (*Hipóteses testáveis H1, H1a e H1b*).
-* **Fala (~125 palavras):** O **Artigo 1**, já concluído como base desta qualificação, investiga em que medida choques nos preços agropecuários se associam à conversão direta de vegetação nativa em municípios mais aptos, e como a fiscalização ambiental condiciona essa resposta em Mato Grosso entre 2001 e 2024. Na arquitetura do projeto original, ele testa o **primeiro elo**: como incentivos privados de mercado e coerção regulatória governam a abertura inicial que reduz o estoque nativo ($E^{\mathrm{pre}}_{it}$). Testamos a hipótese geral **H1** por meio de duas proposições: **H1a** (se a resposta aos preços cresce com a aptidão produtiva, mantendo exposição cruzada aos grãos na pastagem) e **H1b** (se autuações e embargos atenuam esse diferencial), em 134 municípios nos três biomas.
+* **Fala (~125 palavras):** O **Artigo 1**, já concluído como base desta qualificação, investiga em que medida choques nos preços agropecuários se associam à conversão direta de vegetação nativa em municípios mais aptos, e como a fiscalização ambiental condiciona essa resposta em Mato Grosso entre 2001 e 2024. Na arquitetura do projeto original, ele testa o **primeiro elo**: como incentivos privados e coerção governam a abertura que reduz o estoque nativo ($E^{\mathrm{pre}}_{it}$). Testamos a hipótese geral **H1** por meio de duas proposições: **H1a** (se a resposta cresce com a aptidão produtiva, mantendo exposição cruzada aos grãos na pastagem) e **H1b** (se autuações e embargos atenuam esse diferencial), em 134 municípios nos três biomas.
 * **Transição:** Passo à visão panorâmica equivalente para o segundo artigo da tese.
 
 ### Q5: `1.3` Visão Geral do Artigo 2: Problema, Hipóteses e Elo com o Projeto (`1:05` | Acumulado: `3:35`)
@@ -55,11 +55,11 @@
 * **Fala (~30 palavras):** Passo agora ao desenvolvimento detalhado do **Artigo 1**, cobrindo motivação empírica, estratégia econométrica, resultados por destino e bioma, limites causais e implicações.
 * **Transição:** Abro o Artigo 1 com o fato descritivo que motiva toda a investigação.
 
-### Q7: Artigo 1: O Fato que Motiva a Pergunta (`0:55` | Acumulado: `4:45`)
-* **Apontar na tela:** Tabela à esquerda (**91,6\%** em pastagem) e subseções *Questão motivadora* / *Antecipação dos achados* à direita.
-* **Fala (~120 palavras):** Nos 95 municípios de Mato Grosso com série contínua no MapBiomas 10.1 entre 2001 e 2024, **91,6\%** de toda a área acumulada de conversão direta para os dois destinos teve como primeiro uso a **pastagem**, frente a apenas 8,4\% aberta diretamente como lavoura. Isso coloca imediatamente nossa pergunta científica: *se quase toda a abertura começa como pastagem, onde aparece a influência econômica dos mercados de grãos?* Antecipando o achado principal, a partir de 2006 o diferencial por aptidão na resposta aos preços de soja e milho zera na abertura direta para lavouras, mas permanece fortemente positivo na formação inicial de pastagens até 2024.
-* **Transição:** Formalizo agora o problema dual do artigo e a hierarquia das hipóteses.
-* **Objeção provável:** *"Esses 91,6\% incluem expansão de soja sobre pasto já aberto?"* -- **Resposta:** Não. O denominador soma apenas transições diretas da vegetação nativa no ano anterior para agricultura ou pastagem nos 95 municípios contínuos (distinto dos 94 do painel econométrico balanceado).
+### Q7: Determinantes da Decisão Privada, Instituições e Mato Grosso (`0:55` | Acumulado: `4:45`)
+* **Apontar na tela:** Coluna esquerda (*Retornos privados vs. custos sociais* e *preços, custos e aptidão $Q_{ij}$*) e coluna direita (*Ambiente institucional* e *Mato Grosso entre biomas*).
+* **Fala (~120 palavras):** Na origem econômica do problema, converter vegetação gera retornos privados imediatos enquanto os custos sociais -- emissões de carbono e serviços ecossistêmicos -- difundem-se sem preço pleno; daí adotarmos análise positiva focada nos incentivos privados observáveis. Pela renda fundiária ricardiana e von-thüniana, preços das commodities movem a fronteira extensiva conforme custos operacionais/logísticos e aptidão biofísica do solo ($Q_{ij}$). Porém, esses incentivos operam sob instituições que alteram o custo esperado: Código Florestal, CAR, comando e controle via DETER/IBAMA e a Moratória da Soja. Mato Grosso torna-se um laboratório empírico singular por liderar soja, milho e carne bovina reunindo Amazônia, Cerrado e Pantanal sob regras distintas na mesma jurisdição.
+* **Transição:** Com os fundamentos econômicos e institucionais postos, formalizo agora o problema dual e as hipóteses do Artigo 1.
+* **Objeção provável:** *"Por que não estimar o nível socialmente ótimo de desmatamento na escala municipal?"* -- **Resposta:** Como valorações ambientais variam fortemente com parâmetros regionais e taxas de desconto (como revisado na Seção 1.1), o artigo adota abordagem positiva centrada nos incentivos privados e institucionais observáveis (**Apêndice A1**).
 
 ### Q8: Problema Dual, H1, H1a e H1b (`1:00` | Acumulado: `5:45`)
 * **Apontar na tela:** Bloco *Hipótese geral (H1)* e as duas colunas abaixo (*H1a: mercado e aptidão* à esquerda; *H1b: fiscalização* à direita).
@@ -87,7 +87,7 @@
 
 ### Q12: Mensuração da Conversão, Fontes e Amostras (`1:05` | Acumulado: `9:55`)
 * **Apontar na tela:** Fórmula no topo e funil amostral à esquerda.
-* **Fala (~135 palavras):** A variável dependente é a taxa anual de conversão bruta: os hectares de vegetação nativa em $t-1$ que passaram diretamente ao destino $d$ até $t$, divididos pelo estoque nativo em $t-1$, em pontos percentuais -- onde 1 p.p.\ corresponde a 100 hectares por 10 mil hectares nativos iniciais. Isso difere de perda líquida de estoque e de plantio sobre pasto aberto. Partindo dos 141 municípios da malha para padronizar a aptidão sequeiro de alto insumo do GAEZ v4, chegamos a **134 municípios e 2.767 pares** entre 2001 e 2024 no painel amplo (H1a e novos embargos). Exigindo classificação temática completa dos autos de Flora em $t-1$, o recorte cai para **123 municípios e 1.125 pares** entre 2002 e 2024, pois ausência de classificação não significa zero fiscalização (**Apêndice A2**).
+* **Fala (~145 palavras):** A variável dependente é a taxa anual de conversão bruta: os hectares de vegetação nativa em $t-1$ que passaram diretamente ao destino $d$ até $t$, divididos pelo estoque nativo em $t-1$, em pontos percentuais -- onde 1 p.p.\ corresponde a 100 hectares por 10 mil hectares nativos iniciais. Isso difere de perda líquida de estoque e de plantio sobre pasto aberto. Partindo dos 141 municípios para padronizar a aptidão do GAEZ v4, nos 95 municípios de série contínua observamos um fato descritivo marcante: **91,6\%** da conversão bruta acumulada teve a **pastagem** como primeiro destino, frente a **8,4\%** para lavouras. No painel econométrico amplo ficam **134 municípios e 2.767 pares** (2001--2024); com autos de Flora completos em $t-1$, **123 municípios e 1.125 pares** (2002--2024), pois ausência de classificação não equivale a zero fiscalização (**Apêndice A2**).
 * **Transição:** Apresento a especificação econométrica de H1a e de onde vem a variação identificadora.
 * **Objeção provável:** *"Por que não imputar os 612 pares sem transição simultânea?"* -- **Resposta:** Na grade imputada de 3.384 pares, os coeficientes agrícolas se mantêm (`0,0848` e `0,0527`), mas os erros-padrão se contraem artificialmente; preservamos a amostra observada.
 
@@ -160,13 +160,13 @@
 | **Q1** Capa | Q1 | `0:15` | `0:15` | Idêntico ao Q1 da versão 25 min. |
 | **Q2** Divisória `1. PROJETO` | Q2 | `0:10` | `0:25` | Anuncia brevemente o bloco inicial sobre projeto e artigos em andamento. |
 | **Q3** `1.1` Projeto Original (3 retângulos) | Q3 | `0:50` | `1:15` | Síntese enxuta da evolução 2025 $\rightarrow$ 2026 e diagrama dos três retângulos. |
-| **Q4** `1.2` Visão Geral do Artigo 1 | Q4 | `0:50` | `2:05` | Problema dual, H1/H1a/H1b e papel do Artigo 1 como 1º elo empírico. |
+| **Q4** Visão Geral do Artigo 1 | Q4 | `0:50` | `2:05` | Problema dual, H1/H1a/H1b e papel do Artigo 1 como 1º elo empírico. |
 | **Q5** `1.3` Visão Geral do Artigo 2 | Q5 | `0:55` | `3:00` | Problema climático, H2/H2-a (2º elo de $Y=F(K,L,E)$) e as 3 pendências. |
 | **Q6** Divisória `2. ARTIGO 1` | Q6 | `0:10` | `3:10` | Transição simples para o desenvolvimento completo do Artigo 1. |
-| **Q7** Fato Motivador (`91,6%`) | Q7 (+Q10) | `0:50` | `4:00` | Destaca `91,6%` em pastagens, a nota sobre `1.000 ha` e a prévia pós-2005. |
+| **Q7** Determinantes, Instituições e MT | Q7 | `0:50` | `4:00` | Retornos privados vs. custos sociais, preços/aptidão ($Q_{ij}$), ambiente institucional e singularidade dos 3 biomas de MT. |
 | **Q8** Problema, H1a/H1b e Anti-Tautologia | Q8 (+Q9) | `0:55` | `4:55` | Problema dual, hierarquia H1a vs. H1b e linha inferior (*Não trivialidade de H1a*). |
 | **Q9** Literatura e Avanço | Q11 | `1:00` | `5:55` | Tabela de 3 linhas (`Berman`, `Macedo/Bragança`, `Harding/Assunção`) + 1 frase sobre *Richards & Arima (2026)*. |
-| **Q10** Conversão Bruta e Amostras | Q12 | `1:00` | `6:55` | Fórmula, unidade p.p., `134/2.767` vs. `123/1.125` e ausência $\neq$ zero. |
+| **Q10** Conversão Bruta e Amostras | Q12 | `1:00` | `6:55` | Fórmula, unidade p.p., `91,6%` pastagem vs. `8,4%` lavoura na descritiva, `134/2.767` vs. `123/1.125` e ausência $\neq$ zero. |
 | **Q11** Identificação de H1a | Q13 | `1:15` | `8:10` | Absorção pelos FE ($\alpha_m$ e $\lambda_{b(m),t}$), variação dentro do bioma e ameaças (crédito/logística). |
 | **Q12** Tabela 1 (H1a) | Q14 | `1:15` | `9:25` | Foco em `0,0848 / 0,0519` (agr.) vs. `0,3206 / 0,4600` (past.) e EP municipal vs. duplo. |
 | **Q13** Gráfico 1 (ha + Teste Direto) | Q15 | `1:20` | `10:45` | Passo a passo `0,81 ha`, contrastes `3,06 / 4,38 ha` e $p$ duplo `0,1231 / 0,0513` (**+`0:25` Pausa 1 = `11:10`**). |

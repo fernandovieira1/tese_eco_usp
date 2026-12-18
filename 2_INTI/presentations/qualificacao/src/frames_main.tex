@@ -146,49 +146,32 @@
 \end{frame}
 
 % =========================================================================
-% QUADRO 4 (25m e 20m) — GRUPO 1: MOTIVACAO EMPIRICA DO ARTIGO 1
+% QUADRO 7 (25m e 20m) — DETERMINANTES ECONOMICOS, INSTITUICOES E MATO GROSSO
 % =========================================================================
-\begin{frame}{Artigo 1: motivação empírica em Mato Grosso (2001--2024)}
+\begin{frame}{Determinantes da decisão privada, instituições e Mato Grosso}
 \hypertarget{back:fato}{}
 \begin{columns}[T]
-\begin{column}{.44\textwidth}
-  \subt{Primeiro uso da vegetação aberta}
-  \footnotesize
-  Nos \textbf{95 municípios com série contínua} (MapBiomas 10.1, soma direta de ambos os destinos):
-  \vspace{2mm}
-  \begin{center}
-  \begin{tabular}{@{}lr@{}}
-  \toprule
-  Primeiro destino observado & Participação \\
-  \midrule
-  Pastagem & $\mathbf{91{,}6\%}$ \\
-  Agricultura (lavouras) & $8{,}4\%$ \\
-  \midrule
-  Total da conversão direta & $100{,}0\%$ \\
-  \bottomrule
-  \end{tabular}
-  \end{center}
-  \iflongversion\else
-  \vspace{2mm}
-  \footnotesize\emph{Nota:} agregar $1.000$~ha desmatados oculta se a área entrou como lavoura ou pastagem e exclui formações abertas se limitado ao dossel arbóreo.
-  \fi
-\end{column}
-\begin{column}{.52\textwidth}
-  \subt{Questão motivadora}
-  \small
-  \emph{Se $91{,}6\%$ da conversão bruta acumulada teve como primeiro destino a pastagem, onde aparece a influência econômica dos mercados de grãos?}
-
-  \vspace{4mm}
-  \subt{Antecipação dos achados (2006--2024)}
-  \footnotesize
+\begin{column}{.49\textwidth}
+  \subt{Determinantes econômicos da decisão privada}
+  \fontsize{7.7}{9.3}\selectfont
   \begin{itemize}\setlength{\itemsep}{1.4mm}
-    \item Na \textbf{abertura direta para lavouras}, o diferencial preço $\times$ aptidão dos grãos cai para perto de zero após 2005.
-    \item Na \textbf{formação inicial de pastagens}, a associação positiva com soja e milho persiste até 2024.
+    \item \textbf{Retornos privados vs.\ custos sociais:} a abertura apropria renda imediata e gera externalidades difusas sem preço pleno (carbono, serviços); adota-se análise positiva centrada nos incentivos privados observáveis.
+    \item \textbf{Preços, custos e aptidão ($Q_{ij}$):} na tradição ricardiana-von-thüniana, preços das commodities movem a fronteira extensiva conforme custos operacionais/logísticos e a \textbf{aptidão biofísica do solo}.
+    \item \textbf{Margem econômica:} o retorno líquido compara ganhos da atividade ao custo de implantação, ao valor de reserva nativo e às sanções esperadas.
+  \end{itemize}
+\end{column}
+\begin{column}{.48\textwidth}
+  \subt{Ambiente institucional e singularidade de Mato Grosso}
+  \fontsize{7.7}{9.3}\selectfont
+  \begin{itemize}\setlength{\itemsep}{1.4mm}
+    \item \textbf{Ambiente institucional:} Código Florestal (RL e CAR), comando e controle (IBAMA/DETER/PPCDAm) e acordos de cadeia (Moratória da Soja) elevam o custo esperado e reordenam incentivos.
+    \item \textbf{Relevância de Mato Grosso:} epicentro nacional de soja, milho e carne bovina, concentra expansão produtiva e pressão territorial em 2001--2024.
+    \item \textbf{Laboratório entre biomas:} reúne \textbf{Amazônia, Cerrado e Pantanal} sob uma mesma jurisdição estadual, com exigências distintas de RL e governança setorial assimétrica.
   \end{itemize}
 \end{column}
 \end{columns}
 
-\fonte{Artigo 1: \emph{Incentivos de mercado, fiscalização e conversão do uso da terra entre biomas: evidências de Mato Grosso, Brasil (2001--2024)}.}
+\fonte{Fundamentação: Introdução e Seção 1 do Artigo 1 (Angelsen, 2010; Berman et al., 2023; Shimshack, 2014). \hfill \btnapoio{ap:a1}{Apêndice A1}}
 \end{frame}
 
 % =========================================================================
@@ -236,7 +219,7 @@
 % QUADRO 6 (apenas 25m) — DA DECISAO PRIVADA A PREVISAO MUNICIPAL
 % =========================================================================
 \iflongversion
-\begin{frame}{Da decisão privada à previsão municipal (por que H1a não é óbvia)}
+\begin{frame}{Retornos privados versus Custos sociais}
 \begin{columns}[T]
 \begin{column}{.47\textwidth}
   \subt{Limiar de conversão da parcela}
@@ -294,7 +277,7 @@ Município B ($1.000$~ha) & Pastagem plantada & Pecuária, expectativa fundiári
   \item \textbf{Alcance institucional:} distingue onde incidem acordos setoriais da soja frente à atuação sancionatória pública.
 \end{itemize}
 
-\fonte{Definições detalhadas na Seção 3.2 de \texttt{3\_econometrics\_strategy.tex}.}
+% \fonte{Definições detalhadas na Seção 3.2 de \texttt{3\_econometrics\_strategy.tex}.}
 \end{frame}
 \fi
 
@@ -348,7 +331,7 @@ Testa modulação conjunta com autos/embargos do IBAMA em \textbf{3 biomas cont�
   \footnotesize
   \begin{itemize}\setlength{\itemsep}{1mm}
     \item \textbf{141 municípios:} malha IBGE 2023 (padronização de $Z_{jm}$).
-    \item \textbf{95 contínuos:} descritiva ($91{,}6\%$ pastagem).
+    \item \textbf{95 contínuos (descritiva):} \textbf{91,6\% pastagem} vs.\ 8,4\% lavoura como 1º uso.
     \item \textbf{Painel amplo (H1a e embargos):} \textbf{134 municípios, 2.767 pares} (2001--2024).
     \item \textbf{Recorte fiscal (Flora):} \textbf{123 municípios, 1.125 pares} (2002--2024): \emph{ausência temática $\neq$ zero ações}.
   \end{itemize}
@@ -365,7 +348,7 @@ Testa modulação conjunta com autos/embargos do IBAMA em \textbf{3 biomas cont�
 \end{column}
 \end{columns}
 
-\fonte{Seleção detalhada ($3.384 \rightarrow 2.772 \rightarrow 2.767$ e $2.772 \rightarrow 1.140 \rightarrow 1.125$): pares sem transição e singletons. \hfill \btnapoio{ap:a2}{Apêndice A2}}
+% \fonte{Seleção detalhada ($3.384 \rightarrow 2.772 \rightarrow 2.767$ e $2.772 \rightarrow 1.140 \rightarrow 1.125$): pares sem transição e singletons. \hfill \btnapoio{ap:a2}{Apêndice A2}}
 \end{frame}
 
 % =========================================================================
