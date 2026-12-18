@@ -1,0 +1,71 @@
+% !TeX encoding = UTF-8
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{Madrid}
+\usefonttheme{professionalfonts}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs,array,tabularx}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{appendixnumberbeamer}
+
+% Paleta sobria (identidade usada em topicos_micro.tex)
+\definecolor{verde}{HTML}{24574D}
+\definecolor{azul}{HTML}{1769A5}
+\definecolor{grafite}{HTML}{222A2E}
+\definecolor{cinza}{HTML}{666E75}
+\definecolor{alerta}{HTML}{992E24}
+
+\setbeamercolor{structure}{fg=verde}
+\setbeamercolor{title}{bg=verde,fg=white}
+\setbeamercolor{frametitle}{bg=verde,fg=white}
+\setbeamercolor{normal text}{fg=grafite}
+\setbeamercolor{block title}{bg=verde!10,fg=verde}
+\setbeamercolor{block body}{bg=black!2,fg=grafite}
+\setbeamercolor{author in head/foot}{bg=verde!95!black,fg=white}
+\setbeamercolor{date in head/foot}{bg=verde!75!black,fg=white}
+
+% Blocos planos sem sombra e botoes discretos de texto
+\setbeamertemplate{blocks}[default]
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+\setbeamertemplate{button}{%
+  \tikz[baseline=(text.base)]{\node[inner xsep=3pt,inner ysep=1.2pt,draw=cinza!55,fill=black!2,rounded corners=1pt] (text) {\scriptsize\color{azul}\insertbuttontext};}%
+}
+
+\newif\ifinappendix
+\inappendixfalse
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.5ex,dp=1.0ex,leftskip=1em]{author in head/foot}%
+      Uso da terra, vegetação nativa e produtividade em Mato Grosso
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.5ex,dp=1.0ex,center]{date in head/foot}%
+      \ifinappendix Apêndice~\insertframenumber\else\insertframenumber\,/\,\inserttotalframenumber\fi%
+    \end{beamercolorbox}%
+  }%
+}
+
+\setlength{\tabcolsep}{3.8pt}
+\renewcommand{\arraystretch}{1.12}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\subt}[1]{{\small\color{verde}\textbf{#1}}\par\vspace{1mm}}
+\newcommand{\fonte}[1]{\par\vfill{\raggedright\fontsize{7.4}{8.8}\selectfont\color{cinza} #1\par}}
+\newcommand{\btnapoio}[2]{\hyperlink{#1}{\beamerbutton{#2}}}
+\newcommand{\btnvoltar}[2]{\hyperlink{#1}{\beamerbutton{$\blacktriangleleft$~#2}}}
+
+% Metadados da capa padrao Beamer
+\title[Qualificação -- PPGE FEARP-USP]{Uso da terra, vegetação nativa e produtividade em Mato Grosso}
+\subtitle{Exame de Qualificação de Doutorado -- Economia Aplicada}
+\author[Fernando S. de Vieira]{Fernando Souza de Vieira\texorpdfstring{\\[2pt]{\small Orientador: Prof.\ Dr.\ Alexandre Chibebe Nicolella}}{}}
+\institute[FEARP-USP]{Faculdade de Economia, Administração e Contabilidade de Ribeirão Preto\\Universidade de São Paulo}
+\date{Dezembro de 2026}
+\hypersetup{pdfauthor={Fernando Souza de Vieira},pdftitle={Uso da terra, vegetacao nativa e produtividade em Mato Grosso}}

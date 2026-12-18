@@ -1,0 +1,769 @@
+% !TeX encoding = UTF-8
+% Fonte unica em formato Beamer academico tradicional (25 min: 19 quadros; 20 min: 16 quadros).
+
+% =========================================================================
+% QUADRO 1 (25m e 20m) — CAPA PADRAO E PERGUNTA DE ABERTURA
+% =========================================================================
+\begin{frame}[plain]
+\hypertarget{back:capa}{}
+\titlepage
+\vspace{-3mm}
+\begin{center}
+\begin{minipage}{.90\textwidth}
+\small\centering
+\textbf{Pergunta orientadora:} \emph{Quando o produtor decide se vale a pena abrir uma nova área, o que ele pode perder amanhã ao retirar a vegetação que existe hoje?}
+\end{minipage}
+\end{center}
+\fonte{Título de trabalho. Base de qualificação: Artigo 1 concluído (H1) e Artigo 2 em desenho empírico (H2); Artigo 3 condicional.}
+\end{frame}
+
+% =========================================================================
+% QUADRO 2 (25m e 20m) — ORIGEM DA TESE E DOIS ELOS EMPIRICOS
+% =========================================================================
+\begin{frame}{Do comensalismo econômico a dois elos empíricos testáveis}
+\hypertarget{back:tese}{}
+\begin{columns}[T]
+\begin{column}{.45\textwidth}
+  \subt{Evolução da agenda da tese}
+  \small
+  \begin{itemize}\setlength{\itemsep}{1.8mm}
+    \item \textbf{Projeto original (2025):} \emph{comensalismo econômico}: quando conservar pode integrar a racionalidade produtiva privada?
+    \item \textbf{Decisão em 2026:} testar primeiro os dois elos empíricos antes de formalizar o modelo teórico, admitindo refutação.
+    \item \textbf{Delimitação:} interdependência econômica entre produção e natureza $\neq$ estimação estrutural conjunta de lucro, bem-estar ou equilíbrio.
+  \end{itemize}
+\end{column}
+\begin{column}{.52\textwidth}
+  \subt{Articulação entre os três artigos}
+  \vspace{1mm}
+  \begin{center}
+  \begin{tikzpicture}[
+    box/.style={rectangle,draw=grafite!80,fill=white,line width=0.65pt,text width=5.1cm,align=left,font=\fontsize{7.7}{9.0}\selectfont,inner sep=3.5pt},
+    boxd/.style={rectangle,draw=cinza,dashed,fill=white,line width=0.65pt,text width=5.1cm,align=left,font=\fontsize{7.7}{9.0}\selectfont,inner sep=3.5pt},
+    mid/.style={rectangle,draw=verde,fill=verde!5,line width=0.55pt,font=\fontsize{7.5}{8.6}\selectfont,inner sep=2.8pt}
+  ]
+  \node[box] (a1) {\textbf{Artigo 1 (com estimativas, H1):} preços, aptidão e fiscalização $\rightarrow$ conversão bruta (lavoura vs.\ pasto).};
+  \node[mid,below=3.5mm of a1] (est) {Fluxo altera o estoque nativo ($E^{\mathrm{pre}}_{it}$)};
+  \node[box,below=3.5mm of est] (a2) {\textbf{Artigo 2 (desenho em desenvolvimento, H2):} vegetação prévia $\times$ chuva $\rightarrow$ rendimento da soja.};
+  \node[boxd,below=3.5mm of a2] (a3) {\textbf{Artigo 3 (possibilidade teórica condicional):} se H1 e H2 sustentarem, formalizar retorno privado futuro.};
+
+  \draw[-{Latex[length=1.8mm]},grafite,line width=0.7pt] (a1) -- (est);
+  \draw[-{Latex[length=1.8mm]},grafite,line width=0.7pt] (est) -- (a2);
+  \draw[-{Latex[length=1.8mm]},verde,dashed,line width=0.75pt] (a2.east) to[out=0,in=0,looseness=0.42] node[right,font=\fontsize{7.0}{8.0}\selectfont,align=left,text=verde] {Realimentação\\em estudo} (a1.east);
+  \draw[-{Latex[length=1.8mm]},cinza,dashed,line width=0.65pt] (a2) -- (a3);
+  \end{tikzpicture}
+  \end{center}
+\end{column}
+\end{columns}
+
+\fonte{Eixos transversais: endogeneidade ambiental (interdependência econômica $\neq$ endogeneidade econométrica), governança territorial e intertemporalidade. \hfill \btnapoio{ap:a1}{Apêndice A1}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 3 (25m e 20m) — ARTIGO 2 (H2): DESENHO E RISCOS
+% =========================================================================
+\begin{frame}{Artigo 2 (H2): vegetação prévia, choques climáticos e produtividade}
+\hypertarget{back:h2}{}
+\small
+\textbf{Questão ilustrativa (sem estimações):} \emph{Diante de um déficit de $100$~mm, a variação do rendimento da soja difere entre áreas com $10$~p.p.\ de diferença na cobertura nativa prévia?}
+
+\vspace{2.5mm}
+\begin{center}
+\begin{tikzpicture}[
+  cronostep/.style={rectangle,draw=grafite!75,fill=white,line width=0.6pt,text width=4.05cm,align=center,font=\fontsize{7.6}{8.9}\selectfont,inner sep=3.0pt}
+]
+  \node[cronostep] (m1) {\textbf{1. Mapa anterior à safra}\\MapBiomas 10.1 ($E^{\mathrm{pre}}_{it}$)\\{\scriptsize Pode exigir $t-2$ p/ preceder plantio}};
+  \node[cronostep,right=4.0mm of m1] (m2) {\textbf{2. Chuva na janela $\Omega$}\\CHIRPS v2 ($0{,}05^\circ$, 2001--2024)\\{\scriptsize Déficit $D_{it}$, excesso $X_{it}$ ($100$~mm)}};
+  \node[cronostep,right=4.0mm of m2] (m3) {\textbf{3. Colheita observada}\\PAM/IBGE Tabela 1612\\{\scriptsize $\ln(\text{rendimento})$ e área colhida}};
+  \draw[-{Latex[length=1.8mm]},grafite,line width=0.7pt] (m1) -- (m2);
+  \draw[-{Latex[length=1.8mm]},grafite,line width=0.7pt] (m2) -- (m3);
+\end{tikzpicture}
+\end{center}
+
+\vspace{2.5mm}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{Hipóteses e desenho empírico}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{H2 (sinal livre):} admite amortecimento, amplificação ou ausência de efeito; efeitos fixos territoriais e anuais.
+    \item \textbf{H2-a (biomas):} exige testar igualdade em suporte comum (apenas 2 municípios pantaneiros a 80\%).
+    \item \textbf{Unidade física:} desvios de $100$~mm evitam interação mecânica gerada por DP locais.
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{Três pendências de identificação}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{Calendário agrícola:} ZARC 2025/26 não valida sozinho a janela histórica de 2001--2024.
+    \item \textbf{Seleção e manejo:} vegetação anterior associa-se a solo, irrigação e escolha passada das áreas.
+    \item \textbf{Precipitação endógena:} a vegetação pode influenciar o próprio regime de chuvas.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Projeto em desenvolvimento (\texttt{2\_INTI/chapters/chap2}); sem regressões estimadas. \hfill \btnapoio{ap:a7}{Apêndice A7}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 4 (25m e 20m) — GRUPO 1: MOTIVACAO EMPIRICA DO ARTIGO 1
+% =========================================================================
+\begin{frame}{Artigo 1: motivação empírica em Mato Grosso (2001--2024)}
+\hypertarget{back:fato}{}
+\begin{columns}[T]
+\begin{column}{.44\textwidth}
+  \subt{Primeiro uso da vegetação aberta}
+  \footnotesize
+  Nos \textbf{95 municípios com série contínua} (MapBiomas 10.1, soma direta de ambos os destinos):
+  \vspace{2mm}
+  \begin{center}
+  \begin{tabular}{@{}lr@{}}
+  \toprule
+  Primeiro destino observado & Participação \\
+  \midrule
+  Pastagem & $\mathbf{91{,}6\%}$ \\
+  Agricultura (lavouras) & $8{,}4\%$ \\
+  \midrule
+  Total da conversão direta & $100{,}0\%$ \\
+  \bottomrule
+  \end{tabular}
+  \end{center}
+  \iflongversion\else
+  \vspace{2mm}
+  \footnotesize\emph{Nota:} agregar $1.000$~ha desmatados oculta se a área entrou como lavoura ou pastagem e exclui formações abertas se limitado ao dossel arbóreo.
+  \fi
+\end{column}
+\begin{column}{.52\textwidth}
+  \subt{Questão motivadora}
+  \small
+  \emph{Se $91{,}6\%$ da conversão bruta acumulada teve como primeiro destino a pastagem, onde aparece a influência econômica dos mercados de grãos?}
+
+  \vspace{4mm}
+  \subt{Antecipação dos achados (2006--2024)}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.4mm}
+    \item Na \textbf{abertura direta para lavouras}, o diferencial preço $\times$ aptidão dos grãos cai para perto de zero após 2005.
+    \item Na \textbf{formação inicial de pastagens}, a associação positiva com soja e milho persiste até 2024.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Artigo 1: \emph{Incentivos de mercado, fiscalização e conversão do uso da terra entre biomas: evidências de Mato Grosso, Brasil (2001--2024)}.}
+\end{frame}
+
+% =========================================================================
+% QUADRO 5 (25m e 20m) — GRUPO 1: PROBLEMA, H1, H1a e H1b
+% =========================================================================
+\begin{frame}{Problema de pesquisa e hipóteses (H1a e H1b)}
+\hypertarget{back:hipoteses}{}
+\small
+\textbf{Problema:} \emph{Em que medida choques nos preços das commodities agropecuárias induzem a conversão bruta da vegetação nativa em áreas mais aptas, e de que forma a fiscalização ambiental condiciona essa resposta?}
+
+\vspace{2.5mm}
+\begin{block}{Hipótese geral (H1)}
+\footnotesize Elevações nos preços próprios das commodities elevam a conversão bruta para os usos correspondentes, sendo essa resposta amplificada pela aptidão predeterminada e atenuada pela fiscalização.
+\end{block}
+
+\vspace{2mm}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{H1a: mercado e aptidão (eixo central)}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.1mm}
+    \item Maior resposta aos preços onde a aptidão produtiva é mais alta ($\beta_d > 0$).
+    \item \textbf{Lavoura:} testada no agregado agrícola.
+    \item \textbf{Pastagem:} mantém exposição a soja/milho (falta aptidão pecuária comparável p/ carne).
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{H1b: fiscalização (segunda pergunta)}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.1mm}
+    \item Sanções registradas elevam o custo esperado e reduzem o gradiente por aptidão ($\delta_d < 0$).
+    \item \textbf{Alcance:} identifica diferenciais de inclinação entre municípios, não a abertura absoluta agregada.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\iflongversion\else
+\vspace{2mm}
+\footnotesize\textbf{Não trivialidade de H1a:} o gradiente $\beta_d>0$ falha se faltar estoque nativo apto perto do limiar (fronteira madura pós-2005), se custos/regras anularem o ganho ou se a pressão ocorrer via pastagem inicial.
+\fi
+\fonte{Formulações teóricas em \texttt{1\_literature\_review.tex}, Seção 1.4. \hfill \btnapoio{ap:a1}{Apêndice A1}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 6 (apenas 25m) — DA DECISAO PRIVADA A PREVISAO MUNICIPAL
+% =========================================================================
+\iflongversion
+\begin{frame}{Da decisão privada à previsão municipal (por que H1a não é óbvia)}
+\begin{columns}[T]
+\begin{column}{.47\textwidth}
+  \subt{Limiar de conversão da parcela}
+  \footnotesize
+  Dois municípios do mesmo bioma separados por $1\text{ DP}$ de aptidão à soja ($379{,}58\text{ kg/ha}$):
+  \[
+    P^*_{ijt} = \frac{C_{ijt} + \pi_{mt} S_{imt} + V_{it}^{\mathrm{nat}}}{Q_{ij}}
+  \]
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item Maior aptidão ($Q_{ij}$) reduz o preço de reserva $P^*_{ijt}$ e amplia o ganho marginal por hectare.
+    \item Na soma municipal, o diferencial depende de haver área nativa próxima de $P^*_{ijt}$.
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{Por que não é uma tautologia empírica}
+  \footnotesize
+  \begin{enumerate}\setlength{\itemsep}{1.4mm}
+    \item \textbf{Estoque remanescente:} se áreas mais aptas já foram ocupadas, altas de preços geram intensificação sobre pastos antigos e zeram o gradiente agrícola.
+    \item \textbf{Custos e governança:} insumos correlacionados, Reserva Legal e Moratória comprimem ou invertem a margem líquida.
+    \item \textbf{Primeiro uso:} o incentivo dos grãos pode manifestar-se na abertura inicial para pastagem, não em lavoura direta.
+  \end{enumerate}
+\end{column}
+\end{columns}
+
+\fonte{Na Seção 4, H1a zera na lavoura pós-2005 e inverte sinal sob métricas alternativas de adequação. \hfill \btnapoio{ap:a1}{Apêndice A1}}
+\end{frame}
+\fi
+
+% =========================================================================
+% QUADRO 7 (apenas 25m) — O QUE SE PERDE AO AGREGAR DESTINOS
+% =========================================================================
+\iflongversion
+\begin{frame}{O que se perde ao agregar os primeiros destinos da abertura?}
+\small
+Considere dois municípios que suprimem exatamente \textbf{1.000~ha} de vegetação nativa em um ano:
+
+\vspace{2.5mm}
+\begin{center}
+\begin{tabular}{@{}p{4.0cm}p{4.2cm}p{4.8cm}@{}}
+\toprule
+Caso ilustrativo & Primeiro uso observado & Margem econômica revelada \\
+\midrule
+Município A ($1.000$~ha) & Lavoura comercial direta & Retorno imediato de cultivo agrícola. \\
+Município B ($1.000$~ha) & Pastagem plantada & Pecuária, expectativa fundiária ou deslocamento. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{3.5mm}
+\subt{Três ganhos de separar o primeiro destino na estimação}
+\footnotesize
+\begin{itemize}\setlength{\itemsep}{1.4mm}
+  \item \textbf{Mensuração entre biomas:} abrange formações florestais, savânicas e campestres (Cerrado e Pantanal), além do dossel arbóreo.
+  \item \textbf{Dinâmica da fronteira:} testa se ciclos dos grãos ainda pressionam vegetação nativa via pastagem quando a soja ocupa áreas já abertas.
+  \item \textbf{Alcance institucional:} distingue onde incidem acordos setoriais da soja frente à atuação sancionatória pública.
+\end{itemize}
+
+\fonte{Definições detalhadas na Seção 3.2 de \texttt{3\_econometrics\_strategy.tex}.}
+\end{frame}
+\fi
+
+% =========================================================================
+% QUADRO 8 (25m) / QUADRO 6 (20m) — LITERATURA E CONTRIBUICAO
+% =========================================================================
+\begin{frame}{Literatura relacionada e contribuição do Artigo 1}
+\hypertarget{back:literatura}{}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}p{2.2cm}LL@{}}
+\toprule
+\textbf{Linha de pesquisa} & \textbf{Resultado estabelecido} & \textbf{Lacuna e contribuição do artigo} \\
+\midrule
+Preços e aptidão &
+\textbf{Berman et al.\ (2023):} preços agrícolas $\times$ aptidão elevam a perda de cobertura arbórea nos trópicos. &
+Inclui savanas e campos (Cerrado e Pantanal) e separa o \textbf{primeiro destino} (lavoura vs.\ pastagem). \\
+\addlinespace[2mm]
+Trajetórias de uso &
+\textbf{Macedo et al.\ (2012); Bragança (2018):} soja avança sobre pastos; razão soja/boi reduz perda florestal no Tapajós. &
+Avalia resposta por destino ao longo de \textbf{24 anos} (2001--2024) e subperíodos, conciliando fronteira madura e abertura inicial. \\
+\addlinespace[2mm]
+Instituições e biomas &
+\textbf{Harding et al.\ (2021); Assunção et al.\ (2023):} efeitos da Moratória e do DETER/PPCDAm na Amazônia. &
+Testa modulação conjunta com autos/embargos do IBAMA em \textbf{3 biomas contíguos}, explicitando limites da ausência de instrumento exógeno. \\
+\bottomrule
+\end{tabularx}
+
+\vspace{3mm}
+\footnotesize
+\textbf{Leitura externa de apoio (fora da bibliografia do artigo):} Richards e Arima (\emph{Commun.\ Earth Environ.}, fev./2026) conectam lucros de soja e milho safrinha à alta do preço da terra e desmatamento na Amazônia mato-grossense, canal compatível via valorização fundiária, sem integrar os dados ou modelo deste capítulo.
+
+\fonte{Fundamentos teóricos adicionais: Pfaff (1999), Angelsen (2010), Spera (2017), Shimshack (2014), Sousa (2016) e Heilmayr et al.\ (2020). \hfill \btnapoio{ap:a8}{Apêndice A8}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 9 (25m) / QUADRO 7 (20m) — DADOS, MEDIDA E AMOSTRAS
+% =========================================================================
+\begin{frame}{Mensuração da conversão, fontes de dados e amostras}
+\hypertarget{back:dados}{}
+\footnotesize
+\[
+  Y^d_{mt} = 100 \times \frac{\text{ha nativos em } t-1 \text{ convertidos diretamente em } d \text{ até } t}{\text{ha de vegetação nativa observada em } t-1}
+  \qquad (1\text{ p.p.} = 100\text{ ha} / 10\text{ mil ha nativos})
+\]
+\emph{Fluxo bruto anual para o 1º destino $d \in \{\text{lavouras}, \text{pastagem}\} \neq$ perda líquida de estoque ou cultivo em área previamente aberta.}
+
+\vspace{2.5mm}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{Funil amostral}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{141 municípios:} malha IBGE 2023 (padronização de $Z_{jm}$).
+    \item \textbf{95 contínuos:} descritiva ($91{,}6\%$ pastagem).
+    \item \textbf{Painel amplo (H1a e embargos):} \textbf{134 municípios, 2.767 pares} (2001--2024).
+    \item \textbf{Recorte fiscal (Flora):} \textbf{123 municípios, 1.125 pares} (2002--2024): \emph{ausência temática $\neq$ zero ações}.
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{Fontes e variáveis ($t-1 \rightarrow t$)}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{Uso da terra:} MapBiomas Coleção 10.1.
+    \item \textbf{Preços reais ($t-1$):} Banco Mundial (\emph{Pink Sheet}) / CPI-U (BLS/FRED, US\$ de 2024).
+    \item \textbf{Aptidão ($Z_{jm}$):} GAEZ v4 (sequeiro, alto insumo); $1\text{ DP} = 379{,}58\text{ kg/ha}$ (soja) e $778{,}52\text{ kg/ha}$ (milho).
+    \item \textbf{Clima e IBAMA:} CHIRPS v2 ($R_{mt}$ em 100~mm); autos de Flora e embargos em $t-1$.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Seleção detalhada ($3.384 \rightarrow 2.772 \rightarrow 2.767$ e $2.772 \rightarrow 1.140 \rightarrow 1.125$): pares sem transição e singletons. \hfill \btnapoio{ap:a2}{Apêndice A2}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 10 (25m) / QUADRO 8 (20m) — ESTRATEGIA ECONOMETRICA H1a
+% =========================================================================
+\begin{frame}{Estratégia econométrica de H1a e fonte de identificação}
+\hypertarget{back:h1a}{}
+\footnotesize
+\[
+  Y^d_{mt} = \alpha_m + \lambda_{b(m),t} + \beta_d (p_{j,t-1} Z_{jm}) + \gamma_d (Z_{jm}\tau_t) + \rho_d R_{mt} + \varepsilon^d_{mt}
+\]
+{\scriptsize Em que $p_{j,t-1} = \ln P_{j,t-1}$ centrado (2001--2024), $Z_{jm}$ padronizado (141 mun.), $\tau_t$ é tendência linear e $R_{mt}$ é anomalia de precipitação. Regressões separadas por grão $j$ e destino $d$ por MQO em níveis, peso igual por par.}
+
+\vspace{2.5mm}
+\begin{columns}[T]
+\begin{column}{.49\textwidth}
+  \subt{O que os efeitos fixos absorvem}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.1mm}
+    \item $\alpha_m$: absorve o nível de $Z_{jm}$, relevo e distância fixa aos portos tradicionais.
+    \item $\lambda_{b(m),t}$: absorve o preço comum $p_{j,t-1}$, câmbio e choques anuais por bioma predominante.
+    \item \textbf{Identificação de $\beta_d$:} contraste entre municípios do \textbf{mesmo bioma} sob o mesmo preço anual conforme $Z_{jm}$.
+    \item \textbf{Limite:} não identifica o efeito absoluto da alta de preço sobre o desmatamento agregado.
+  \end{itemize}
+\end{column}
+\begin{column}{.48\textwidth}
+  \subt{Inferência e ameaças residuais}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.1mm}
+    \item \textbf{Tendência $\gamma_d Z_{jm}\tau_t$:} acomoda trajetórias distintas entre áreas aptas e inaptas.
+    \item \textbf{Covariância:} cluster municipal (correlação serial) vs.\ cluster duplo mun.+ano (choques anuais comuns; $24$ anos amplo / $23$ fiscal).
+    \item \textbf{Ameaças:} crédito rural local ou infraestrutura logística correlacionados ao ciclo $\times$ aptidão.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Especificação descrita na Equação (4) de \texttt{3\_econometrics\_strategy.tex}. \hfill \btnapoio{ap:a3}{Apêndice A3}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 11 (25m) / QUADRO 9 (20m) — TABELA 1: H1a POR DESTINO
+% =========================================================================
+\begin{frame}{Tabela 1: preço real defasado $\times$ aptidão por primeiro destino (H1a)}
+\hypertarget{back:tab1}{}
+\begin{center}
+\renewcommand{\arraystretch}{1.02}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Variável dependente & \multicolumn{2}{c}{Agricultura} & \multicolumn{2}{c}{Pastagem} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Regressor & (1) M1 Soja & (2) M2 Milho & (4) M1 Soja & (5) M2 Milho \\
+\midrule
+Log-preço da soja $\times$ aptidão & $0{,}0848^{\ast\ast}$ & -- & $0{,}3206^{\ast\ast\ast}$ & -- \\
+ & $(0{,}0358)$ &  & $(0{,}1016)$ &  \\
+ & $[0{,}0481]^{\ast}$ &  & $[0{,}1342]^{\ast\ast}$ &  \\
+\addlinespace[0.8mm]
+Log-preço do milho $\times$ aptidão & -- & $0{,}0519^{\ast\ast\ast}$ & -- & $0{,}4600^{\ast\ast\ast}$ \\
+ &  & $(0{,}0179)$ &  & $(0{,}1397)$ \\
+ &  & $[0{,}0277]^{\ast}$ &  & $[0{,}1943]^{\ast\ast}$ \\
+\midrule
+Pares município--ano ($N$) / Municípios & 2.767 / 134 & 2.767 / 134 & 2.767 / 134 & 2.767 / 134 \\
+$R^2$ \emph{within} & $0{,}0198$ & $0{,}0165$ & $0{,}0039$ & $0{,}0082$ \\
+EF Mun./Bioma$\times$Ano, tend.\ e chuva & Sim & Sim & Sim & Sim \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{2mm}
+\footnotesize
+\textbf{Leitura:} Em 2001--2024, os quatro diferenciais são positivos, mas na agricultura perdem precisão a 5\% sob agrupamento duplo, ao passo que a exposição cruzada na pastagem mantém $p<0{,}05$.
+
+\fonte{Recorte das cols.\ (1), (2), (4) e (5) de \texttt{tab\_quali2\_regressoes\_h1a} (M1 e M2 separadas; não somar). EP municipal entre parênteses () e duplo entre colchetes [] ($^{\ast}p<0{,}10$; $^{\ast\ast}p<0{,}05$; $^{\ast\ast\ast}p<0{,}01$). \hfill \btnapoio{ap:a3}{Apêndice A3}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 12 (25m) / QUADRO 10 (20m) — GRAFICO 1: HECTARES E TESTE DIRETO
+% =========================================================================
+\begin{frame}{Gráfico 1: magnitudes em hectares e teste direto entre destinos}
+\hypertarget{back:graf1}{}
+\begin{columns}[c]
+\begin{column}{.59\textwidth}
+  \begin{center}
+  \begin{tikzpicture}[x=0.55cm,y=0.72cm,font=\scriptsize]
+    \draw[gray!70] (-1.2,0)--(8.8,0);
+    \foreach \xv/\xl in {0/0, 2/2, 4/4, 6/6, 8/8} {
+      \draw[gray!22] (\xv,0)--(\xv,4.1);
+      \node[below] at (\xv,0) {$\xl$};
+    }
+    \draw[alerta!75,densely dashed] (0,0)--(0,4.1);
+
+    % Soja / agricultura
+    \node[anchor=east,align=right] at (-1.35,3.55) {Soja / lavoura};
+    \draw[grafite,solid,line width=0.8pt] (0.134,3.68)--(1.483,3.68);
+    \draw[grafite] (0.134,3.61)--(0.134,3.75) (1.483,3.61)--(1.483,3.75);
+    \fill[grafite] (0.809,3.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (-0.135,3.40)--(1.752,3.40);
+    \draw[azul] (-0.135,3.33)--(-0.135,3.47) (1.752,3.33)--(1.752,3.47);
+    \fill[azul] (0.809,3.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[right,font=\scriptsize] at (1.82,3.55) {$0{,}81$ ha};
+
+    % Soja / pastagem
+    \node[anchor=east,align=right] at (-1.35,2.55) {Soja / pastagem};
+    \draw[grafite,solid,line width=0.8pt] (1.140,2.68)--(4.971,2.68);
+    \draw[grafite] (1.140,2.61)--(1.140,2.75) (4.971,2.61)--(4.971,2.75);
+    \fill[grafite] (3.055,2.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (0.415,2.40)--(5.696,2.40);
+    \draw[azul] (0.415,2.33)--(0.415,2.47) (5.696,2.33)--(5.696,2.47);
+    \fill[azul] (3.055,2.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[right,font=\scriptsize] at (5.76,2.55) {$3{,}06$ ha};
+
+    % Milho / agricultura
+    \node[anchor=east,align=right] at (-1.35,1.55) {Milho / lavoura};
+    \draw[grafite,solid,line width=0.8pt] (0.158,1.68)--(0.831,1.68);
+    \draw[grafite] (0.158,1.61)--(0.158,1.75) (0.831,1.61)--(0.831,1.75);
+    \fill[grafite] (0.494,1.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (-0.051,1.40)--(1.039,1.40);
+    \draw[azul] (-0.051,1.33)--(-0.051,1.47) (1.039,1.33)--(1.039,1.47);
+    \fill[azul] (0.494,1.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[right,font=\scriptsize] at (1.10,1.55) {$0{,}49$ ha};
+
+    % Milho / pastagem
+    \node[anchor=east,align=right] at (-1.35,0.55) {Milho / pastagem};
+    \draw[grafite,solid,line width=0.8pt] (1.750,0.68)--(7.018,0.68);
+    \draw[grafite] (1.750,0.61)--(1.750,0.75) (7.018,0.61)--(7.018,0.75);
+    \fill[grafite] (4.384,0.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (0.570,0.40)--(8.198,0.40);
+    \draw[azul] (0.570,0.33)--(0.570,0.47) (8.198,0.33)--(8.198,0.47);
+    \fill[azul] (4.384,0.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[right,font=\scriptsize] at (6.75,1.02) {$4{,}38$ ha};
+
+    \node[below,align=center] at (3.6,-0.45) {ha por $10\text{ mil}$ ha nativos ($+10\%$ preço, $+1\text{ DP}$ aptidão)};
+  \end{tikzpicture}\par\vspace{1.2mm}
+  {\scriptsize
+  \tikz[baseline=-0.4ex]{\draw[grafite,line width=0.8pt] (0,0)--(0.45,0);\fill[grafite] (0.225,0) circle (1.5pt);} IC 95\% Municipal \quad
+  \tikz[baseline=-0.4ex]{\draw[azul,densely dashed,line width=0.8pt] (0,0)--(0.45,0);\fill[azul] (0.18,-1.5pt) rectangle (0.27,1.5pt);} IC 95\% Mun.\ + Ano (\texttt{ssc\_ols})
+  }
+  \end{center}
+\end{column}
+\begin{column}{.39\textwidth}
+  \subt{Interpretação de uma célula}
+  \footnotesize
+  Para $+10\%$ no preço e $+1\text{ DP}$ de aptidão: $100\,\hat\beta_d\ln(1{,}10)$.\\
+  Soja / lavoura: $100\times0{,}0848\times\ln(1{,}10)\approx\mathbf{0{,}81}\text{ ha}$ ($\approx 7{,}2\%$ da média agrícola, vs.\ $2{,}6\%$ na pastagem).
+
+  \vspace{3.5mm}
+  \subt{Teste direto (lavoura $-$ pastagem)}
+  \footnotesize
+  Uma barra maior não prova diferença:
+  \begin{itemize}\setlength{\itemsep}{0.8mm}
+    \item \textbf{Soja:} $-2{,}25$~ha ($p_{\text{mun}}=0{,}0145$; $p_{\text{duplo}}=0{,}1231$)
+    \item \textbf{Milho:} $-3{,}89$~ha ($p_{\text{mun}}=0{,}0034$; $p_{\text{duplo}}=0{,}0513$)
+  \end{itemize}
+  A 5\% sob cluster duplo, não rejeita igualdade.
+\end{column}
+\end{columns}
+
+\fonte{Adaptado de \texttt{graf\_quali2\_h1a\_destinos} (\texttt{tabela\_ponte}) e \texttt{tab\_quali2\_destinos\_conjunto}, Painel A ($N=2.767$). \hfill \btnapoio{ap:a3}{Apêndice A3}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 13 (25m) / QUADRO 11 (20m) — GRAFICO 2: POS-2005
+% =========================================================================
+\begin{frame}{Gráfico 2: comparação entre 2001--2024 e 2006--2024}
+\hypertarget{back:janelas}{}
+\begin{columns}[c]
+\begin{column}{.56\textwidth}
+  \begin{center}
+  \begin{tikzpicture}[x=2.15cm,y=0.72cm,font=\scriptsize]
+    \draw[gray!70] (-0.5,0)--(1.95,0);
+    \foreach \xv/\xl in {-0.5/{-0,5}, 0/0, 0.5/{0,5}, 1/1, 1.5/{1,5}} {
+      \draw[gray!22] (\xv,0)--(\xv,4.1);
+      \node[below] at (\xv,0) {$\xl$};
+    }
+    \draw[alerta!75,densely dashed] (0,0)--(0,4.1);
+
+    % Soja 2001-2024
+    \node[anchor=east,align=right] at (-0.54,3.55) {Soja 2001--2024};
+    \draw[grafite,solid,line width=0.8pt] (0.134,3.68)--(1.483,3.68);
+    \draw[grafite] (0.134,3.61)--(0.134,3.75) (1.483,3.61)--(1.483,3.75);
+    \fill[grafite] (0.809,3.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (-0.139,3.40)--(1.757,3.40);
+    \draw[azul] (-0.139,3.33)--(-0.139,3.47) (1.757,3.33)--(1.757,3.47);
+    \fill[azul] (0.809,3.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[above,font=\scriptsize] at (0.81,3.73) {$0{,}81$};
+
+    % Soja 2006-2024
+    \node[anchor=east,align=right] at (-0.54,2.55) {Soja 2006--2024};
+    \draw[grafite,solid,line width=0.8pt] (-0.220,2.68)--(0.092,2.68);
+    \draw[grafite] (-0.220,2.61)--(-0.220,2.75) (0.092,2.61)--(0.092,2.75);
+    \fill[grafite] (-0.064,2.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (-0.363,2.40)--(0.235,2.40);
+    \draw[azul] (-0.363,2.33)--(-0.363,2.47) (0.235,2.33)--(0.235,2.47);
+    \fill[azul] (-0.064,2.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[right,font=\scriptsize,text=alerta] at (0.27,2.55) {$-0{,}06$ ha};
+
+    % Milho 2001-2024
+    \node[anchor=east,align=right] at (-0.54,1.55) {Milho 2001--2024};
+    \draw[grafite,solid,line width=0.8pt] (0.158,1.68)--(0.831,1.68);
+    \draw[grafite] (0.158,1.61)--(0.158,1.75) (0.831,1.61)--(0.831,1.75);
+    \fill[grafite] (0.494,1.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (-0.052,1.40)--(1.041,1.40);
+    \draw[azul] (-0.052,1.33)--(-0.052,1.47) (1.041,1.33)--(1.041,1.47);
+    \fill[azul] (0.494,1.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[above,font=\scriptsize] at (0.49,1.73) {$0{,}49$};
+
+    % Milho 2006-2024
+    \node[anchor=east,align=right] at (-0.54,0.55) {Milho 2006--2024};
+    \draw[grafite,solid,line width=0.8pt] (-0.186,0.68)--(0.110,0.68);
+    \draw[grafite] (-0.186,0.61)--(-0.186,0.75) (0.110,0.61)--(0.110,0.75);
+    \fill[grafite] (-0.038,0.68) circle (1.8pt);
+    \draw[azul,densely dashed,line width=0.8pt] (-0.235,0.40)--(0.159,0.40);
+    \draw[azul] (-0.235,0.33)--(-0.235,0.47) (0.159,0.33)--(0.159,0.47);
+    \fill[azul] (-0.038,0.40) ++(-1.6pt,-1.6pt) rectangle ++(3.2pt,3.2pt);
+    \node[right,font=\scriptsize,text=alerta] at (0.20,0.55) {$-0{,}04$ ha};
+
+    \node[below,align=center] at (0.72,-0.45) {ha / 10 mil ha nativos (lavouras, IC 95\%)};
+  \end{tikzpicture}\par\vspace{1.2mm}
+  {\scriptsize
+  \tikz[baseline=-0.4ex]{\draw[grafite,line width=0.8pt] (0,0)--(0.45,0);\fill[grafite] (0.225,0) circle (1.5pt);} IC 95\% Mun.\quad
+  \tikz[baseline=-0.4ex]{\draw[azul,densely dashed,line width=0.8pt] (0,0)--(0.45,0);\fill[azul] (0.18,-1.5pt) rectangle (0.27,1.5pt);} IC 95\% Mun.+Ano (\texttt{comparar\_inferencia})
+  }
+  \end{center}
+\end{column}
+\begin{column}{.41\textwidth}
+  \subt{Pastagem em 2006--2024 ($N=2.189$)}
+  \footnotesize
+  Em regressões próprias de \texttt{tab\_quali2\_robustez\_pastagem}:
+  \begin{itemize}\setlength{\itemsep}{0.9mm}
+    \item \textbf{Soja $\times$ pastagem:} $+5{,}29$~ha ($\hat\beta=0{,}5546^{\ast\ast}$)
+    \item \textbf{Milho $\times$ pastagem:} $+5{,}64$~ha ($\hat\beta=0{,}5921^{\ast\ast}$)
+  \end{itemize}
+  Ambos excluem zero sob agrupamento duplo.
+
+  \vspace{3mm}
+  \textbf{Leitura:} as janelas se sobrepõem; após 2005 o gradiente agrícola zera, enquanto a exposição cruzada nas pastagens persiste (inclusive em degrau de 2005 e winsorização).
+\end{column}
+\end{columns}
+
+\fonte{Convenção: Gráfico 1 usa \texttt{tabela\_ponte} (\texttt{ssc\_ols}, $-0{,}135$ a $1{,}752$); Gráfico 2 usa \texttt{comparar\_inferencia} ($-0{,}139$ a $1{,}757$); mesmo ponto ($0{,}81$). \hfill \btnapoio{ap:a4}{Apêndice A4}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 14 (25m) / QUADRO 12 (20m) — BIOMAS E LIMITES DO PANTANAL
+% =========================================================================
+\begin{frame}{Heterogeneidade entre biomas: Amazônia, Cerrado e Pantanal}
+\hypertarget{back:biomas}{}
+\begin{columns}[T]
+\begin{column}{.52\textwidth}
+  \subt{Contraste agrícola Amazônia $-$ Cerrado (2006--2011)}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item Na vigência inicial da Moratória da Soja, a estabilidade estadual média oculta sinais opostos:
+    \item \textbf{Soja:} $-0{,}0655$ (Amaz.) vs.\ $+0{,}0463$ (Cerr.) $\Rightarrow$ contraste $-0{,}1118$ ($p_{\text{Holm}}=0{,}0300$ mun.; $0{,}0759$ duplo).
+    \item \textbf{Milho:} $-0{,}1144$ (Amaz.) vs.\ $+0{,}0386$ (Cerr.) $\Rightarrow$ contraste $-0{,}1530$ ($p_{\text{Holm}}=0{,}1234$ mun.; $0{,}0044$ duplo).
+    \item Em 2012--2024, os contrastes convergem perto de zero ($+0{,}0100$ soja; $-0{,}0174$ milho).
+  \end{itemize}
+\end{column}
+\begin{column}{.45\textwidth}
+  \subt{Limites de identificação e Pantanal}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item Variação frente a 2001--2005 imprecisa ($p_{\text{mun}}=0{,}4152$ soja; $0{,}6835$ milho).
+    \item Correlação soja--milho de $0{,}9477$ (2006--2011) dificulta isolar a restrição comercial só da soja.
+    \item \textbf{Pantanal:} apenas 3 municípios predominantes ($52$ pares); analisado por frações territoriais contínuas em 2001--2024 ($-0{,}1203$ milho agrícola, $p_{\text{duplo}}=0{,}0253$).
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Separa-se \textbf{bioma predominante} (efeito fixo e regime) de \textbf{frações territoriais} contínuas. Não atribui efeito causal isolado à Moratória ou Código Florestal. \hfill \btnapoio{ap:a4}{Apêndice A4}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 15 (apenas 25m) — H1b: EQUACAO E SELECAO AMOSTRAL
+% =========================================================================
+\iflongversion
+\begin{frame}{H1b: especificação institucional e seleção do recorte fiscal}
+\hypertarget{back:h1b-eq}{}
+\footnotesize
+\[
+  Y^d_{mt} = \text{H1a} + \phi_1 \mathrm{Inst}_{m,t-1} + \phi_2 (p_{j,t-1}\mathrm{Inst}_{m,t-1}) + \phi_3 (Z_{jm}\mathrm{Inst}_{m,t-1}) + \delta_d (p_{j,t-1} Z_{jm} \mathrm{Inst}_{m,t-1})
+\]
+{\scriptsize Em que $\mathrm{Inst}_{m,t-1} = \ln(1+n_{m,t-1})$ (autos de Flora ou novos embargos). A inclinação por $1\text{ DP}$ de aptidão passa a $\beta_d + \delta_d\,\mathrm{Inst}_{m,t-1}$.}
+
+\vspace{2.5mm}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{Distinção entre $\delta_d$ e $\phi_2$}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{$\delta_d$ (teste principal de H1b):} avalia se a fiscalização reduz a \emph{diferença} de inclinação entre áreas mais e menos aptas ($\delta_d < 0$).
+    \item \textbf{$\phi_2$ (aptidão média $Z=0$):} capta mudança da inclinação aos preços mantendo a aptidão fixa.
+    \item A defasagem em $t-1$ não elimina o direcionamento das operações a áreas sob pressão.
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{Efeito da composição amostral ($2.767 \rightarrow 1.125$)}
+  \footnotesize
+  Reestimar H1a nos $1.125$ pares elegíveis de Flora (apenas $38$ em 2002--2005), antes de incluir o IBAMA:
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{Agr.\ soja ($\beta$):} cai de $0{,}0848^{\ast\ast}$ para $0{,}0230$ (EP $0{,}0544$).
+    \item \textbf{Agr.\ milho ($\beta$):} cai de $0{,}0519^{\ast\ast\ast}$ para $0{,}0126$ (EP $0{,}0222$).
+    \item Taxa agrícola média cai de $0{,}1368$ para $0{,}0768$~p.p.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Equação (5) de \texttt{3\_econometrics\_strategy.tex} e \texttt{tab\_quali2\_ponte\_fiscal}. Embargos cobrem 2001--2024 e permitem comparar amostras. \hfill \btnapoio{ap:a5}{Apêndice A5}}
+\end{frame}
+\fi
+
+% =========================================================================
+% QUADRO 16 (25m) / QUADRO 13 (20m) — TABELA 2: H1b FLORA E INCERTEZA
+% =========================================================================
+\begin{frame}{Tabela 2: fiscalização (Autos de Flora), incerteza e sinal em $Z=0$}
+\hypertarget{back:h1b}{}
+\iflongversion\else
+\scriptsize
+\[
+  Y^d_{mt} = \text{H1a} + \phi_1\mathrm{Inst}_{m,t-1} + \phi_2(p_{j,t-1}\mathrm{Inst}_{m,t-1}) + \phi_3(Z_{jm}\mathrm{Inst}_{m,t-1}) + \delta_d(p_{j,t-1} Z_{jm}\mathrm{Inst}_{m,t-1})
+\]
+{\scriptsize $\mathrm{Inst}_{m,t-1}=\ln(1+n_{m,t-1})$. A seleção $2.767\rightarrow 1.125$ já reduz $\beta_{\text{agr}}$ para $0{,}0230$ (soja) e $0{,}0126$ (milho) antes da fiscalização.\par\vspace{1.2mm}}
+\fi
+
+\begin{center}
+\renewcommand{\arraystretch}{1.0}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Variável dependente & \multicolumn{2}{c}{Agricultura} & \multicolumn{2}{c}{Pastagem} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Regressor (Autos de Flora em $t-1$) & (1) Soja & (2) Milho & (3) Soja & (4) Milho \\
+\midrule
+Interação tripla: $p \times Z \times \mathrm{Inst}$ ($\delta_d$) & $-0{,}0062$ & $-0{,}0014$ & $-0{,}0958$ & $-0{,}1647$ \\
+ & $(0{,}0121)$ & $(0{,}0124)$ & $(0{,}0756)$ & $(0{,}1263)$ \\
+ & $[0{,}0171]^{\dagger}$ & $[0{,}0114]^{\dagger}$ & $[0{,}0886]$ & $[0{,}1228]$ \\
+\addlinespace[0.6mm]
+Preço $\times$ fiscalização em $Z=0$ ($\phi_2$) & $0{,}0576^{\ast\ast}$ & $0{,}0358^{\ast}$ & $-0{,}3513^{\ast\ast\ast}$ & $-0{,}2793^{\ast\ast\ast}$ \\
+ & $(0{,}0252)$ & $(0{,}0193)$ & $(0{,}1197)$ & $(0{,}1010)$ \\
+\midrule
+Pares ($N=1.125$), mun.\ ($123$), $\beta_d,\phi_1,\phi_3$, EF e controles & Sim & Sim & Sim & Sim \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1.2mm}
+\footnotesize
+\textbf{Leitura:} Os 4 ICs de $\delta_d$ incluem zero; nos 20 testes de F2 (autos e embargos), $p_{\text{Holm}}=1{,}0000$. Em $Z=0$, $\hat\phi_2$ na pastagem é negativo e robusto ($p<0{,}05$ nas 3 covariâncias; $-2{,}32$ e $-1{,}85$~ha), sem confirmar a interação tripla.
+
+\fonte{Recorte de \texttt{tab\_quali2\_regressoes\_h1b} Painel A e \texttt{tab\_quali2\_modulacao}. $^{\dagger}$ Regularização PSD da covariância dupla. \hfill \btnapoio{ap:a5}{Apêndice A5}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 17 (25m) / QUADRO 14 (20m) — EXPLICACOES CONCORRENTES
+% =========================================================================
+\begin{frame}{Explicações concorrentes e limites à inferência causal}
+\hypertarget{back:objecoes}{}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{1. Placebo temporal ($t+1$)}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.1mm}
+    \item Com $t-1$ e $t+1$ juntos ($N=2.633$), na agricultura o preço futuro retém significância após Holm ($0{,}0844^{\ast\ast}$ soja; $0{,}1026^{\ast\ast\ast}$ milho).
+    \item Na pastagem, $t-1$ permanece positivo ($0{,}4493^{\ast\ast\ast}$ e $0{,}5553^{\ast\ast\ast}$), mas $t+1$ negativo ($-0{,}4189$ soja) reflete persistência cíclica.
+    \item A defasagem isolada não prova causalidade anual de choques específicos.
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{2. Canal da pastagem e fiscalização endógena}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.1mm}
+    \item \textbf{Expectativa fundiária vs.\ deslocamento:} abrir pastagem pode antecipar lavoura futura ou absorver rebanho deslocado. \emph{Sem histórico por parcela e movimentação bovina, ambos seguem compatíveis.}
+    \item \textbf{Direcionamento estatal:} fiscalização reage a frentes ativas (isolamento causal requer instrumento exógeno, como nuvens em Assunção et al., 2023).
+    \item \textbf{Carne bovina:} falta medida equivalente de aptidão pastoril.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Evitam-se extrapolações causais; resultados documentam associações condicionais heterogêneas. \hfill \btnapoio{ap:a6}{Apêndice A6}}
+\end{frame}
+
+% =========================================================================
+% QUADRO 18 (25m) / QUADRO 15 (20m) — AVANCO CIENTIFICO E IMPLICACOES
+% =========================================================================
+\begin{frame}{Avanço na literatura e implicações práticas}
+\hypertarget{back:repercussao}{}
+\begin{columns}[T]
+\begin{column}{.46\textwidth}
+  \subt{Avanço científico}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{Primeiro destino:} mostra que o recuo pós-2005 ocorre na lavoura direta, mas a exposição aos grãos persiste na abertura de pastagens.
+    \item \textbf{Amadurecimento da fronteira:} concilia expansão do milho safrinha em áreas ocupadas com abertura extensiva em frentes nativas.
+    \item \textbf{Escala multi-bioma e rigor:} compara Amazônia, Cerrado e Pantanal sob múltiplos testes (Holm) e covariâncias.
+  \end{itemize}
+\end{column}
+\begin{column}{.51\textwidth}
+  \subt{Implicações para cadeias, governo e conservação}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{Moratória da Soja e mercado:} focar apenas na lavoura direta amazônica deixa lacunas diante da abertura inicial como pastagem ($91{,}6\%$), covariação soja--milho e Cerrado ($35\%$ RL vs.\ $80\%$).
+    \item \textbf{Políticas públicas:} $\hat\phi_2<0$ na pastagem reforça coordenar comando e controle entre biomas, CAR, rastreabilidade pecuária, crédito rural e métricas independentes de esforço.
+    \item \textbf{Conservação:} redução da lavoura direta não implica estagnação da supressão nativa.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\fonte{Implicações derivadas como limites compatíveis com o painel observacional, sem imputar causalidade isolada à Moratória ou Código Florestal.}
+\end{frame}
+
+% =========================================================================
+% QUADRO 19 (25m) / QUADRO 16 (20m) — SINTESE, H2 E PROXIMA DECISAO
+% =========================================================================
+\begin{frame}{Resposta ao Artigo 1, agenda de H2 e próxima decisão da tese}
+\hypertarget{back:conclusao}{}
+\begin{columns}[T]
+\begin{column}{.47\textwidth}
+  \subt{Síntese dos resultados do Artigo 1}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{H1a parcial:} diferencial agrícola modesto antes de 2006; \textbf{exposição cruzada persistente} dos grãos na pastagem até 2024.
+    \item \textbf{H1b inconclusiva} na interação tripla ($\delta_d$); associação negativa complementar na pastagem em $Z=0$ ($\phi_2$).
+    \item Monitorar apenas o destino agrícola final deixa parte da pressão econômica fora do alcance.
+  \end{itemize}
+\end{column}
+\begin{column}{.50\textwidth}
+  \subt{Agenda de H2 e decisão sobre o Artigo 3}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1.2mm}
+    \item \textbf{Execução de H2:} (1) validar calendário histórico da soja; (2) parear mapa $t-2$ e chuva $100$~mm; (3) testar H2-a em suporte comum (Plano B: delimitar a Amazônia e Cerrado se faltar suporte no Pantanal).
+    \item \textbf{Artigo 3 (condicional):} só formalizar o modelo teórico de comensalismo se H2 confirmar retorno produtivo relevante da conservação frente ao custo de oportunidade medido em H1.
+  \end{itemize}
+\end{column}
+\end{columns}
+
+\vspace{4mm}
+\begin{center}
+\begin{minipage}{.94\textwidth}
+\small\textbf{Retomando a pergunta inicial:} \emph{o Artigo 1 mensurou o incentivo econômico de curto prazo para abrir a terra; cabe ao Artigo 2 investigar quanto vale produtivamente conservar vegetação diante de choques climáticos.}
+\end{minipage}
+\end{center}
+\end{frame}

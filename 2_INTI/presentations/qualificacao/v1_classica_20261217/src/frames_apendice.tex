@@ -1,0 +1,322 @@
+% !TeX encoding = UTF-8
+% Apendices tecnicos em Beamer padrao, organizados por pergunta de arguicao.
+\appendix
+\inappendixtrue
+
+\newcommand{\navap}[2]{%
+  \par\vfill\noindent{\fontsize{6.8}{8.0}\selectfont
+  \btnvoltar{#1}{#2}\hfill
+  \hyperlink{ap:a1}{\beamerbutton{A1 Lim.}}\,%
+  \hyperlink{ap:a2}{\beamerbutton{A2 Am.}}\,%
+  \hyperlink{ap:a3}{\beamerbutton{A3 M3}}\,%
+  \hyperlink{ap:a4}{\beamerbutton{A4 Bio.}}\,%
+  \hyperlink{ap:a5}{\beamerbutton{A5 H1b}}\,%
+  \hyperlink{ap:a6}{\beamerbutton{A6 Plac.}}\,%
+  \hyperlink{ap:a7}{\beamerbutton{A7 H2}}\,%
+  \hyperlink{ap:a8}{\beamerbutton{A8 Ref.}}}%
+}
+
+% =========================================================================
+% APENDICE A1 — ORIGEM DA TESE E LIMIAR MICROECONOMICO
+% =========================================================================
+\begin{frame}{Apêndice A1: origem da tese e limiar de decisão microeconômica}
+\hypertarget{ap:a1}{}
+\footnotesize
+\[
+  \Pi_{ijt} = P_{jt} Q_{ij} - c_j(w_t, d_{imt}) - \pi_{mt} S_{imt} - V_{it}^{\mathrm{nat}}
+  \qquad\Longrightarrow\qquad
+  P^*_{ijt} = \frac{C_{ijt} + \pi_{mt} S_{imt} + V_{it}^{\mathrm{nat}}}{Q_{ij}}
+\]
+{\scriptsize Equações (1) e (2) de \texttt{1\_literature\_review.tex}. Conversão ocorre se $\Pi_{ijt}>0$ e supera usos alternativos.}
+
+\vspace{2.5mm}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{Do comensalismo à estratégia em 2 elos}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item Em 2025 (\texttt{1\_Suyana/chap0}), o \emph{comensalismo econômico} propunha endogenizar serviços ecossistêmicos no cálculo privado.
+    \item Em 2026, optou-se por testar primeiro se incentivos e instituições dirigem a conversão (H1) e se o estoque prévio modera choques climáticos (H2).
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{Agregação municipal e papel de $\beta_d$ e $\phi_2$}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item $\partial P^*_{ijt}/\partial Q_{ij} < 0$: altas de preço viabilizam mais área onde o solo rende mais, condicionado ao estoque nativo próximo de $P^*_{ijt}$.
+    \item $\partial P^*_{ijt}/\partial \pi_{mt} = S_{imt}/Q_{ij} > 0$: sanções podem deslocar o nível médio ($\phi_2$ em $Z=0$) sem alterar igualmente a distância entre extremos ($\delta_d$).
+  \end{itemize}
+\end{column}
+\end{columns}
+\navap{back:tese}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A2 — SELECAO AMOSTRAL E DESCRITIVAS
+% =========================================================================
+\begin{frame}{Apêndice A2: funil amostral e estatísticas descritivas}
+\hypertarget{ap:a2}{}
+\begin{columns}[T]
+\begin{column}{.47\textwidth}
+  \subt{Seleção de pares município--ano}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{Grade inicial (141 mun.):} $3.384$ pares.
+    \item Exclui $612$ pares sem transição simultânea nos dois destinos $\rightarrow$ $2.772$ elegíveis.
+    \item Remove $5$ \emph{singletons} de FE $\rightarrow$ \textbf{2.767 pares (134 mun.)} na amostra ampla.
+    \item \textbf{Recorte Flora:} dos $2.772$, $1.140$ têm classificação temática completa em $t-1$ ($t=2001$ fora); remove $15$ \emph{singletons} $\rightarrow$ \textbf{1.125 pares (123 mun.)}, sendo $237$ zeros e $888$ positivos (2002--2024).
+  \end{itemize}
+\end{column}
+\begin{column}{.50\textwidth}
+  \setlength{\tabcolsep}{2.2pt}
+  \fontsize{7.3}{8.7}\selectfont
+  \subt{Escala e correlações (\texttt{tab\_quali2\_descritivas\_estimacao})}
+  \begin{tabular}{@{}lrrrr@{}}
+  \toprule
+  Variável & Média & DP & Zeros & Amostra \\
+  \midrule
+  Conv.\ agricultura (p.p.) & $0{,}1124$ & $0{,}3754$ & $9{,}6\%$ & 2.767 \\
+  Conv.\ pastagem (p.p.) & $1{,}1921$ & $1{,}4304$ & $0{,}0\%$ & 2.767 \\
+  Conv.\ agricultura (p.p.) & $0{,}0768$ & $0{,}2367$ & $5{,}6\%$ & 1.125 \\
+  Conv.\ pastagem (p.p.) & $0{,}9660$ & $1{,}2079$ & $0{,}0\%$ & 1.125 \\
+  Autos de Flora (cont.) & $8{,}58$ & $18{,}25$ & $21{,}1\%$ & 1.125 \\
+  Área embargos (mil ha) & $64{,}34$ & $3.359{,}15$ & $80{,}9\%$ & 2.767 \\
+  \bottomrule
+  \end{tabular}\par\vspace{2mm}
+  {\fontsize{7.6}{9.0}\selectfont\textbf{Correlações soja--milho (2.767):} preços nível $0{,}948$; aptidões $0{,}601$; exposição $p\times Z$ $0{,}554$. Área máxima de embargo: $176{,}7$ milhões ha.}
+\end{column}
+\end{columns}
+\navap{back:dados}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A3 — MODELOS INCREMENTAIS, M3 CONJUNTO E HOLM F1/F3
+% =========================================================================
+\begin{frame}{Apêndice A3: controles incrementais, modelo conjunto M3 e Holm}
+\hypertarget{ap:a3}{}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \scriptsize
+  \subt{Controles incrementais (ha/10 mil ha, $N=2.767$)}
+  \begin{tabular}{@{}lcccc@{}}
+  \toprule
+  Especificação & \multicolumn{2}{c}{Soja} & \multicolumn{2}{c}{Milho} \\
+  \cmidrule(lr){2-3}\cmidrule(l){4-5}
+   & Agr. & Past. & Agr. & Past. \\
+  \midrule
+  MQO interativo & $1{,}38$ & $5{,}09$ & $0{,}96$ & $4{,}40$ \\
+  F1: FE mun.\ + ano & $1{,}34$ & $5{,}26$ & $0{,}89$ & $4{,}47$ \\
+  F2: FE mun.\ + bioma$\times$ano & $1{,}39$ & $2{,}45$ & $1{,}08$ & $4{,}44$ \\
+  F3: F2 + tend.\ aptidão & $0{,}76$ & $2{,}97$ & $0{,}47$ & $4{,}35$ \\
+  F4: Referência (+ chuva) & $0{,}81$ & $3{,}06$ & $0{,}49$ & $4{,}38$ \\
+  \bottomrule
+  \end{tabular}\par\vspace{1.5mm}
+  {\fontsize{7.5}{9.0}\selectfont Na pastagem da soja, Bioma$\times$Ano reduz o diferencial em $53\%$ ($5{,}26 \rightarrow 2{,}45$).}
+\end{column}
+\begin{column}{.49\textwidth}
+  \scriptsize
+  \subt{Modelo conjunto M3 e covariâncias (\texttt{tab:q2-destinos-conjunto})}
+  \begin{tabular}{@{}lcccc@{}}
+  \toprule
+  Destino (M3) & Soja & $p_{\text{duplo}}$ & Milho & $p_{\text{duplo}}$ \\
+  \midrule
+  Agricultura & $0{,}0815^{\ast}$ & $0{,}1495$ & $0{,}0060$ & $0{,}8300$ \\
+  Pastagem & $0{,}1157$ & $0{,}3065$ & $0{,}3973^{\ast\ast\ast}$ & $0{,}0508$ \\
+  \bottomrule
+  \end{tabular}\par\vspace{2mm}
+  \begin{itemize}\setlength{\itemsep}{0.8mm}
+    \item \textbf{Wald conjunto M3 ($p$ duplo / HAC):} Agr.\ ($0{,}1702$ / $0{,}0848$); Past.\ ($0{,}0620$ / $0{,}0446$).
+    \item \textbf{H1a covariâncias agr.:} Soja $p=0{,}0909$ (duplo), $0{,}0274$ (HAC), $0{,}0366$ (DK); Milho $0{,}0741$, $0{,}0509$, $0{,}0647$.
+    \item \textbf{Holm F1 (mun., $m=6$):} Soja MT $0{,}0767$; Milho MT $0{,}0248$. \textbf{F3:} $0{,}0145$ / $0{,}0068$.
+  \end{itemize}
+\end{column}
+\end{columns}
+\navap{back:tab1}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A4 — BIOMAS, REGIMES E NOTA TECNICA DOS ICs
+% =========================================================================
+\begin{frame}{Apêndice A4: regimes, contrastes entre biomas e convenção dos gráficos}
+\hypertarget{ap:a4}{}
+\begin{columns}[T]
+\begin{column}{.56\textwidth}
+  \setlength{\tabcolsep}{1.6pt}
+  \fontsize{6.9}{8.3}\selectfont
+  \subt{Amazônia $-$ Cerrado na agricultura (\texttt{tab:q2-contrastes-biomas})}
+  \begin{tabular}{@{}llccc@{}}
+  \toprule
+  Regime / Teste & Grão & Dif. & $p_{\text{m}}$ & $p_{\text{H}}$ (M / D) \\
+  \midrule
+  2001--2005 & Soja & $0{,}1299$ & $0{,}650$ & $1{,}00$ / $1{,}00$ \\
+  2001--2005 & Milho & $0{,}0031$ & $0{,}993$ & $1{,}00$ / $1{,}00$ \\
+  2006--2011 & Soja & $-0{,}1118^{\ast\ast\ast}$ & $0{,}005$ & $0{,}030$ / $0{,}076$ \\
+  2006--2011 & Milho & $-0{,}1530^{\ast\ast}$ & $0{,}025$ & $0{,}123$ / $0{,}004$ \\
+  2012--2024 & Soja & $0{,}0100$ & $0{,}621$ & $1{,}00$ / $0{,}871$ \\
+  2012--2024 & Milho & $-0{,}0174$ & $0{,}574$ & $1{,}00$ / $0{,}784$ \\
+  $\Delta$(06--11 vs 01--05) & S / M & $-0{,}24$/$-0{,}16$ & $0{,}415$/$0{,}684$ & -- \\
+  Pantanal $-$ Cerrado & Milho & $-0{,}1203^{\ast\ast\ast}$ & $0{,}005$ & $p_{\text{d}}=0{,}0253$ \\
+  \bottomrule
+  \end{tabular}
+\end{column}
+\begin{column}{.42\textwidth}
+  \subt{Diferença nos IC duplos dos Gráficos 1 e 2}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item Notebook \texttt{v6}, modelo \texttt{fe\_agr\_soja\_F4}:
+    \item \textbf{Gráfico 1} usa \texttt{tabela\_ponte} (\texttt{ssc = ssc\_ols}): IC soja agr.\ $[-0{,}13469;\ 1{,}75187]$~ha.
+    \item \textbf{Gráfico 2} usa \texttt{comparar\_inferencia} (sem \texttt{ssc\_ols}): IC $[-0{,}13932;\ 1{,}75651]$~ha.
+    \item Mesmo ponto ($0{,}80859$~ha); não altera o teste a 5\%.
+    \item \textbf{Regimes Wald:} cluster duplo não rejeita igualdade nos 4 testes ($p>0{,}05$).
+  \end{itemize}
+\end{column}
+\end{columns}
+\navap{back:biomas}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A5 — H1b COMPLEMENTAR: EMBARGOS, HOLM F2 E PHI2
+% =========================================================================
+\begin{frame}{Apêndice A5: H1b complementar (embargos, Holm F2 e $\phi_2$ em $Z=0$)}
+\hypertarget{ap:a5}{}
+\begin{columns}[T]
+\begin{column}{.52\textwidth}
+  \setlength{\tabcolsep}{1.8pt}
+  \fontsize{7.2}{8.6}\selectfont
+  \subt{Família F2: 20 triplas $\delta_d$ (\texttt{embargos} e \texttt{holm})}
+  \begin{tabular}{@{}llccc@{}}
+  \toprule
+  Indicador / Amostra & Destino & Soja & Milho & $p_{\text{Holm}}$ \\
+  \midrule
+  Emb.\ contagem (2.767) & Agr. & $-0{,}0314$ & $0{,}0068$ & $1{,}0000$ \\
+  Emb.\ área log (2.767) & Agr. & $-0{,}0023$ & $0{,}0064$ & $1{,}0000$ \\
+  Emb.\ contagem (1.125) & Past. & $-0{,}0535$ & $-0{,}0704$ & $1{,}0000$ \\
+  Emb.\ área log (1.125) & Past. & $-0{,}0286$ & $-0{,}0704$ & $1{,}0000$ \\
+  \bottomrule
+  \end{tabular}\par\vspace{1.8mm}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{0.8mm}
+    \item Na escala linear, área de embargo inclui registro extremo de $176{,}7$ milhões ha; no $\ln(1+x)$, todos os ICs na pastagem abrangem zero.
+    \item Em $t-2$ ou com $Y_{t-1}$ (sujeito a viés de Nickell), atenuações desaparecem.
+  \end{itemize}
+\end{column}
+\begin{column}{.45\textwidth}
+  \scriptsize
+  \subt{Painel C (\texttt{tab:q2-modulacao}): $\hat\phi_2$ em $Z=0$}
+  \begin{tabular}{@{}lcccc@{}}
+  \toprule
+  Destino / Grão & $\hat\phi_2$ & $p_{\text{mun}}$ & $p_{\text{duplo}}$ & $p_{\text{HAC}}$ \\
+  \midrule
+  Agr.\ Soja & $0{,}0576$ & $0{,}0243$ & $0{,}0914^{\dagger}$ & $0{,}1709$ \\
+  Agr.\ Milho & $0{,}0358$ & $0{,}0658$ & $0{,}0901^{\dagger}$ & $0{,}1515$ \\
+  Past.\ Soja & $-0{,}3513$ & $0{,}0040$ & $0{,}0107$ & $0{,}0003$ \\
+  Past.\ Milho & $-0{,}2793$ & $0{,}0066$ & $0{,}0159$ & $0{,}0015$ \\
+  \bottomrule
+  \end{tabular}\par\vspace{2mm}
+  \footnotesize De 0 a 1 auto na pastagem em $Z=0$: $-2{,}32$~ha (soja) e $-1{,}85$~ha (milho) para $+10\%$ no preço. Teste fora de F2; não confirma $\delta_d$ nem isola causalidade.
+\end{column}
+\end{columns}
+\navap{back:h1b}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A6 — PLACEBO TEMPORAL E LIMITES DA PECUARIA
+% =========================================================================
+\begin{frame}{Apêndice A6: placebo temporal ($t+1$), carne bovina e preços relativos}
+\hypertarget{ap:a6}{}
+\begin{columns}[T]
+\begin{column}{.50\textwidth}
+  \setlength{\tabcolsep}{2.0pt}
+  \fontsize{7.3}{8.7}\selectfont
+  \subt{Preços $t-1$ e $t+1$ juntos ($N=2.633$, \texttt{tab:q2-temporal-extra})}
+  \begin{tabular}{@{}llccc@{}}
+  \toprule
+  Destino & Cultura & $t-1$ & $t+1$ & $p_{\text{Holm}}$ ($t+1$) \\
+  \midrule
+  Agricultura & Soja & $0{,}0559^{\ast\ast}$ & $0{,}0844^{\ast\ast}$ & $0{,}0412$ \\
+  Agricultura & Milho & $0{,}0198^{\ast\ast}$ & $0{,}1026^{\ast\ast\ast}$ & $0{,}0038$ \\
+  Pastagem & Soja & $0{,}4493^{\ast\ast\ast}$ & $-0{,}4189^{\ast}$ & $0{,}1208$ \\
+  Pastagem & Milho & $0{,}5553^{\ast\ast\ast}$ & $-0{,}3170^{\ast}$ & $0{,}1208$ \\
+  \bottomrule
+  \end{tabular}\par\vspace{1.8mm}
+  {\fontsize{7.5}{9.0}\selectfont Na pastagem da soja, o módulo de $t+1$ aproxima-se do de $t-1$, indicando persistência cíclica das cotações (Goldsmith-Pinkham et al., 2020).}
+\end{column}
+\begin{column}{.47\textwidth}
+  \subt{Carne bovina e razão soja/boi (\texttt{tab:ap-pecuaria})}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{Sem aptidão pastoril:} boi $\times H_m^{\mathrm{past}}$ ($-0{,}0022$) e boi $\times$ GAEZ soja ($0{,}0040$) são nulos na pastagem.
+    \item \textbf{Simetria rejeitada:} na agricultura, razão $\ln(P_{\text{soja}}/P_{\text{boi}}) \times Z$ dá $+0{,}0593^{\ast\ast}$, mas na forma irrestrita ambos são positivos ($0{,}0655^{\ast\ast}$ soja e $0{,}0872^{\ast\ast}$ boi; $|t|>2{,}12$ contra soma nula).
+    \item Contraste com Bragança (2018): exposições de cultivo/rebanho e perda florestal agregada vs.\ 1º destino.
+  \end{itemize}
+\end{column}
+\end{columns}
+\navap{back:objecoes}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A7 — ESPECIFICACAO FORMAL DE H2 (ARTIGO 2)
+% =========================================================================
+\begin{frame}{Apêndice A7: especificação formal do Artigo 2 (H2 e H2-a)}
+\hypertarget{ap:a7}{}
+\footnotesize
+\[
+  y_{it} = \alpha_i + \lambda_t + \theta E^{\mathrm{pre}}_{it} + \beta_D D_{it} + \beta_X X_{it} + \delta_D(D_{it}E^{\mathrm{pre}}_{it}) + \delta_X(X_{it}E^{\mathrm{pre}}_{it}) + \gamma'Z^{\mathrm{pre}}_{it} + u_{it}
+\]
+{\scriptsize Teste conjunto de $\delta_D=\delta_X=0$. Contraste percentual para $+10\text{ p.p.}$ de vegetação: $\Delta_q^{\%} = 100[\exp(0{,}10\,\delta_q)-1]$, $q\in\{D,X\}$.}
+
+\vspace{2.5mm}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+  \subt{Escala física comum e biomas}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item Padronizar chuva por DP local gera interação espúria se $\sigma_i^{\Omega}$ variar com $E_i$. Adota-se $\widetilde C_{it}=(P^{\Omega}_{it}-\mu_i^{\Omega})/100$ (em $100$~mm).
+    \item \textbf{H2-a:} interage indicadores $B_{ib}$ com clima, vegetação e suas interações (apenas 2 municípios pantaneiros no limiar de 80\%).
+  \end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+  \subt{Protocolo de robustez planejado}
+  \footnotesize
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item Precedência do mapa em $t-2$ se a janela agronômica iniciar em $t-1$.
+    \item Correspondência municipal para Boa Esperança do Norte (142 códigos vs.\ 141 na base vegetal).
+    \item Dependência espacial (Conley, 1999); defasagem preserva ordem temporal sem assegurar exogeneidade.
+  \end{itemize}
+\end{column}
+\end{columns}
+\navap{back:h2}{Voltar}
+\end{frame}
+
+% =========================================================================
+% APENDICE A8 — REFERENCIAS UTILIZADAS
+% =========================================================================
+\begin{frame}{Apêndice A8: referências citadas na qualificação}
+\hypertarget{ap:a8}{}
+\begin{columns}[T]
+\begin{column}{.52\textwidth}
+  \subt{Literatura presente no manuscrito}
+  \fontsize{7.4}{8.8}\selectfont
+  \begin{itemize}\setlength{\itemsep}{0.7mm}
+    \item Angelsen (2010); Pfaff (1999): fronteiras agrícolas e uso do solo.
+    \item Berman et al.\ (2023): preços agrícolas, aptidão e perda arbórea (\emph{JEEM}).
+    \item Bragança (2018); Macedo et al.\ (2012); Spera (2017): pastagens, soja e segunda safra.
+    \item Shimshack (2014); Sousa (2016): dissuasão e embargos em MT.
+    \item Harding, Herzberg e Kuralbayeva (2021); Heilmayr et al.\ (2020): Moratória da Soja.
+    \item Assunção, Gandour e Rocha (2023): DETER, nuvens e fiscalização (\emph{AEJ: Applied}).
+    \item Conley (1999); Goldsmith-Pinkham et al.\ (2020): inferência espacial e exposição.
+  \end{itemize}
+\end{column}
+\begin{column}{.45\textwidth}
+  \subt{Leitura externa complementar (fora do artigo)}
+  \fontsize{7.5}{9.0}\selectfont
+  \begin{itemize}\setlength{\itemsep}{0.9mm}
+    \item \textbf{Richards e Arima (2026):} \emph{High profits from soybean-corn agriculture are associated with increased land prices and deforestation rates in Mato Grosso's Amazon forests}. \emph{Communications Earth \& Environment}, v.~7, art.~222. DOI: \texttt{10.1038/s43247-025-03172-6}.
+    \item Contextualização externa para a arguição sobre valorização fundiária; não integra a bibliografia do Artigo 1.
+  \end{itemize}
+  \vspace{2mm}
+  {\fontsize{7.3}{8.7}\selectfont\textbf{Bases:} MapBiomas 10.1; GAEZ v4; Banco Mundial; BLS/FRED; CHIRPS v2; IBAMA; PAM/IBGE; Malha IBGE 2019/2023.}
+\end{column}
+\end{columns}
+\navap{back:literatura}{Voltar}
+\end{frame}
