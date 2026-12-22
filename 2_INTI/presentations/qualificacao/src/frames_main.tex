@@ -356,32 +356,37 @@ Testa modulação conjunta com autos/embargos do IBAMA em \textbf{3 biomas cont�
 % =========================================================================
 \begin{frame}{Estratégia econométrica de H1a e fonte de identificação}
 \hypertarget{back:h1a}{}
-\footnotesize
+\fontsize{7.4}{8.8}\selectfont
 \[
-  Y^d_{mt} = \alpha_m + \lambda_{b(m),t} + \beta_d (p_{j,t-1} Z_{jm}) + \gamma_d (Z_{jm}\tau_t) + \rho_d R_{mt} + \varepsilon^d_{mt}
+  \underbrace{Y^d_{mt}}_{\text{taxa bruta (p.p.)}}
+  = \underbrace{\alpha_m}_{\text{mun.}}
+  + \underbrace{\lambda_{b(m),t}}_{\text{bioma}\times\text{ano}}
+  + \underbrace{\beta_d\,(p_{j,t-1} Z_{jm})}_{\text{choque }\ln P\;\times\;\text{aptidão DP}}
+  + \underbrace{\gamma_d\,(Z_{jm}\tau_t)}_{\text{tendência p/ aptidão}}
+  + \underbrace{\rho_d\,R_{mt}}_{\text{chuva }100\text{ mm}}
+  + \varepsilon^d_{mt}
 \]
-{\scriptsize Em que $p_{j,t-1} = \ln P_{j,t-1}$ centrado (2001--2024), $Z_{jm}$ padronizado (141 mun.), $\tau_t$ é tendência linear e $R_{mt}$ é anomalia de precipitação. Regressões separadas por grão $j$ e destino $d$ por MQO em níveis, peso igual por par.}
+{\scriptsize Regressões separadas por grão $j$ e destino $d$ (MQO, peso igual por par). $p_{j,t-1}=\ln P_{j,t-1}$ centrado; $Z_{jm}$ padronizado ($141$ mun.); $\tau_t=(t-2001)/10$ (décadas).}
 
-\vspace{2.5mm}
+\vspace{2.0mm}
 \begin{columns}[T]
 \begin{column}{.49\textwidth}
-  \subt{O que os efeitos fixos absorvem}
-  \footnotesize
-  \begin{itemize}\setlength{\itemsep}{1.1mm}
-    \item $\alpha_m$: absorve o nível de $Z_{jm}$, relevo e distância fixa aos portos tradicionais.
-    \item $\lambda_{b(m),t}$: absorve o preço comum $p_{j,t-1}$, câmbio e choques anuais por bioma predominante.
-    \item \textbf{Identificação de $\beta_d$:} contraste entre municípios do \textbf{mesmo bioma} sob o mesmo preço anual conforme $Z_{jm}$.
-    \item \textbf{Limite:} não identifica o efeito absoluto da alta de preço sobre o desmatamento agregado.
-  \end{itemize}
+  \subt{Como a comparação identifica $\beta_d$}
+  \fontsize{7.5}{9.0}\selectfont
+  \begin{enumerate}\setlength{\itemsep}{1.0mm}
+    \item \textbf{Efeitos fixos (níveis em p.p., via dummies $0/1$):} $\alpha_m$ absorve atributos fixos (nível de $Z_{jm}$, portos antigos); $\lambda_{b(m),t}$ absorve o preço anual $p_{j,t-1}$, câmbio e choques do bioma.
+    \item \textbf{Variação identificadora de $\beta_d$:} dentro do \textbf{mesmo bioma e ano}, testa se municípios mais aptos respondem mais à mesma alta de preço.
+    \item \textbf{Tendência $\gamma_d(Z_{jm}\tau_t)$:} separa oscilações de preço de trajetórias lineares distintas entre áreas aptas e inaptas.
+  \end{enumerate}
 \end{column}
 \begin{column}{.48\textwidth}
-  \subt{Inferência e ameaças residuais}
-  \footnotesize
-  \begin{itemize}\setlength{\itemsep}{1.1mm}
-    \item \textbf{Tendência $\gamma_d Z_{jm}\tau_t$:} acomoda trajetórias distintas entre áreas aptas e inaptas.
-    \item \textbf{Covariância:} cluster municipal (correlação serial) vs.\ cluster duplo mun.+ano (choques anuais comuns; $24$ anos amplo / $23$ fiscal).
-    \item \textbf{Ameaças:} crédito rural local ou infraestrutura logística correlacionados ao ciclo $\times$ aptidão.
-  \end{itemize}
+  \subt{Limites, inferência e ameaças residuais}
+  \fontsize{7.5}{9.0}\selectfont
+  \begin{enumerate}\setlength{\itemsep}{1.0mm}
+    \item \textbf{Limite de escopo:} identifica o diferencial de inclinação ($\beta_d$) entre aptidões, \textbf{não} o volume total causado por um choque comum.
+    \item \textbf{Inferência:} contrasta cluster municipal (correlação serial local) com cluster duplo mun.$+$ano (choques anuais comuns; $24$ anos amplo / $23$ fiscal).
+    \item \textbf{Ameaças em aberto:} fatores variantes no tempo ligados ao ciclo e à aptidão (crédito rural local, logística).
+  \end{enumerate}
 \end{column}
 \end{columns}
 

@@ -124,6 +124,7 @@ Sob esses princípios, aplicam-se integralmente a este trabalho as seguintes sal
 - **Responsabilidade e proteção de dados:** o autor responde integralmente pela exatidão, originalidade e conformidade ética e jurídica do conteúdo apresentado, inclusive quanto à proteção e privacidade de dados nos termos da Lei Geral de Proteção de Dados (LGPD).
 
 <!-- ***
-SUYANA: Esperança
-INTI  : Sol
+SUYANA : Esperança
+INTI   : Sol
+KILLA  : Lua
 -->

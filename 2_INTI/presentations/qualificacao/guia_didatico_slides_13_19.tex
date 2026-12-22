@@ -1,0 +1,475 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage[left=1.25cm,right=1.25cm,top=1.05cm,bottom=1.0cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+
+\definecolor{verde}{HTML}{24574D}
+\definecolor{verdeclaro}{HTML}{EDF3F1}
+\definecolor{cinzatexto}{HTML}{334155}
+\definecolor{cinzaborda}{HTML}{CBD5E1}
+\definecolor{alerta}{HTML}{9B2C2C}
+\definecolor{alertaclaro}{HTML}{FFF5F5}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\setlist[itemize]{leftmargin=1.1em, itemsep=1.5pt, topsep=1pt, parsep=0pt}
+
+\newcommand{\slidebanner}[2]{%
+  \noindent\colorbox{verde}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \color{white}\normalsize\bfseries #1 \hfill \normalfont\footnotesize #2%
+    }%
+  }\par\vspace{5pt}%
+}
+
+\newcommand{\ideiacentral}[1]{%
+  \noindent\colorbox{verdeclaro}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \small\textcolor{verde}{\textbf{Ideia central para a banca:}} \textcolor{cinzatexto}{#1}%
+    }%
+  }\par\vspace{5pt}%
+}
+
+\newcommand{\onde}[2]{%
+  \textcolor{verde}{\textbf{#1}}\par\vspace{1pt}%
+  {\footnotesize\textcolor{cinzatexto}{#2}}%
+}
+
+\newcommand{\caixasrodape}[3]{%
+  \vspace{5pt}%
+  \noindent\begin{tabularx}{\textwidth}{@{}Y@{\hspace{8pt}}Y@{}}
+    \colorbox{alertaclaro}{%
+      \parbox[t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \footnotesize\textcolor{alerta}{\textbf{Armadilha (o que NÃO dizer):}}\par\vspace{2pt}%
+        \textcolor{cinzatexto}{#1}%
+      }%
+    } &
+    \colorbox{verdeclaro}{%
+      \parbox[t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \footnotesize\textcolor{verde}{\textbf{Se a banca perguntar:}}\par\vspace{2pt}%
+        \textcolor{cinzatexto}{#2}%
+      }%
+    }
+  \end{tabularx}\par\vspace{4pt}%
+  \noindent\textcolor{verde}{\textbf{Ponte para o próximo slide:}} {\small\textcolor{cinzatexto}{#3}}%
+}
+
+\begin{document}
+
+% =====================================================================
+% PÁGINA 1: SLIDE 13 / 22
+% =====================================================================
+\slidebanner{Slide 13/22: Estratégia econométrica de H1a e fonte de identificação}{qualificacao\_25.pdf (Equação 4)}
+
+\ideiacentral{Não podemos estimar diretamente o efeito do preço internacional (porque todos os municípios enfrentam o mesmo preço no mesmo ano); então testamos se municípios com solo \textbf{mais apto} aceleram a abertura mais do que municípios menos aptos do \textbf{mesmo bioma e ano} quando o preço sobe.}
+
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Topo: equação e 5 chaves abaixo dos termos}{$Y^d_{mt}$, $\alpha_m$, $\lambda_{b(m),t}$, $\beta_d(p Z)$, $\gamma_d(Z\tau_t)$, $\rho_d R_{mt}$.}
+&
+\begin{itemize}
+  \item \textbf{Leia da esquerda para a direita} em linguagem econômica: ``O quanto da mata nativa vira lavoura ou pasto todo ano ($Y^d_{mt}$, em pontos percentuais do estoque inicial) depende de três blocos.''
+  \item Aponte \textbf{$\alpha_m$ e $\lambda_{b(m),t}$}: o primeiro segura tudo que é fixo no município (solo, distância histórica); o segundo absorve tudo que muda no ano por bioma (preço mundial, câmbio, clima macro, políticas gerais).
+  \item Aponte \textbf{$\beta_d(p_{j,t-1} Z_{jm})$}: ``Aqui mora H1a: quando o preço real defasado sobe, municípios com solo mais apto convertem mais?''
+  \item Aponte \textbf{$\gamma_d(Z_{jm}\tau_t)$ e $\rho_d R_{mt}$}: o primeiro tira a tendência linear própria de terras aptas; o segundo controla anomalias de chuva ($100$~mm).
+\end{itemize}
+\\
+\midrule
+\onde{2. Legenda logo abaixo da equação}{Escalas e peso igual por par.}
+&
+\begin{itemize}
+  \item Diga que cada combinação \textbf{grão $\times$ destino} roda uma regressão própria por MQO, com peso igual por par município--ano.
+  \item Traduza as escalas de memória pronta: $p_{j,t-1}$ está centrado na média; $Z_{jm}$ está em desvios-padrão da aptidão ($1\text{ DP} \approx 380\text{ kg/ha}$ na soja e $\approx 779\text{ kg/ha}$ no milho); $\tau_t$ está em décadas.
+\end{itemize}
+\\
+\midrule
+\onde{3. Caixa esquerda: ``Como a comparação identifica $\beta_d$''}{Itens 1, 2 e 3.}
+&
+\begin{itemize}
+  \item \textbf{Dê o exemplo concreto:} ``Imagine dois municípios vizinhos do mesmo bioma no mesmo ano. Os dois veem a mesma alta de preço lá fora. O efeito fixo de bioma$\times$ano limpa esse choque comum; o coeficiente $\beta_d$ mede exclusivamente a \textbf{diferença de resposta} ligada a ter 1 DP a mais de aptidão.''
+  \item Reforce o item 3: sem $\gamma_d(Z_{jm}\tau_t)$, qualquer tendência estrutural mais lenta em regiões férteis se misturaria com o ciclo de preços.
+\end{itemize}
+\\
+\midrule
+\onde{4. Caixa direita: ``Limites, inferência e ameaças residuais''}{Itens 1, 2 e 3 + botão Apêndice A3.}
+&
+\begin{itemize}
+  \item \textbf{Limite de escopo:} ``Isso mede o diferencial entre aptidões, não quantos hectares totais o choque causou no estado.''
+  \item \textbf{Duas réguas de erro-padrão:} cluster municipal (correlação ao longo do tempo no mesmo município) versus cluster duplo município$+$ano (choques anuais comuns, com apenas 24 anos no painel amplo e 23 no fiscal).
+  \item \textbf{Transparência:} o modelo não limpa choques locais que variem ao mesmo tempo em que o ciclo de preços e a aptidão (ex.: expansão focalizada de crédito rural ou nova logística).
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{NÃO diga} que $\alpha_m$ ou $\lambda_{b(m),t}$ são binários em sua interpretação: as \textit{dummies} são $0/1$, mas os níveis estimados de $\alpha_m$ e $\lambda_{b(m),t}$ saem em \textbf{pontos percentuais (p.p.)}, na mesma unidade de $Y^d_{mt}$.
+    \item \textbf{NÃO diga} que o modelo mede o efeito total (nível) da alta de preços no desmatamento.
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``Por que não manter o preço sem interação?''} Porque ele varia só no tempo e é perfeitamente colinear com $\lambda_{b(m),t}$.
+    \item \textbf{``E os dois grãos juntos (M3)?''} Estão no \textbf{Apêndice A3}, mas preços de soja e milho têm alta correlação temporal (discutido adiante).
+  \end{itemize}
+}{%
+  ``Com a régua definida, vamos ver o que os dados estimam para $\beta_d$ ao longo dos 24 anos completos na Tabela 1.''
+}
+
+\clearpage
+
+% =====================================================================
+% PÁGINA 2: SLIDE 14 / 22
+% =====================================================================
+\slidebanner{Slide 14/22: Tabela 1: preço real defasado $\times$ aptidão por primeiro destino (H1a)}{qualificacao\_25.pdf}
+
+\ideiacentral{Os quatro coeficientes são positivos, confirmando o sinal esperado de H1a na média de 2001--2024; contudo, na agricultura a precisão a 5\% some quando ligamos o cluster duplo, enquanto na \textbf{pastagem} a exposição cruzada aos preços dos grãos segue precisa a 5\%.}
+
+\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Cabeçalho da tabela: ``Agricultura'' vs. ``Pastagem'' e cols. (1), (2), (4), (5)}{Notar que faltam (3) e (6).}
+&
+\begin{itemize}
+  \item Oriente o olhar da banca antes de ler qualquer número: ``À esquerda está a conversão direta em \textbf{agricultura}; à direita, em \textbf{pastagem}.''
+  \item Avise de cara: ``Cada coluna é uma regressão separada: M1 só com soja e M2 só com milho. As colunas (3) e (6), que colocam os dois grãos juntos, estão no Apêndice A3 para não poluir a leitura.''
+\end{itemize}
+\\
+\midrule
+\onde{2. Lado esquerdo: Agricultura, cols. (1) e (2)}{Linha soja (\textbf{0,0848**}) e linha milho (\textbf{0,0519***}), olhando \texttt{()} vs. \texttt{[]}.}
+&
+\begin{itemize}
+  \item Aponte \textbf{0,0848**} na soja e \textbf{0,0519***} no milho: ``Na média de 2001--2024, municípios mais aptos abrem mais lavoura direta quando os preços sobem.''
+  \item Agora desça os olhos dos \textbf{parênteses \texttt{()}} para os \textbf{colchetes \texttt{[]}}: ``Olhem o contraste de inferência. Com erro-padrão só municipal, entre parênteses, ambos passam a 5\% e 1\%. Mas quando agrupamos por município \textbf{e ano}, nos colchetes ([0,0481]* e [0,0277]*), os dois caem para significância apenas marginal, a 10\%.''
+\end{itemize}
+\\
+\midrule
+\onde{3. Lado direito: Pastagem, cols. (4) e (5)}{\textbf{0,3206***} (soja) e \textbf{0,4600***} (milho), e colchetes \texttt{[]}.}
+&
+\begin{itemize}
+  \item Desloque o olhar para as duas colunas da direita: ``Aqui está a surpresa central da tabela. A resposta da abertura de \textbf{pastagem} ligada aos preços de soja e milho não só é maior em p.p. (0,3206 e 0,4600), como \textbf{mantém $p < 0{,}05$ mesmo nos colchetes} ([0,1342]** e [0,1943]**).''
+  \item Traduza o termo: ``Chamamos isso de \textbf{exposição cruzada}: o mercado de grãos está associado à abertura cujo primeiro uso observado é pastagem.''
+\end{itemize}
+\\
+\midrule
+\onde{4. Rodapé da tabela e bloco ``Leitura:''}{2.767 / 134, $R^2$ within, controles e nota.}
+&
+\begin{itemize}
+  \item Confirme a base comum: os quatro modelos usam exatamente os mesmos \textbf{2.767 pares e 134 municípios}, com efeitos fixos de município, bioma$\times$ano, tendência e chuva.
+  \item Use a frase de fechamento do próprio slide (\textbf{Leitura}): ``Sinais positivos nos quatro casos, precisão agrícola frágil sob cluster duplo, e exposição cruzada robusta na pastagem.''
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{NÃO some} as colunas M1 e M2 (os preços de soja e milho comovem e cada coluna entra sozinha; somar seria dupla contagem).
+    \item \textbf{NÃO diga} que a tabela prova que a pastagem reage ``mais'' que a agricultura: comparar $0{,}32$ vs. $0{,}08$ visualmente exige teste formal entre destinos (próximo slide!).
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``Por que o $R^2$ within é pequeno (0,004 a 0,020)?''} Porque $\alpha_m$ e $\lambda_{b(m),t}$ já absorveram quase toda a variação de nível; o $R^2$ within mede só o que sobra na interação após remover os efeitos fixos.
+    \item \textbf{``O que acontece no M3 com os dois grãos?''} \textbf{Apêndice A3}: soja e milho têm correlação de preço elevada no tempo, dividindo precisão.
+  \end{itemize}
+}{%
+  ``O que significa 0,0848 ou 0,3206 em tamanho econômico real? No Gráfico 1 eu traduzo esses coeficientes para hectares.''
+}
+
+\clearpage
+
+% =====================================================================
+% PÁGINA 3: SLIDE 15 / 22
+% =====================================================================
+\slidebanner{Slide 15/22: Gráfico 1: magnitudes em hectares e teste direto entre destinos}{qualificacao\_25.pdf (Gráfico 1)}
+
+\ideiacentral{Para um choque típico de $+10\%$ no preço e $+1$ DP de aptidão, os diferenciais são $0{,}81$ e $0{,}49$~ha na lavoura contra $3{,}06$ e $4{,}38$~ha na pastagem; porém, no teste direto entre destinos sob cluster duplo, a diferença ainda \textbf{não rejeita igualdade a 5\%}.}
+
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Canto superior direito: ``Interpretação de uma célula''}{Fórmula $100\,\hat{\beta}_d\,\ln(1{,}10)$ e exemplo Soja / lavoura.}
+&
+\begin{itemize}
+  \item Comece pelo lado direito para dar a régua ao público: ``Como traduzir a tabela para hectares concretos? Imagine que o preço real sobe \textbf{10\%} ($\ln(1{,}10) \approx 0{,}0953$) num município com \textbf{1 DP} a mais de aptidão, por cada \textbf{10 mil hectares} de vegetação nativa inicial.''
+  \item Leia o exemplo devagar apontando a conta: ``$100 \times 0{,}0848 \times \ln(1{,}10)$ dá \textbf{0,81 hectare} a mais de lavoura direta. Parece pouco em termos absolutos, mas equivale a cerca de \textbf{7,2\%} da abertura agrícola média da amostra, frente a \textbf{2,6\%} da média no caso da pastagem.''
+\end{itemize}
+\\
+\midrule
+\onde{2. Gráfico à esquerda: linha vermelha no 0, barras pretas (Mun.) e azuis tracejadas (Mun.+Ano)}{4 linhas: 0,81; 3,06; 0,49; 4,38 ha.}
+&
+\begin{itemize}
+  \item Aponte a legenda primeiro: linha preta contínua com círculo = IC 95\% municipal; linha azul tracejada com quadrado = IC 95\% duplo (município$+$ano). A linha vermelha vertical marca o \textbf{zero}.
+  \item Varra os quatro pontos de cima para baixo: na \textbf{soja}, 0,81~ha na lavoura e 3,06~ha na pastagem; no \textbf{milho}, 0,49~ha na lavoura e 4,38~ha na pastagem.
+  \item Destaque visual chave: ``Nas duas linhas de \textbf{lavoura}, o intervalo azul tracejado cruza a linha vermelha do zero ($-0{,}135$ a $1{,}752$ na soja; $-0{,}051$ a $1{,}039$ no milho). Nas duas de \textbf{pastagem}, ambos os intervalos ficam inteiros à direita do zero.''
+\end{itemize}
+\\
+\midrule
+\onde{3. Canto inferior direito: ``Teste direto (lavoura $-$ pastagem)''}{Subtítulo ``Uma barra maior não prova diferença'', valores $-2{,}25$~ha e $-3{,}89$~ha.}
+&
+\begin{itemize}
+  \item Antecipe o rigor econométrico antes que a banca pergunte: ``Um erro clássico é olhar uma barra que não cruza zero e concluir que ela é maior que outra que cruza. O correto é testar diretamente a \textbf{diferença entre os dois destinos}.''
+  \item Aponte os dois valores-$p$: ``Fazendo lavoura menos pastagem ($-2{,}25$~ha na soja e $-3{,}89$~ha no milho), com cluster municipal a diferença é significativa ($p = 0{,}0145$ e $0{,}0034$). Mas sob o cluster duplo conservador, passamos a $p = 0{,}1231$ na soja e $p = 0{,}0513$ no milho. Logo, a 5\% sob cluster duplo, não rejeitamos igualdade entre os destinos.''
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{NÃO diga} que a pastagem ``reage estatisticamente mais'' que a agricultura sob cluster duplo ($p = 0{,}1231$ e $0{,}0513$ não rejeitam igualdade a 5\%, embora o milho fique bem na borda).
+    \item \textbf{NÃO confunda} 0,81~ha com efeito municipal médio total: é diferença por \textbf{10 mil ha nativos iniciais}.
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``Por que 7,2\% na lavoura e só 2,6\% na pastagem se 3,06~ha > 0,81~ha?''} Porque a abertura média anual de pastagem na amostra é muitas vezes maior que a de agricultura direta! Em termos relativos à sua própria base, o pequeno ganho em lavoura pesa mais percentualmente.
+  \end{itemize}
+}{%
+  ``Olhamos até agora a média de 24 anos juntos. Mas essa associação na lavoura durou o período inteiro ou mudou depois de 2005? É o que o Gráfico 2 revela.''
+}
+
+\clearpage
+
+% =====================================================================
+% PÁGINA 4: SLIDE 16 / 22
+% =====================================================================
+\slidebanner{Slide 16/22: Gráfico 2: comparação entre 2001--2024 e 2006--2024}{qualificacao\_25.pdf (Gráfico 2)}
+
+\ideiacentral{Todo o diferencial agrícola positivo de H1a se concentra nos primeiros anos (2001--2005): de 2006 em diante, a inclinação nas lavouras vai a zero ($-0{,}06$ e $-0{,}04$~ha), enquanto a associação entre preço dos grãos e \textbf{pastagem} cresce e permanece significativa ($+5{,}29$ e $+5{,}64$~ha).}
+
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Gráfico à esquerda: título do eixo X e rótulos das 4 linhas}{``lavouras, IC 95\%'' e pares 2001--2024 vs. 2006--2024.}
+&
+\begin{itemize}
+  \item Comece avisando o recorte do gráfico: ``Aqui à esquerda olhamos \textbf{exclusivamente para lavouras}, comparando a janela completa de 2001--2024 com a janela recente de 2006--2024.''
+  \item Faça a ressalva sobre sobreposição: ``Lembrem que as janelas se sobrepõem (2006--2024 está contido em 2001--2024); portanto o contraste revela o peso dos anos iniciais de 2001--2005.''
+  \item Aponte os rótulos vermelhos \textbf{$-0{,}06$~ha} (soja) e \textbf{$-0{,}04$~ha} (milho) bem em cima da linha vertical do zero: ``Quando tiramos 2001--2005, os pontos da lavoura colam exatamente no zero.''
+\end{itemize}
+\\
+\midrule
+\onde{2. Bloco superior direito: ``Pastagem em 2006--2024 ($N = 2.189$)''}{Dois bullets de \texttt{tab\_quali2\_robustez\_pastagem} ($+5{,}29$ e $+5{,}64$~ha).}
+&
+\begin{itemize}
+  \item Agora leve os olhos do público para a coluna direita: ``Se alguém olhasse só lavoura direta, concluiria que a resposta ao mercado de grãos desapareceu depois de 2005. Mas olhem o que acontece na \textbf{pastagem} no mesmo período (em regressões próprias de robustez): \textbf{$+5{,}29$~ha} na soja ($\hat{\beta} = 0{,}5546^{**}$) e \textbf{$+5{,}64$~ha} no milho ($\hat{\beta} = 0{,}5921^{**}$).''
+  \item Aponte a frase de fechamento do bloco: ``Diferente da lavoura, ambos os coeficientes da pastagem excluem zero mesmo sob agrupamento duplo.''
+\end{itemize}
+\\
+\midrule
+\onde{3. Bloco ``Leitura:'' e nota de ``Convenção:'' no rodapé}{Robustez (degrau de 2005, winsorização) e \texttt{tabela\_ponte} vs. \texttt{comparar\_inferencia}.}
+&
+\begin{itemize}
+  \item Feche o argumento econômico com a \textbf{Leitura}: ``Esse padrão sobrevive quando testamos em modelo único com degrau em 2005 e quando winsorizamos valores extremos. É o achado central do Artigo 1: após 2005, o gradiente direto da lavoura zera, mas a pressão cruzada sobre pastagens persiste.''
+  \item Sobre a nota técnica lá embaixo (citar rápido só se precisar): o Gráfico 1 e o Gráfico 2 trazem exatamente o mesmo ponto ($0{,}81$), com diferença mínima na quarta casa do IC duplo ($-0{,}135$ vs. $-0{,}139$) pela rotina do notebook (\texttt{ssc\_ols}).
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{NÃO confunda} os dados do gráfico com os da pastagem: o gráfico da esquerda mostra \textbf{só lavouras}; os $+5{,}29$ e $+5{,}64$~ha da pastagem vêm de regressões próprias da tabela de robustez (não aplique os ICs azuis do gráfico à pastagem).
+    \item \textbf{NÃO diga} que ``depois de 2005 acabou o estímulo de preços à lavoura'' sem olhar o slide seguinte: a média estadual zerada esconde biomas com sinais opostos!
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``O teste de igualdade entre regimes temporais rejeita estabilidade?''} No Apêndice A4 (teste de Wald): sob cluster municipal, rejeita na pastagem ($p = 0{,}0023$ e $0{,}0098$) e no milho agrícola ($0{,}0046$); sob cluster duplo, nenhum dos 4 rejeita a 5\% ($p$ entre $0{,}0579$ e $0{,}2256$).
+  \end{itemize}
+}{%
+  ``Mas será que essa média zerada da agricultura depois de 2005 vale igual na Amazônia e no Cerrado? Abrindo por bioma aparece outra história.''
+}
+
+\clearpage
+
+% =====================================================================
+% PÁGINA 5: SLIDE 17 / 22
+% =====================================================================
+\slidebanner{Slide 17/22: Heterogeneidade entre biomas: Amazônia, Cerrado e Pantanal}{qualificacao\_25.pdf (Biomas)}
+
+\ideiacentral{O aparente ``zero estadual'' das lavouras após 2005 escondia \textbf{sinais opostos} entre Amazônia (negativo) e Cerrado (positivo) em 2006--2011, nos primeiros anos da Moratória da Soja, antes de ambos convergirem a zero a partir de 2012.}
+
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Coluna esquerda: ``Contraste agrícola Amazônia $-$ Cerrado (2006--2011)''}{4 bullets: soja ($-0{,}0655$ vs. $+0{,}0463$), milho ($-0{,}1144$ vs. $+0{,}0386$) e 2012--2024.}
+&
+\begin{itemize}
+  \item Conecte imediatamente com o Slide 16: ``Quando abrimos os efeitos fixos de ano separados para Amazônia e Cerrado, vemos por que a média do estado ficava perto de zero logo após 2005.''
+  \item Aponte a \textbf{soja} em 2006--2011: negativa na Amazônia ($-0{,}0655$) e positiva no Cerrado ($+0{,}0463$), gerando um contraste de \textbf{$-0{,}1118$} ($p_{\text{Holm}} = 0{,}0300$ municipal; $0{,}0759$ duplo).
+  \item Aponte o \textbf{milho} logo abaixo: segue exatamente o mesmo padrão ($-0{,}1144$ vs. $+0{,}0386$, contraste \textbf{$-0{,}1530$}, $p_{\text{Holm}} = 0{,}0044$ no cluster duplo!).
+  \item Feche a coluna esquerda no último bullet (2012--2024): ``A partir de 2012, os contrastes voltam a convergir perto de zero ($+0{,}0100$ soja; $-0{,}0174$ milho).''
+\end{itemize}
+\\
+\midrule
+\onde{2. Coluna direita: ``Limites de identificação e Pantanal''}{3 bullets: variação pré-2006, correlação $0{,}9477$ e Pantanal (3 mun. / 52 pares).}
+&
+\begin{itemize}
+  \item \textbf{Dois freios importantes de interpretação (mostram maturidade científica):}
+  \item Bullet 1: ``Temos diferença territorial \textit{durante} 2006--2011, mas o teste da \textit{mudança} frente a 2001--2005 é impreciso ($p_{\text{mun}} = 0{,}4152$ soja; $0{,}6835$ milho). Logo, não provamos quebra causal.''
+  \item Bullet 2: ``Além disso, a correlação entre preços de soja e milho em 2006--2011 é de \textbf{0,9477} e ambos exibem contraste semelhante; portanto, o movimento reflete fatores comuns à fronteira de grãos, não só uma restrição comercial exclusiva da soja.''
+  \item Bullet 3 (\textbf{Pantanal}): ``Como há só \textbf{3 municípios} de Pantanal predominante (52 pares), testamos também por \textbf{frações contínuas de área por bioma} em 2001--2024 ($-0{,}1203$ no milho agrícola, $p_{\text{duplo}} = 0{,}0253$).''
+\end{itemize}
+\\
+\midrule
+\onde{3. Rodapé do slide e botão Apêndice A4}{Separação entre bioma predominante e frações contínuas.}
+&
+\begin{itemize}
+  \item Reforce em 1 frase: ``O calendário situa o contraste durante os anos iniciais da Moratória da Soja, mas não atribuímos efeito causal isolado à Moratória nem ao Código Florestal.''
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{NÃO diga} que ``a Moratória da Soja causou o desvio para o Cerrado'' ou ``zerou a abertura na Amazônia''! O contraste pré-vs-durante (2001--2005 vs. 2006--2011) não rejeita igualdade ($p = 0{,}42$ e $0{,}68$) e o milho acompanha a soja ($r = 0{,}9477$).
+    \item \textbf{NÃO misture} bioma predominante (classificação discreta para $\lambda_{b(m),t}$) com frações territoriais contínuas (usadas na análise de sensibilidade incluindo o Pantanal).
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``Por que o milho mostra contraste ainda maior se a Moratória era só da soja?''} Justamente por isso não cravamos causalidade da Moratória: alta correlação de preços ($0{,}9477$), duplo cultivo soja--milho safrinha e políticas concomitantes (ex.: listas de municípios, PPCDAm) atuam sobre a fronteira de grãos como um todo.
+  \end{itemize}
+}{%
+  ``Analisamos até aqui a hipótese de mercado (H1a). Agora passamos à segunda pergunta do artigo: a fiscalização ambiental registrada (H1b) atenua esse apetite nas terras mais aptas?''
+}
+
+\clearpage
+
+% =====================================================================
+% PÁGINA 6: SLIDE 18 / 22
+% =====================================================================
+\slidebanner{Slide 18/22: H1b: especificação institucional e seleção do recorte fiscal}{qualificacao\_25.pdf}
+
+\ideiacentral{H1b testa a interação tripla $\delta_d$ para ver se mais autos no ano anterior achatam o gradiente de aptidão; mas, antes de ler qualquer estimativa, mostramos um \textbf{alerta amostral crucial}: ao exigir cobertura de autos de Flora, perdemos quase todo o período pré-2006 e o efeito base de H1a já cai antes mesmo de incluir o IBAMA.}
+
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Topo: equação de H1b e derivada $\beta_d + \delta_d \mathrm{Inst}$}{$\mathrm{Inst}_{m,t-1} = \ln(1+n_{m,t-1})$ e os 4 termos extras.}
+&
+\begin{itemize}
+  \item Mostre a continuidade em relação à Equação 4: ``Partimos da exata equação de H1a e acrescentamos a fiscalização defasada em um ano ($t-1$), medida em $\ln(1+\text{contagem})$ de autos de Flora ou novos embargos.''
+  \item Aponte $\beta_d + \delta_d \mathrm{Inst}_{m,t-1}$: ``Se a fiscalização freia mais fortemente os municípios muito aptos quando o preço sobe, esperamos \textbf{$\delta_d < 0$}.''
+\end{itemize}
+\\
+\midrule
+\onde{2. Caixa esquerda: ``Distinção entre $\delta_d$ e $\phi_2$''}{3 bullets: $\delta_d$ (H1b), $\phi_2$ ($Z=0$) e direcionamento mesmo em $t-1$.}
+&
+\begin{itemize}
+  \item Deixe cristalina a diferença entre os dois coeficientes de interação:
+  \begin{itemize}
+    \item \textbf{$\delta_d$ (teste principal de H1b):} reduz a \textit{diferença} de inclinação entre quem tem mais e menos aptidão.
+    \item \textbf{$\phi_2$:} muda a sensibilidade aos preços mantendo a aptidão na média estadual ($Z = 0$).
+  \end{itemize}
+  \item Ressalva essencial de identificação (bullet 3): ``Usar a fiscalização de $t-1$ evita simultaneidade mecânica do mesmo ano, mas \textbf{não torna o IBAMA aleatório}: o agente vai justamente para áreas sob pressão contínua de abertura.''
+\end{itemize}
+\\
+\midrule
+\onde{3. Caixa direita: ``Efeito da composição amostral (2.767 $\rightarrow$ 1.125)''}{38 pares em 2002--2005, queda de 0,0848 para 0,0230 e 0,0519 para 0,0126, taxas 0,1368 vs. 0,0768.}
+&
+\begin{itemize}
+  \item \textbf{Dê grande ênfase a esse diagnóstico (é o diferencial metodológico do slide):} ``Antes de colocar o IBAMA no modelo, fizemos um teste-ponte: reestimamos H1a \textit{puro} apenas nos \textbf{1.125 pares} onde há registro elegível de Flora.''
+  \item Aponte os números: ``Por construção da base fiscal, sobram apenas \textbf{38 pares} em 2002--2005! Só essa mudança de janela e amostra já faz o coeficiente agrícola de H1a desabar de 0,0848** para 0,0230 na soja e de 0,0519*** para 0,0126 no milho, com a taxa agrícola média sendo menor nesse recorte (0,0768~p.p.) do que nos 1.642 pares que ficam de fora (0,1368~p.p.).''
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{Cuidado ao ler o último bullet:} não diga que ``a média do painel caiu longitudinalmente de 0,1368 para 0,0768''; explique com precisão que $0{,}0768$~p.p. é a taxa agrícola média nos \textbf{1.125 pares incluídos}, contra $0{,}1368$~p.p. nos \textbf{1.642 pares excluídos}.
+    \item \textbf{NÃO diga} que a defasagem em $t-1$ ``resolve a endogeneidade'' da fiscalização.
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``Por que não manter zeros onde não houve registro de Flora?''} Porque ausência de informação histórica confiável nos primeiros anos difere de zero de autuação; imputar zero distorceria a medida. Já os \textbf{embargos} cobrem 2001--2024 (2.767 pares) e servem de ponte comparativa no \textbf{Apêndice A5}.
+  \end{itemize}
+}{%
+  ``Já sabendo que a amostra de Flora é menor e mais recente, o que encontramos de fato ao estimar $\delta_d$ e $\phi_2$? Veja a Tabela 2.''
+}
+
+\clearpage
+
+% =====================================================================
+% PÁGINA 7: SLIDE 19 / 22
+% =====================================================================
+\slidebanner{Slide 19/22: Tabela 2: fiscalização (Autos de Flora), incerteza e sinal em $Z = 0$}{qualificacao\_25.pdf}
+
+\ideiacentral{A interação tripla $\delta_d$ (teste principal de H1b) é estatisticamente indistinguível de zero nos dois destinos ($p_{\text{Holm}} = 1{,}0000$), deixando H1b \textbf{inconclusiva}; em contraste, na aptidão média ($Z=0$), $\hat{\phi}_2$ é negativo e robusto na \textbf{pastagem}.}
+
+\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\textwidth}{@{}L{4.55cm}Y@{}}
+\toprule
+\textbf{\textcolor{verde}{Onde olho no slide}} & \textbf{\textcolor{verde}{O que eu digo (intuitivo e direto)}} \\
+\midrule
+\onde{1. Cabeçalho e Linha 1: ``Interação tripla: $p \times Z \times \text{Inst}$ ($\delta_d$)''}{Cols. (1)--(4): $-0{,}0062$, $-0{,}0014$, $-0{,}0958$, $-0{,}1647$, \texttt{()} vs. \texttt{[]}$\dagger$.}
+&
+\begin{itemize}
+  \item Olhe direto para a primeira linha de números nas quatro colunas (Agricultura soja/milho à esquerda, Pastagem soja/milho à direita): $-0{,}0062$, $-0{,}0014$, $-0{,}0958$ e $-0{,}1647$.
+  \item Aponte os parênteses e colchetes abaixo delas: ``Nenhum dos quatro coeficientes se afasta estatisticamente de zero em nenhum dos agrupamentos. O símbolo $\dagger$ na agricultura indica que a covariância dupla exigiu regularização numérica (PSD) pela amostra menor.''
+  \item Conclua sobre o teste formal: ``Na família completa de 20 testes institucionais F2 (autos e embargos), todos os valores-$p$ ajustados de Holm são \textbf{1,0000}. Logo, sobre a modulação por aptidão ($\delta_d$), \textbf{H1b permanece inconclusiva}.''
+\end{itemize}
+\\
+\midrule
+\onde{2. Linha 2: ``Preço $\times$ fiscalização em $Z = 0$ ($\phi_2$)''}{0,0576**, 0,0358* na lavoura vs. $-0{,}3513$***, $-0{,}2793$*** na pastagem.}
+&
+\begin{itemize}
+  \item Agora baixe o olhar para a segunda linha: ``Mesmo sem achar diferença entre níveis de aptidão ($\delta_d$), olhem o que aparece na aptidão média estadual ($Z=0$, $\hat{\phi}_2$) no destino dominante.''
+  \item Aponte as colunas (3) e (4) da pastagem: \textbf{$-0{,}3513$***} (soja) e \textbf{$-0{,}2793$***} (milho). ``Aqui o sinal é negativo e forte justamente na pastagem, onde ocorre a maior parte da conversão.''
+\end{itemize}
+\\
+\midrule
+\onde{3. Bloco ``Leitura:'' e rodapé}{$-2{,}32$ e $-1{,}85$~ha, $p<0{,}05$ nas 3 covariâncias e Apêndice A5.}
+&
+\begin{itemize}
+  \item Traduza o tamanho econômico exatamente como está no bloco \textbf{Leitura}: ``No município de aptidão média, passar de zero para um auto de Flora no ano anterior associa-se a uma resposta menor a $+10\%$ no preço em \textbf{2,32~ha} na soja e \textbf{1,85~ha} no milho por 10 mil ha nativos iniciais, com $p < 0{,}05$ nas três covariâncias (municipal, dupla e HAC).''
+  \item Feche com equilíbrio científico: ``É uma associação complementar relevante, fora da família de Holm, mas não confirma a interação tripla nem prova dissuasão causal diante do direcionamento endógeno das ações e da seleção amostral.''
+\end{itemize}
+\\
+\bottomrule
+\end{tabularx}
+
+\caixasrodape{%
+  \begin{itemize}
+    \item \textbf{NÃO use} $\hat{\phi}_2$ na pastagem para afirmar que ``H1b foi parcialmente confirmada'' nem que ``a fiscalização reduziu causalmente o desmatamento'': $\delta_d$ (H1b) é inconclusivo, $\hat{\phi}_2$ mede outro termo (em $Z=0$, fora de F2) e sofre viés de direcionamento.
+    \item \textbf{NÃO esqueça} de esclarecer o sinal $+$ na agricultura em $Z=0$ (0,0576** e 0,0358*): compatível com direcionamento a áreas agrícolas ativas (e perde significância a 5\% no duplo e HAC).
+  \end{itemize}
+}{%
+  \begin{itemize}
+    \item \textbf{``E os embargos, que cobrem os 2.767 pares?''} Estão no \textbf{Apêndice A5} (\texttt{tab\_quali2\_modulacao}): no painel amplo, soja agrícola dá $-0{,}0314$* ($p_{\text{mun}} = 0{,}081$), mas cai sob cluster duplo ($p = 0{,}157$) e vira zero/positivo quando restrito a 1.125 pares ($p_{\text{Holm}} = 1{,}0000$).
+    \item \textbf{``Como isolar dissuasão causal no futuro?''} Precisa de instrumento/variação exógena do esforço fiscal (ex.: cobertura de nuvens no DETER, como Assunção et al., 2023).
+  \end{itemize}
+}{%
+  ``Encerrados os resultados centrais de H1a e H1b, enfrento no próximo slide (20/22) a objeção econométrica mais dura: o placebo temporal com preços futuros.''
+}
+
+\end{document}
