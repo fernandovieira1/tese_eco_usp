@@ -12,6 +12,20 @@
 2_INTI/reports
 2_INTI/chapters/chap1/jem
 
+# Dados locais de 3_KILLA
+3_KILLA/xdata/
+3_KILLA/backup/
+3_KILLA/xdiversos/
+
+# Materiais auxiliares locais de 3_KILLA
+3_KILLA/audit/
+3_KILLA/auxiliary/
+3_KILLA/xlegado/
+3_KILLA/tests/
+3_KILLA/thread/
+3_KILLA/reports/
+3_KILLA/chapters/chap[123]/jem/
+
 # Python
 __pycache__/
 *.py[cod]

@@ -22,95 +22,104 @@ INTI: Sol
 
 ## Apresentação
 
-Este repositório reúne os textos, dados, códigos e demais materiais de trabalho da tese de doutorado em Economia na FEARP/USP.
+A tese investiga como os incentivos econômicos e a fiscalização ambiental se relacionam com a conversão da vegetação nativa em Mato Grosso e como a vegetação remanescente pode afetar a produtividade agrícola diante de choques climáticos. A pesquisa abrange a Amazônia, o Cerrado e o Pantanal.
 
-Na etapa INTI, dois artigos empíricos constituem a base da qualificação. O **Artigo 1** investiga como a conversão de vegetação nativa para lavouras e pastagens se associa aos preços agropecuários, à aptidão da terra e à fiscalização ambiental (H1). O **Artigo 2** examina a relação entre vegetação previamente existente, choques climáticos e produtividade agrícola (H2).
-
-O **Artigo 3 será definido em etapa posterior**, a partir dos mecanismos e questões que emergirem dessas investigações.
+Após a qualificação de 18/12/2026, a pesquisa foi organizada em três artigos empíricos. Os dois primeiros aprofundam as hipóteses de mercado (H1a) e de fiscalização (H1b). O terceiro retoma a investigação sobre vegetação, clima e produtividade (H2).
 
 ## Eixo geral da pesquisa
 
-A tese investiga a interdependência entre economia e meio ambiente. Sua ideia central é que o estado ambiental não constitui apenas uma consequência da atividade econômica: ele também pode modificar as condições produtivas, os retornos econômicos e, por essa via, decisões posteriores dos agentes.
+A decisão de abrir uma área para lavoura ou pastagem altera o estoque de vegetação que poderá influenciar a produção futura. Essa relação reúne três dimensões da pesquisa. A **endogeneidade ambiental** decorre da influência recíproca entre as decisões econômicas e o ambiente. A **governança territorial** condiciona os incentivos enfrentados pelos produtores em cada localidade. A **intertemporalidade** liga os retornos imediatos da abertura às condições de produção das safras seguintes.
 
-O mecanismo geral pode ser sintetizado em duas direções complementares:
+A introdução geral articula os dois primeiros artigos em torno de **H1**. Segundo essa hipótese, elevações nos preços agropecuários estimulam a conversão para os usos correspondentes, com resposta mais intensa onde a terra é mais apta e atenuada pela fiscalização ambiental. **H2** examina a relação na direção inversa, do estoque de vegetação para a produção agrícola. Cada artigo estima uma parte dessa relação. A formulação teórica de *Economic Commensalism* permanece como agenda posterior.
 
-1. retornos econômicos e instituições influenciam as decisões de conversão ou conservação da vegetação e, portanto, a evolução do estoque ambiental; e
-2. o estoque de vegetação pode alterar as condições biofísicas da produção e a resposta da produtividade agrícola a choques climáticos, afetando os resultados econômicos que fundamentam decisões subsequentes.
+## Estrutura da tese
 
-Essa relação envolve três dimensões transversais: a **endogeneidade ambiental**, pois economia e meio ambiente se afetam mutuamente; a **governança territorial**, uma vez que regras, fiscalização e incentivos operam sobre agentes e territórios heterogêneos; e a **intertemporalidade**, porque decisões presentes de uso da terra modificam condições ambientais relevantes para a produção futura.
+### [Artigo 1 — Incentivos econômicos e trajetórias de uso da terra (H1a)](3_KILLA/chapters/chap1/)
 
-## Estrutura prevista da tese
+**Diante de uma mesma alta no preço dos grãos, a conversão aumenta mais onde a terra é mais apta ao cultivo? Que usos se sucedem nas áreas abertas?**
 
-### Artigo 1 — Incentivos de mercado, fiscalização e conversão do uso da terra entre biomas: evidências de Mato Grosso, Brasil (2001–2024)
+As duas perguntas têm igual peso. Pela hipótese de mercado, uma alta de preço eleva mais a receita potencial por hectare nos municípios de maior aptidão. O primeiro eixo testa se a conversão acompanha mais intensamente os preços reais defasados da soja e do milho onde a terra é mais apta ao cultivo do respectivo grão. A abertura direta para lavouras e a abertura inicialmente classificada como pastagem são examinadas separadamente. A comparação entre destinos abrange 2001–2024 e será repetida para 2006–2024.
 
-[Artigo em PDF](2_INTI/chapters/chap1/text/main.pdf) · [Projeto LaTeX](2_INTI/chapters/chap1/text/main.tex) · [Fluxograma em PDF](2_INTI/chapters/chap1/text/figuras/fluxograma_capitulo_1.pdf) · [Fluxograma editável no draw.io](2_INTI/chapters/chap1/text/figuras/fluxograma_capitulo_1.drawio)
+O segundo eixo confronta três explicações que podem coexistir.
 
-A expansão das lavouras pode ocorrer sobre pastagens já formadas ou pela abertura de novas áreas. Para medir a conversão direta de vegetação nativa, o artigo distingue a lavoura da pastagem como primeiro uso observado após a abertura. Diante de uma mesma alta de preços, a conversão aumenta mais nos municípios de maior aptidão produtiva? Em que medida a fiscalização ambiental atenua essa diferença?
+- **Conversão sequencial.** Acompanhar os mesmos pixels do MapBiomas para medir a proporção das áreas inicialmente classificadas como pastagem que dão lugar a lavouras em até um, três, cinco e dez anos, conforme o tempo de observação disponível.
+- **Deslocamento da pecuária.** Examinar se a expansão agrícola sobre pastagens acompanha a abertura de novos pastos nos municípios de destino dos rebanhos. A análise dos fluxos com as Guias de Trânsito Animal do INDEA-MT distinguirá remessas para abate das destinadas à cria, recria ou engorda.
+- **Estágio de ocupação.** Investigar se a resposta aos preços varia com a presença anterior de lavouras, pastagens e vegetação nativa, mantida a aptidão da terra.
 
-#### Hipóteses
+A análise considerará também a intensificação produtiva e a valorização fundiária. Os filtros de classificação do MapBiomas serão examinados antes de atribuir uma abertura à pecuária. A classe de pastagem, por si só, não comprova a presença de rebanho. As matrizes municipais de transição permitem medir fluxos anuais entre usos, mas acompanhar a mesma área ao longo de vários anos exige os mapas anuais.
 
-Pela hipótese geral **H1**, a alta no preço de cada produto estimula a conversão de vegetação nativa para o uso correspondente. A magnitude dessa resposta depende de dois mecanismos.
+### [Artigo 2 — Fiscalização ambiental, dissuasão e alocação territorial (H1b)](3_KILLA/chapters/chap2/)
 
-- **H1a — Mercado e aptidão local.** Uma mesma alta de preço eleva mais a receita potencial por hectare onde a terra é mais apta ao cultivo. Espera-se, portanto, maior resposta da conversão nesses municípios.
-- **H1b — Fiscalização ambiental.** Ao elevar o custo esperado da abertura irregular, a fiscalização atenua o diferencial de resposta aos preços entre municípios de maior e menor aptidão.
+**Em que medida a fiscalização ambiental modifica a resposta da conversão aos preços agropecuários? Essa modificação varia conforme a aptidão da terra?**
 
-#### Dados e estratégia econométrica
+O artigo distingue duas previsões principais.
 
-O painel reúne **134 municípios e 2.767 pares município–ano** na Amazônia, no Cerrado e no Pantanal. Para cada destino, a taxa anual de conversão bruta corresponde à parcela da vegetação nativa do ano anterior que passou diretamente a lavoura ou pastagem, segundo o MapBiomas (Coleção 10.1).
+- **H1b.1 — Atenuação média.** A fiscalização reduz, em média, a sensibilidade da conversão aos preços na população representada pela amostra. A estimativa considerará a distribuição observada de aptidão entre os pares município–ano comparáveis, inicialmente com pesos iguais.
+- **H1b.2 — Atenuação diferencial.** A fiscalização reduz a diferença de sensibilidade aos preços entre municípios de maior e menor aptidão. Na qualificação, o teste principal de H1b avaliou essa previsão por meio da interação tripla entre preço, aptidão e fiscalização.
 
-O teste de H1a explora a interação entre o logaritmo do preço internacional real da soja ou do milho no ano anterior (Banco Mundial) e a aptidão municipal para o respectivo grão. A aptidão corresponde ao rendimento potencial padronizado em sequeiro sob alto nível de insumos (GAEZ v4). Os modelos incluem efeitos fixos de município e de bioma por ano, tendência por aptidão e anomalia de precipitação.
+A fiscalização pode reduzir a resposta aos preços na mesma intensidade em municípios de maior e menor aptidão. Nesse caso, a primeira previsão pode se sustentar mesmo que a diferença entre esses municípios permaneça inalterada.
 
-O teste de H1b acrescenta a interação tripla entre log-preço, aptidão e fiscalização registrada pelo IBAMA no ano anterior. Os autos de infração da categoria Flora delimitam uma amostra de **123 municípios e 1.125 pares município–ano**. O número de novos embargos e a área declarada nos termos permitem comparar esse recorte com o painel amplo.
+A análise complementar investigará se a distribuição territorial da fiscalização acompanha a pressão econômica pela abertura. Serão avaliados registros do IBAMA e da SEMA-MT, alertas, autorizações, inspeções e embargos. A cobertura das fontes orientará a escolha do período e da unidade de análise em Mato Grosso, incluindo a possibilidade de trabalhar com alertas ou imóveis rurais.
 
-#### Principais resultados
+Os órgãos ambientais podem concentrar ações onde já há maior pressão de conversão. Além disso, a contagem de autos depende tanto da ocorrência de infrações quanto da capacidade de detectá-las. A interpretação causal da dissuasão dependerá de uma estratégia que permita distinguir esses processos.
 
-Para uma **alta de 10% no preço real do ano anterior**, comparam-se dois municípios do mesmo bioma predominante separados por um desvio-padrão de rendimento potencial do grão. A tabela apresenta a abertura adicional estimada no município mais apto por **10 mil hectares de vegetação nativa no início da transição**. Estima-se uma regressão para cada combinação de grão e destino.
+### [Artigo 3 — Vegetação nativa, choques climáticos e produtividade agrícola (H2)](3_KILLA/chapters/chap3/)
 
-| Grão (2001–2024) | Diferença de aptidão | Abertura para lavouras | Formação de pastagens |
-| --- | ---: | ---: | ---: |
-| Soja | 379,58 kg/ha | +0,81 ha | +3,06 ha |
-| Milho | 778,52 kg/ha | +0,49 ha | +4,38 ha |
+**O estoque prévio de vegetação nativa modifica a resposta do rendimento da soja a choques de precipitação em Mato Grosso?**
 
-**H1a recebe respaldo parcial na agricultura.** Os intervalos de confiança de 95% para os diferenciais agrícolas incluem zero quando os erros são agrupados por município e ano. Em 2006–2024, esses diferenciais estaduais se aproximam de zero. Entre 2006 e 2011, nos primeiros anos da Moratória da Soja, as estimativas agrícolas para ambos os grãos são negativas na Amazônia e positivas no Cerrado. Essa comparação não isola o efeito do acordo.
+Pela hipótese **H2**, essa modificação tem magnitude economicamente relevante. A hipótese **H2-a** prevê que a magnitude varia entre biomas. O teste admite que a vegetação atenue, amplifique ou deixe inalterada a resposta aos choques.
 
-**Na formação de pastagens, a associação com os preços dos grãos persiste em 2006–2024.** Essa exposição cruzada indica que o primeiro uso da terra aberta pode responder a incentivos de outra atividade. O teste de H1a para o preço da carne bovina exigiria uma medida comparável de aptidão pecuária.
+O desenho prevê combinar rendimento da soja da Pesquisa Agrícola Municipal (IBGE), vegetação anterior à janela agrícola (MapBiomas) e precipitação (CHIRPS). A comparação entre biomas dependerá da existência de condições climáticas e ambientais comparáveis e de cobertura amostral suficiente. A medição prévia da vegetação, por si só, não resolve sua endogeneidade.
 
-**A evidência para H1b é inconclusiva.** Após o ajuste de Holm, nenhum dos 20 testes da interação tripla com agrupamento municipal indica atenuação estatisticamente significativa. Na aptidão média, mais autos de Flora associam-se a uma resposta menor da formação de pastagens aos preços dos grãos. Essa comparação complementar mantém a aptidão fixa. Os registros administrativos não permitem separar a dissuasão do direcionamento das ações a áreas sob maior pressão de abertura.
+O ponto de partida é o projeto de H2 apresentado como Artigo 2 na qualificação. [Manuscrito em PDF](2_INTI/chapters/chap2/main.pdf) · [Projeto LaTeX](2_INTI/chapters/chap2/main.tex)
 
-### Artigo 2 — H2: vegetação, clima e produtividade
+### Evidências preliminares da qualificação
 
-O artigo investiga se o estoque prévio de vegetação modifica a resposta da produtividade agrícola aos choques climáticos em Mato Grosso. Seu projeto LaTeX está em `2_INTI/chapters/chap2/main.tex`.
+[Artigo sobre H1 em PDF](2_INTI/chapters/chap1/text/main.pdf) · [Projeto LaTeX](2_INTI/chapters/chap1/text/main.tex) · [Fluxograma em PDF](2_INTI/chapters/chap1/text/figuras/fluxograma_capitulo_1.pdf) · [Fluxograma editável no draw.io](2_INTI/chapters/chap1/text/figuras/fluxograma_capitulo_1.drawio) · [Apresentação](2_INTI/presentations/qualificacao/qualificacao_25.pdf)
 
-**H2:** a resposta da produtividade agrícola aos choques climáticos varia, em magnitude economicamente relevante, conforme o estoque de vegetação previamente existente no território.
+Na qualificação, H1a e H1b integravam um único artigo. O painel de 2001–2024 reuniu **134 municípios e 2.767 pares município–ano**. A taxa anual de conversão bruta mede a parcela do estoque nativo do ano anterior que passou diretamente a lavoura ou pastagem, segundo o MapBiomas (Coleção 10.1).
 
-- **H2-a:** a magnitude dessa modificação é heterogênea entre biomas.
+Para cada destino, os modelos estimaram a associação da taxa de conversão com a interação entre o logaritmo do preço internacional real do ano anterior (Banco Mundial) e o rendimento potencial padronizado em sequeiro sob alto nível de insumos (GAEZ v4). Incluíram efeitos fixos de município e de bioma por ano, tendência por aptidão e anomalia de precipitação. Como a cotação anual é comum aos municípios, o contraste estimado mede quanto a resposta difere entre áreas de aptidões distintas.
 
-Não se impõe previamente que a vegetação atenue os efeitos dos choques. A estratégia prevê interações entre clima e vegetação anterior, efeitos fixos e análises de heterogeneidade e robustez. A anterioridade da vegetação não resolve, por si só, sua endogeneidade.
+Para uma **alta de 10% no preço**, a tabela apresenta a diferença estimada de abertura no município mais apto, em hectares por **10 mil hectares de vegetação nativa no início da transição**. Comparam-se municípios do mesmo bioma predominante separados por um desvio-padrão de rendimento potencial do grão.
 
-Os artigos examinam elos complementares da relação entre economia e meio ambiente. Sua separação permite explicitar os problemas de mensuração e identificação de cada mecanismo; não equivale à estimação conjunta de todo o circuito de retroalimentação.
+| Grão | Diferença de aptidão | Abertura para lavouras | Formação de pastagens |
+| ----- | ---------------------: | ---------------------: | ----------------------: |
+| Soja  |           379,58 kg/ha |               +0,81 ha |                +3,06 ha |
+| Milho |           778,52 kg/ha |               +0,49 ha |                +4,38 ha |
 
-### Artigo 3 — a definir
+**H1a recebeu respaldo parcial na agricultura.** Os intervalos de confiança de 95% dos diferenciais agrícolas incluíram zero sob agrupamento por município e ano. Em 2006–2024, esses diferenciais estaduais aproximaram-se de zero, enquanto a associação com a abertura para pastagem permaneceu positiva. Essa exposição cruzada aos grãos deixa em aberto o papel do preço próprio da carne bovina, cujo teste exigiria uma medida comparável de aptidão pecuária. Em 2006–2011, os diferenciais agrícolas foram negativos na Amazônia e positivos no Cerrado. Esse contraste não identifica o efeito da Moratória da Soja.
 
-O terceiro artigo, cuja realização e escopo ainda estão em aberto, é pensado como uma investigação teórica de natureza dedutiva, voltada à formulação de proposições econômicas e ao exame de suas implicações a partir de pressupostos explícitos. Sua execução está condicionada ao que artigos 1 e 2 demonstrarão, bem como a articulação teórica e empírica entre eles.
+ **A evidência sobre a atenuação diferencial de H1b foi inconclusiva.** Os autos de Flora do IBAMA delimitaram uma amostra de **123 municípios e 1.125 pares município–ano**. Após o ajuste de Holm, nenhum dos 20 testes da interação tripla com agrupamento municipal apresentou atenuação estatisticamente significativa. Uma análise complementar encontrou associação negativa entre autos e sensibilidade da abertura de pastagens aos preços dos grãos na aptidão média dos 141 municípios da malha. Essa comparação fixa a aptidão em um valor de referência. A previsão H1b.1, definida após a qualificação, requer calcular a média das diferenças de sensibilidade associadas à fiscalização ao longo da distribuição de aptidão da população representada.
+
+## Cronograma
+
+| Prazo      | Entrega prevista                                                                   |
+| ---------- | ---------------------------------------------------------------------------------- |
+| 28/02/2027 | Avaliação da viabilidade das trajetórias de uso da terra e do prazo do Artigo 1 |
+| 30/04/2027 | Manuscrito do Artigo 1 e diagnóstico da disponibilidade de dados para o Artigo 2  |
+| 30/08/2027 | Manuscrito do Artigo 2                                                             |
+| 28/07/2028 | Conclusão do Artigo 3, integração e revisão dos três artigos                  |
+
+Cada entrega de manuscrito prevê texto completo e resultados reproduzíveis para discussão com o orientador. A meta de abril poderá ser revista para preservar o mesmo peso dos dois eixos de H1a.
 
 ## Organização do repositório
 
-| Diretório                 | Conteúdo                                                                           |
-| -------------------------- | ----------------------------------------------------------------------------------- |
-| `1_SUYANA/`              | Materiais históricos da etapa de elaboração do projeto de pesquisa               |
-| `2_INTI/`                | Materiais da fase atual de pesquisa e da qualificação                             |
-| `2_INTI/chapters/chap1/text/` | Artigo 1, bibliografia, tabelas, figuras e fluxograma |
-| `2_INTI/chapters/chap1/stats/` | Preparação dos dados, análise descritiva e modelos econométricos do Artigo 1 |
-| `2_INTI/chapters/chap2/` | Artigo relativo a H2 e bibliografia própria                                        |
+| Diretório              | Conteúdo                                            |
+| ----------------------- | ---------------------------------------------------- |
+| `1_SUYANA/`           | Projeto de pesquisa                                  |
+| [`2_INTI/`](2_INTI/)   | Manuscritos, análises e materiais da qualificação |
+| [`3_KILLA/`](3_KILLA/) | Introdução geral e três artigos empíricos        |
 
+Em [`3_KILLA/chapters/`](3_KILLA/chapters/), `chap0/` está reservada à introdução geral. As pastas `chap1/`, `chap2/` e `chap3/` correspondem aos Artigos 1, 2 e 3. Cada artigo tem uma pasta `text/` para o manuscrito e uma pasta `stats/` para preparação dos dados, estatísticas descritivas e modelos.
 
-Cada artigo tem um projeto LaTeX independente, com configuração ABNT. Para compilar, execute o comando na pasta que contém o respectivo `main.tex`, em `2_INTI/chapters/chap1/text/` para o Artigo 1 ou em `2_INTI/chapters/chap2/` para o Artigo 2.
+Em `3_KILLA/`, as pastas `chapters/`, `presentations/` e `reunioes/` são versionáveis, com exceção das subpastas `jem/` dos artigos. As pastas `audit/`, `auxiliary/`, `backup/`, `reports/`, `tests/`, `thread/`, `xdata/`, `xdiversos/` e `xlegado/` permanecem locais. Os arquivos `.gitkeep` preservam no Git a estrutura das pastas ainda sem conteúdo.
+
+Os projetos LaTeX da qualificação permanecem em `2_INTI/chapters/chap1/text/` e `2_INTI/chapters/chap2/`. Para compilar cada manuscrito, execute o comando na pasta do respectivo `main.tex`.
 
 ```powershell
 latexmk -pdf -synctex=1 -interaction=nonstopmode -halt-on-error main.tex
 ```
-
-O histórico de evolução dos arquivos versionados pode ser consultado diretamente nos registros de commits do repositório.
 
 ## Transparência e Política de Uso de Inteligência Artificial
 
